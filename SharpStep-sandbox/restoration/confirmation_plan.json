@@ -1,0 +1,35 @@
+{
+  "name": "SharpStep Go2 independent simulation confirmation v1",
+  "recording_scope": "Previously unused seeds. Isaac Sim PhysX with the frozen Go2 rough policy and flat, wave or uneven surfaces. Each seed attempts five rollouts per motion profile. Render the first uninterrupted rollout per profile by environment index and retain the other recordings for command donors.",
+  "recordings": [
+    {"seed": 7501, "surface": "flat"},
+    {"seed": 7502, "surface": "flat"},
+    {"seed": 7503, "surface": "flat"},
+    {"seed": 7511, "surface": "wave"},
+    {"seed": 7512, "surface": "wave"},
+    {"seed": 7513, "surface": "wave"},
+    {"seed": 7521, "surface": "uneven"},
+    {"seed": 7522, "surface": "uneven"},
+    {"seed": 7523, "surface": "uneven"}
+  ],
+  "primary_case": "50Hz_20ms-wait0",
+  "primary_baseline": "guided_kinematic_sensor_residual",
+  "primary_candidate": "guided_imu_command_joint_targets",
+  "baseline_selection": "The stance-foot and IMU mode attained the best development PSNR among sensor-only modes and near-best output geometry. Timely body and joint commands attained the lowest median combined-degradation geometry on the matched development set. Integrated gyro, learned IMU, video only, body commands alone, and shifted joint-target training are additional controls.",
+  "adaptive_selection": "Use symmetric no-wait policies for the primary comparison. Compare fixed wait budgets 0, 5, 10, 15, 20 and 25 ms for both methods. The development adaptive wait selectors waited on most frames and did not improve p95 or geometry over the tested fixed-policy frontier, so they remain development ablations.",
+  "image_modes": [
+    "guided_image",
+    "guided_gyro_integrated",
+    "guided_imu",
+    "guided_kinematic_sensor_residual",
+    "guided_imu_command",
+    "guided_imu_command_joint_targets",
+    "guided_imu_command_shifted_joint_targets"
+  ],
+  "wait_cases": ["50Hz_20ms-wait0", "50Hz_20ms-wait5", "50Hz_20ms-wait10", "50Hz_20ms-wait15", "50Hz_20ms-wait20", "50Hz_20ms-wait25"],
+  "secondary_cases": ["200Hz-wait0", "10Hz_20ms-wait0", "50Hz_delay50-wait0", "50Hz_offset5-wait0", "50Hz_noise25-wait0", "50Hz_bias10-wait0", "50Hz_loss-wait0", "50Hz_corrupted-wait0"],
+  "quality_sampling": "Use all seed-disjoint selected clips at 192×108. Primary image geometry samples every sixth frame. Secondary perturbation samples every twelfth frame. Keep full-frame primary and report near/far depth and matched maneuver windows separately. Use phase of the existing rolling-shutter model equally in all variants.",
+  "timing_sampling": "Primary no-wait latency uses all 165 consecutive frames from both scenes and every selected rollout. Fixed-wait curves use 165 frames from the obstacle scene of every rollout. Secondary perturbations use the first 90 frames of the obstacle scene. Replay includes measured processing and the modeled IMU delivery and output queue.",
+  "confirmation_statistics": "Use 4,999 paired bootstrap draws resampling independent simulation seeds while keeping clips, events, scenes and frame indices paired. Apply study_protocol.json gates to candidate vs strongest sensor-only baseline with equal no-wait options. Fixed-wait comparisons and mode/region breakdowns are secondary. Track post-restoration 3D-consistent LK survival across 12 frames on all visible and sharp-trackable points.",
+  "seeds_are_independent_of_development": [6301, 6302, 6311, 6312, 6321, 6322, 7401, 7402, 7411, 7412, 7421, 7422, 7461, 7462, 7471, 7481]
+}

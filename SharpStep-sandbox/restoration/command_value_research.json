@@ -1,0 +1,48 @@
+{
+  "status": "Development plan for the second SharpStep study. Final test seeds, checkpoints and decision criteria will be locked after development.",
+  "question": "When does a released controller command provide useful camera-motion information beyond the same available video, IMU and stance-foot estimates?",
+  "publication_claim": "Measure the command lead and sensor age at which a command helps deliver a usable restored frame. Use both maneuver and steady-motion conditions to establish the limits of the result.",
+  "original_project_coverage": {
+    "H1_motion": "Measure whether current commands improve exposure-window camera-motion estimation. Report rotation and translation, command age, sensor age, onset windows and steady gait. The effect of touchdown requires its own predeclared event comparison if it becomes part of the claim.",
+    "H2_capture": "The prior fixed-duration scheduling study provides the baseline and motivation. Variable shutter duration and gain, hardware trigger timing, and a factorial comparison of fixed versus adaptive capture with and without restoration are a later project extension.",
+    "H3_restoration": "The primary contribution is causal restoration at a matched time budget. Test geometry and a downstream vision outcome. Report procedural rendering, any independent realism check, workstation versus onboard latency, and the respective limits explicitly."
+  },
+  "prior_study": {
+    "scope": "Previously published Go2 confirmation is prior evidence. Its holdout will not be reused as the new independent test.",
+    "reference": "runs/go2-confirmation-v1.mmSLENA1/primary-decision.json",
+    "timing_control": "Fresh commands improved median landmark error by about 0.0031 px versus a same-maneuver donor with a different onset. The primary comparison against video, IMU and stance kinematics changed geometry by about zero and p95 latency by 0.20 ms. Its methods had different auxiliary inputs, so it did not isolate adding commands to the stance-foot model."
+  },
+  "related_work": [
+    {"topic": "IMU-assisted row-wise pose correction", "source": "https://proceedings.mlr.press/v164/mo22a.html"},
+    {"topic": "Gyroscope-assisted video deblurring", "source": "https://cg.postech.ac.kr/researches/GyroDVD/"},
+    {"topic": "Contact-assisted inertial state estimation", "source": "https://arxiv.org/abs/1904.09251"},
+    {"topic": "Using robot motion plans to estimate blur", "source": "https://patents.justia.com/patent/11472036"}
+  ],
+  "milestones": [
+    {
+      "name": "Measure headroom",
+      "work": "On preselected development rollouts, compare the same strong checkpoint at 192×108 and 384×216 with identical fields of view, frame times and camera motion. Test its estimated motion, exact simulator motion at fixed depth, and exact motion with exact depth. Compare errors in pixels and angular image coordinates, and measure feature-track survival and landmark usability. Analyze near/far and maneuver/steady strata. Use the oracle to determine which conditions and outcomes can reveal a useful improvement."
+    },
+    {
+      "name": "Isolate command information",
+      "work": "Keep RGB, IMU, stance-foot states, causal timestamps, estimator capacity, restoration model and wait options matched. Compare no command, current body command, current joint target, both command types, delayed commands and same-maneuver commands with a different onset. Check actual publication, application, delivery and first informative sensor times where observable. Analyze command age and sensor age separately. Inspect turn and brake onsets and steady gait."
+    },
+    {
+      "name": "Develop a command-aware estimator and quantify the trade-off",
+      "work": "Start with a compact residual model attached to the common sensor estimate. If it carries useful predictive information, calibrate confidence on development data and test whether it can decide to wait or emit. Give the sensor baseline the same policy family. Compare quality at equal latency and latency at equal quality for a task-relevant target, using matched processing budgets and recording latency both from decoded-frame availability and from the recorded capture time when possible."
+    },
+    {
+      "name": "Freeze and independently confirm",
+      "work": "Estimate variability by simulation seed and justify sample size and a practically important difference from development data before opening the held-out set. Lock the benchmark, eligible conditions, metrics, noise and timing model, primary comparison, uncertainty method and stopping rule. Use new robot trajectories and scene layouts. Report paired intervals across independent seeds, and apply the same decision rule to both methods."
+    },
+    {
+      "name": "Validate realism and release",
+      "work": "Seek a small independent Isaac RTX or equivalent camera-rendering check and audit existing synchronized recordings for the specific camera, IMU, command and contact fields. A physical robot is not required to finish the simulation and replay study. Identify hardware measurements still needed. Publish lossless data, source, weights, plots, protocols and per-run metrics with a checked replay, a bilingual report and a paper draft."
+    }
+  ],
+  "decision": {
+    "positive": "Show an independently confirmed practically relevant advantage at matched quality or latency, with uncertainty and an outcome relevant to robot vision.",
+    "limited_effect": "Report the supported range of command benefit in conditions with measurable oracle headroom. Call an effect practically negligible only when its uncertainty bounds exclude the predeclared useful improvement. Treat wider bounds as inconclusive.",
+    "scope": "Changes stay within SharpStep-sandbox. Existing IsaacLab and the previous released experiment are kept as references."
+  }
+}
