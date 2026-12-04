@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "question": "Do joints and foot contacts improve pre-exposure timing over IMU and command on independent Go2 walks at equal exposure and cadence?",
+  "controller": "Isaac-Velocity-Rough-UnitreeGo2, NVIDIA checkpoint, PhysX",
+  "clock": {
+    "physics_hz": 200,
+    "locomotion_hz": 50,
+    "history_ms": 100,
+    "decision_period_ms": 100,
+    "candidate_delays_ms": [5, 15, 25, 35, 45],
+    "exposure_ms": 20,
+    "interval_limits_ms": [80, 120],
+    "uniform_delay_ms": 25
+  },
+  "splits": {
+    "train": [
+      {"surface": "flat", "seed": 1301, "repeats_per_profile": 6},
+      {"surface": "wave", "seed": 1302, "repeats_per_profile": 6}
+    ],
+    "validation": [
+      {"surface": "flat", "seed": 2301, "repeats_per_profile": 3},
+      {"surface": "wave", "seed": 2302, "repeats_per_profile": 3}
+    ],
+    "confirmation": [
+      {"surface": "flat", "seed": 3301, "repeats_per_profile": 8},
+      {"surface": "wave", "seed": 3302, "repeats_per_profile": 8},
+      {"surface": "uneven", "seed": 3303, "repeats_per_profile": 6}
+    ]
+  },
+  "profiles": ["steady", "speed_change", "turn", "combined"],
+  "exclusion": "Exclude and report entire episodes with an environment reset, missing required samples or nonfinite data. Surface and profile counts remain visible.",
+  "primary_endpoint": "Relative reduction of the pooled p95 RMS pixel spread in the same 20 ms exposure, paired by run, versus the selected learned IMU+command baseline. Flat and wave are pooled. Uneven is reported separately as held-out-surface transfer.",
+  "target_effect": "5% relative p95 reduction is the engineering target for this simulation. A positive estimate alone is descriptive. Report paired, surface-stratified 95% bootstrap intervals by complete run and report all attempted cases.",
+  "baselines": ["periodic", "gyro_command", "learned_imu_command"],
+  "learned_objectives": ["pose_residual", "exposure_cost"],
+  "common_features": ["IMU", "velocity_command"],
+  "ablations": ["common", "common+joints", "common+contacts", "common+joints+contacts"],
+  "selection": "Select the full model and a separately competitive learned IMU+command baseline on validation only, by lowest pooled p95 over flat and wave. Use the selected full-model objective for sensor ablations. Save the chosen objectives, training/validation input hashes, model state and code hashes before reading confirmation data.",
+  "secondary_endpoints": [
+    "Median RMS pixel spread and p95 versus gyro+command and periodic",
+    "p95 by surface and prescribed motion profile",
+    "p95 for decisions around foot touchdowns and changes in velocity command",
+    "Image-domain check and cadence violations",
+    "Run completion rate and candidate schedule with hindsight as a diagnostic"
+  ],
+  "image_replay": {"slot_stride": 10, "metric": "PSNR to each exposure's synthetic sharp midpoint frame"},
+  "event_labels": {
+    "contact": "A foot load rises past 10 N from a prior load at or below 10 N and stays above 10 N for at least 10 ms. A 40 ms zero-to-positive refractory window prevents repeated counts from chatter. Mark decision times within 50 ms of a resulting event, only for evaluation.",
+    "command": "A velocity command changes by at least 0.01 m/s on either horizontal axis or 0.01 rad/s in yaw at the locomotion step. Mark decision times within 50 ms of the change, only for evaluation."
+  }
+}

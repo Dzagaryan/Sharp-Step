@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "question": "Can a causal gate learn when joint and foot signals reduce upper-tail image-plane blur, improving on both an IMU+command forecast and the static full forecast?",
+  "base_models": "Use the objectives, weights and camera depth prior from runs/novelty-frozen-v1. Do not refit base models for this study.",
+  "splits": {
+    "calibration": [
+      {"surface": "flat", "seeds": [4301, 4302, 4303], "repeats_per_profile": 3},
+      {"surface": "wave", "seeds": [4311, 4312, 4313], "repeats_per_profile": 3}
+    ],
+    "confirmation": [
+      {"surface": "flat", "seeds": [5301, 5302, 5303, 5304, 5305, 5306], "repeats_per_profile": 2},
+      {"surface": "wave", "seeds": [5311, 5312, 5313, 5314, 5315, 5316], "repeats_per_profile": 2},
+      {"surface": "uneven", "seeds": [5321, 5322, 5323, 5324], "repeats_per_profile": 2}
+    ]
+  },
+  "profiles": ["steady", "speed_change", "turn", "combined"],
+  "timing": "20 ms exposure, one frame per 100 ms slot, 5/15/25/35/45 ms candidates and measured intervals 80–120 ms. The first and last frames of every episode use the middle candidate in all methods, giving an exact common mean FPS of 10. The other decisions use at most 100 ms of available sensor history and the previous selected offset.",
+  "objective": "Calibrate a tail threshold as the pooled p95 realized RMS spread of IMU+command with fixed endpoints on calibration episodes. For each interior decision and each possible previous offset, compute the feasible recommendation of each base model. Where recommendations differ, regress positive-part tail loss of the IMU+command recommendation minus positive-part tail loss of the alternative on causal inputs, using the fixed ridge penalty 0.015. The decision selects the eligible expert with largest strictly positive predicted gain, or IMU+command if none; disagreement is required for eligibility. Each choice is made before reading the realized cost.",
+  "gate_inputs": "All gates see IMU angular-speed RMS, angular-speed-vector variability, acceleration-vector variability, current commanded translation speed, absolute yaw rate and command change over the last 100 ms. For the proposed pair of offsets they see signed offset difference, each model's preference margin between the recommendations and the RMS disagreement of centered scores. The joints gate and full gate additionally see joint-speed RMS and joint-speed variability. The feet gate and full gate additionally see current and historical mean number of feet above 10 N and mean standard deviation of log-loads. Surface, motion profile, episode ID and reference trajectory are excluded from inference.",
+  "variants": "Static periodic, gyro+command, learned IMU+command, IMU+command+joints, IMU+command+feet and IMU+command+both. Adaptive joints adds only a joint-aware alternative; adaptive feet adds only a foot-aware alternative; adaptive all offers joints, feet and the full alternative. Gate training and thresholds are identical across adaptive policies.",
+  "primary": "On the independent flat/wave test, report pooled p95 adaptive-all reduction vs both learned IMU+command and static full with paired 95% bootstrap resampling whole seed batches within surface. Claim adaptive improvement over both comparators only if both intervals are wholly above zero. The engineering target vs learned IMU+command remains 5%. Report all outcomes including underperformance.",
+  "secondary": "Same comparisons for held-out uneven surface and motion profiles; report all static/adaptive ablations and gyro/periodic comparisons, gate selections by run and profile, equal cadence, and completion/reset counts. The uneven family was observed in the preceding study; this test holds out independent terrain geometries from the gate. Few seed batches bound uncertainty; secondary comparisons are descriptive.",
+  "exclusions": "Exclude entire episodes flagged as reset by the matching upstream recorder and report their IDs. An invalid recording is a failed batch, to be repaired before the confirmation analysis; no selective omission. Freeze model, protocol and source hashes before recording any confirmation batch."
+}

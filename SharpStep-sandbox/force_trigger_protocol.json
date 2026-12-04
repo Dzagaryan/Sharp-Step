@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "question": "Does the frozen SharpStep predictor reduce upper-tail image motion relative to a reactive force-balance trigger with the same capture budget?",
+  "prior_art": {
+    "url": "https://github.com/isri-aist/ros_biped_synchronizer/tree/e938ec82c83f119259864f05455eef5ec8ba156f",
+    "adaptation": "The published HRP5P node triggers when the difference in vertical loads of the two feet is small. For a quadruped compare normalized summed loads between left/right sides or between diagonal leg pairs. Retain the better grouping from validation. The bounded candidate window and fixed cadence fallback are required for a fair comparison."
+  },
+  "timing": {
+    "exposure_ms": 20,
+    "slot_ms": 100,
+    "candidate_offsets_ms": [5, 15, 25, 35, 45],
+    "candidate_minimum_lead_ms": 5,
+    "max_offset_change_ms": 10,
+    "endpoint_offset_ms": 25
+  },
+  "calibration": "Use both original novelty validation batches (seeds 2301, 2302). Frozen predictive models and scene prior use the original training and are never refit. Calibrate each reactive comparator separately by smallest realized pooled p95 on the two validation batches, with first candidate in the published grid breaking ties.",
+  "force_balance": {
+    "foot_groups": [["FL_foot", "RL_foot"], ["FL_foot", "RR_foot"]],
+    "normalized_imbalance_thresholds": [0.05, 0.15, 0.25, 0.4, 0.6],
+    "min_total_load_n": 10
+  },
+  "late_gyro": {
+    "gyro_norm_validation_quantiles": [0.15, 0.3, 0.45, 0.6, 0.75, 0.9]
+  },
+  "reactive_rule": "Visit cadence-feasible candidates in increasing time order. At each candidate minus 5 ms, use only the measured signal at that instant. Trigger at the first feasible candidate passing the threshold; otherwise pick the last feasible candidate. First and last exposures of every method use 25 ms. Guard the preceding choice so that the final exposure stays feasible.",
+  "confirmation": [
+    {"surface": "flat", "seeds": [6301, 6302, 6303, 6304], "repeats_per_profile": 3},
+    {"surface": "wave", "seeds": [6311, 6312, 6313, 6314], "repeats_per_profile": 3},
+    {"surface": "uneven", "seeds": [6321, 6322, 6323], "repeats_per_profile": 2}
+  ],
+  "profiles": ["steady", "speed_change", "turn", "combined"],
+  "primary": "Relative reduction of pooled p95 image-plane RMS spread for frozen full SharpStep versus reactive force balance on flat/wave. Bootstrap 2000 paired whole seed batches stratified by surface. Report all attempts and preserve unexpected results. Separately report against reactive gyro, stationary periodic, early gyro+command, learned IMU+command and both sensor ablations. Uneven terrain and movement profiles are secondary.",
+  "integrity": "Hash protocol, code, frozen predictors, and threshold calibration inputs before any confirmation batch. Accept only the named seed batches and compatible recorder/configuration. Exclude and report full episodes flagged as simulation resets. Report threshold qualification rates separate from the performance results. The inferred benefit of the learning method remains scoped to these virtual camera exposures."
+}

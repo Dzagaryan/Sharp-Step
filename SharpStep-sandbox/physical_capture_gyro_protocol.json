@@ -1,0 +1,9 @@
+{
+  "format_version": 3,
+  "question": "Does adding joints and contacts improve next-frame tracking versus IMU and command and a late gyro trigger at the same exposure and frame budget?",
+  "base_protocol": "Use the original controlled capture settings, measured exposure edges and matched route blocks. Add late_gyro using the same candidate offsets, interval guard, fixed centre endpoints and maximum input age.",
+  "late_policy": "During the frozen polling window for each legal candidate, use the newest causal gyro sample. If its angular speed is at or below the frozen threshold, select that candidate. Otherwise evaluate the next legal start. The last legal candidate is the fallback. The run records both the 100 ms slot anchor and the actual candidate-evaluation timestamp. Use only telemetry whose availability timestamp is at or before evaluation.",
+  "calibration": "Supply a positive rad/s threshold from the camera pilot or name the calibration file used for a software dry run. Decide the threshold, lead, cadence guard, poll margin and sample-age limit before locking the held-out plan. Never fit the threshold from held-out image outcomes.",
+  "design": "Each complete route block includes all seven methods. A full order cycle contains 14 blocks and balances method position and ordered immediate neighbors. Pilot plans use one declared block.",
+  "primary": "Use the frozen forward-backward feature-track survival metric. Report matched differences in percentage points for full versus learned IMU and command and full versus late gyro. Report the pre-existing comparisons as well. Keep failed run counts and measured timing. Withhold image comparisons when the timing or replay audit fails."
+}
