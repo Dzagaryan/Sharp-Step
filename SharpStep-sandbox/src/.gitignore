@@ -1,0 +1,16 @@
+# Some archived source trees have a nested runs directory.
+!runs/
+
+__pycache__/
+*.py[cod]
+
+# Keep experiment data, checkpoints and archives in the run directories.
+*.npy
+*.npz
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
