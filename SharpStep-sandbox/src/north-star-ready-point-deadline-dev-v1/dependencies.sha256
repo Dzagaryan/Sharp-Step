@@ -1,0 +1,17 @@
+e6ffdd5e3c23d1e375986a74883e897c530f25a1e06485c4cf131000ca88a4cb  ../north-star-ready-point-prospective-v1/native.py
+42fa3459b514e24dd754f0c3e534ef1dbdb8d9b4f68e1284cb331a035cfee502  ../north-star-affine-ready-notify-dev-v1/native.py
+6a044e6188daff557c0a71a89b55858ca73d2a838e540f3f29ead214dc6a8313  ../north-star-affine-native-point-dev-v1/native.py
+f061f43ad184aced97497f7d17e2f9062fae086bf79fdb864e1ecf2818edf6d7  ../north-star-affine-native-point-dev-v1/point.py
+b42898bb86f3d6fdf65f0aa2cbb893da70215462562de3f422134b0a40b2e55f  ../north-star-affine-native-point-dev-v1/ray.py
+c35f675c26fdbf6c94f8c5f92ce2c0ee76ed90b62ed8834ad7c832459e415b2f  ../north-star-ready-point-prospective-v1/cases/prospective-01-ready-affine/events.json
+bccb050d6d3628724c7b3229309c81397dcbabb11a816ef9d4d4feb45db117af  ../north-star-ready-point-prospective-v1/cases/prospective-02-ready-affine/events.json
+1cf362a94169fa4861e3c3bfcd7627e392817eb18f780caea0f4800552633240  ../north-star-ready-point-prospective-v1/cases/prospective-03-ready-affine/events.json
+72c8af271480b0c93d8aed2ab84ee2f7e09899cf7e2053c845b141941a3ebce5  ../north-star-ready-point-prospective-v1/cases/prospective-04-ready-affine/events.json
+41da1defbc9a24c5aa60fb17170e146058ce740a892d2115b299f387a3746e51  ../north-star-ready-point-prospective-v1/cases/prospective-05-ready-affine/events.json
+eabdcff0364e9dbf588b053135591adc8f943582eea020c4dc1c5ccd41ee15a5  ../north-star-ready-point-prospective-v1/cases/prospective-06-ready-affine/events.json
+13be01aa998f1c81d39814950262730765e5481e7f9577bac22e170b42170e90  ../north-star-ready-point-prospective-v1/cases/prospective-01-ready-affine/actors.npz
+58e35f40253aff74ecba37411c83d6a94f766b3c7fdc429f437bdc198f5dfe7b  ../north-star-ready-point-prospective-v1/cases/prospective-02-ready-affine/actors.npz
+074a55d9538042a684d90253cf32af90777ffd55fe8bb1d13319f2536387a496  ../north-star-ready-point-prospective-v1/cases/prospective-03-ready-affine/actors.npz
+7146c777e42f77526d4f79a917ee79945568a5e5016abb7be3478a43b687b091  ../north-star-ready-point-prospective-v1/cases/prospective-04-ready-affine/actors.npz
+68ca94cb9e63d8d63ed0b9ce49b3ea1e9b36b11609ac98caf067aee5534000d5  ../north-star-ready-point-prospective-v1/cases/prospective-05-ready-affine/actors.npz
+9f3160a1088c09af491c0d2b59235efdddb1a92f7764ac9c0dbc68137479b57e  ../north-star-ready-point-prospective-v1/cases/prospective-06-ready-affine/actors.npz

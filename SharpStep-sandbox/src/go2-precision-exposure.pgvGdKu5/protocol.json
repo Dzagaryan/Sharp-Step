@@ -1,0 +1,16 @@
+{
+  "question": "Do frozen SharpStep predictors add value on a flat Go2 route after tightening the motion controller?",
+  "scope": "Independent flat-ground transfer check at 0.9 m/s using the same locomotion checkpoint, lateral centre of mass, and virtual camera mount in both conditions.",
+  "modes": ["baseline", "lateral_pi"],
+  "initial_scene_seed": 7100,
+  "reset_seeds": [7101, 7102, 7103, 7104, 7105, 7106],
+  "environments_per_seed": 4,
+  "warmup_s": 2,
+  "recorded_s": 12,
+  "command_vx_m_s": 0.9,
+  "timing": {"exposure_ms": 20, "average_fps": 10, "interval_ms": [90, 110], "candidate_offsets_ms": [5, 15, 25, 35, 45]},
+  "primary": "Pooled p95 simulated image-plane RMS spread of the full predictor versus learned IMU and command in lateral_pi. Report a descriptive paired 95% interval by resampling entire reset-seed batches.",
+  "secondary": "Report periodic, early gyro plus command, frozen reactive gyro and force thresholds, joints and contacts ablations, and the previous line controller. Compare schedules within the same recorded trajectory.",
+  "integrity": "Keep the published benchmark, calibration, and scripts intact. Freeze both controllers, analysis code, sources and existing predictor weights before these recordings. Exclude whole reset episodes, report their indices, and use common surviving simulated environments for comparisons across controllers.",
+  "uncertainty_scope": "Both conditions reuse one set of four initialized virtual robots. Intervals condition on this scene and describe reset seeds."
+}

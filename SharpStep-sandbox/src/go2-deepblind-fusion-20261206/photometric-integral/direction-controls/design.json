@@ -1,0 +1,8 @@
+{
+  "photometric-integral/fits/center_ratio-full-6261201/best.pt": "185f9c18049cc82db507f57ca087c5bfa27040f45307291fed20a2452d57a1c8",
+  "photometric-integral/fits/center_ratio-rgb-6261201/best.pt": "7cf6b9fade8d791a3c7363922f71d21f6949362773c287556cced5ba26cefbf6",
+  "photometric-integral/direction-controls/protocol.txt": "26708c6ad33933fe09720e31c57b3496a2291b7947f76b121d811b8b68997693",
+  "photometric_direction_controls.py": "b428a4d467781704ec69a93241243b9d3367b4ba924fbcea7f5efec0f5a02b95",
+  "photometric-integral/gate-diagnostic/center_ratio.csv": "493b605b6ab3093930730b41da3f3b622e9e52a72c3be1946b6a9c5067fa4802",
+  "groups/maneuvers-development.csv": "9de31ac37c11893fe18df6a6cd601fed5a8051cc32f9af47ce6f8badefed6dd0"
+}

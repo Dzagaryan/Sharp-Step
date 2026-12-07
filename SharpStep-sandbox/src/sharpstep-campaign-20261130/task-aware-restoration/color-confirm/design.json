@@ -1,0 +1,2162 @@
+{
+ "duration_s": 5,
+ "warmup_s": 2,
+ "sample_hz": 200,
+ "control_hz": 50,
+ "observer_transport_ms": 0,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "fps": 30,
+ "width": 384,
+ "height": 216,
+ "exposures_ms": [
+  20
+ ],
+ "readout_ms": 0,
+ "reference_clock": "frame centers in [0,5) at (0.5+frame_id)/30 after warmup",
+ "clips": [
+  {
+   "clip_id": "001",
+   "seed": 97531001,
+   "scene_seed": 98431001,
+   "trajectory_group_id": "color-native-97531001",
+   "initial_pose": {
+    "x": 0.08651,
+    "y": 0.25638,
+    "yaw": -0.05053
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.33067,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.33067,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "002",
+   "seed": 97531002,
+   "scene_seed": 98431002,
+   "trajectory_group_id": "color-native-97531002",
+   "initial_pose": {
+    "x": -0.18585,
+    "y": -0.19298,
+    "yaw": -0.01889
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.35425,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.35425,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "003",
+   "seed": 97531003,
+   "scene_seed": 98431003,
+   "trajectory_group_id": "color-native-97531003",
+   "initial_pose": {
+    "x": 0.1331,
+    "y": 0.07313,
+    "yaw": 0.11842
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.41048,
+     0.0,
+     0.0
+    ],
+    [
+     1.22395,
+     0.41048,
+     0.0,
+     0.0
+    ],
+    [
+     1.52395,
+     0.41048,
+     0.0,
+     -0.27052
+    ],
+    [
+     3.8,
+     0.41048,
+     0.0,
+     -0.27052
+    ],
+    [
+     4.15,
+     0.41048,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.41048,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "004",
+   "seed": 97531004,
+   "scene_seed": 98431004,
+   "trajectory_group_id": "color-native-97531004",
+   "initial_pose": {
+    "x": 0.20628,
+    "y": -0.18722,
+    "yaw": -0.13626
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.21658,
+     0.0,
+     0.0
+    ],
+    [
+     1.14247,
+     0.21658,
+     0.0,
+     0.0
+    ],
+    [
+     1.54247,
+     0.21658,
+     0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.21658,
+     0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.21658,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.21658,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "005",
+   "seed": 97531005,
+   "scene_seed": 98431005,
+   "trajectory_group_id": "color-native-97531005",
+   "initial_pose": {
+    "x": -0.08181,
+    "y": -0.0624,
+    "yaw": 0.14793
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.19209,
+     0.0,
+     0.0
+    ],
+    [
+     1.3117,
+     0.19209,
+     0.0,
+     0.0
+    ],
+    [
+     1.8617,
+     0.40387,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.40387,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.19209,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.19209,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "006",
+   "seed": 97531006,
+   "scene_seed": 98431006,
+   "trajectory_group_id": "color-native-97531006",
+   "initial_pose": {
+    "x": -0.06366,
+    "y": -0.22196,
+    "yaw": -0.11191
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.43637,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.43637,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "007",
+   "seed": 97531007,
+   "scene_seed": 98431007,
+   "trajectory_group_id": "color-native-97531007",
+   "initial_pose": {
+    "x": -0.08628,
+    "y": -0.00857,
+    "yaw": 0.03181
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.41393,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.41393,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "008",
+   "seed": 97531008,
+   "scene_seed": 98431008,
+   "trajectory_group_id": "color-native-97531008",
+   "initial_pose": {
+    "x": -0.29842,
+    "y": 0.16909,
+    "yaw": -0.15769
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.42452,
+     0.0,
+     0.0
+    ],
+    [
+     1.17327,
+     0.42452,
+     0.0,
+     0.0
+    ],
+    [
+     1.47327,
+     0.42452,
+     0.0,
+     -0.39822
+    ],
+    [
+     3.8,
+     0.42452,
+     0.0,
+     -0.39822
+    ],
+    [
+     4.15,
+     0.42452,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.42452,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "009",
+   "seed": 97531009,
+   "scene_seed": 98431009,
+   "trajectory_group_id": "color-native-97531009",
+   "initial_pose": {
+    "x": -0.29816,
+    "y": 0.09397,
+    "yaw": -0.0837
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.23629,
+     0.0,
+     0.0
+    ],
+    [
+     1.30838,
+     0.23629,
+     0.0,
+     0.0
+    ],
+    [
+     1.70838,
+     0.23629,
+     -0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.23629,
+     -0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.23629,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.23629,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "010",
+   "seed": 97531010,
+   "scene_seed": 98431010,
+   "trajectory_group_id": "color-native-97531010",
+   "initial_pose": {
+    "x": 0.26933,
+    "y": -0.18485,
+    "yaw": -0.03192
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.24813,
+     0.0,
+     0.0
+    ],
+    [
+     1.09715,
+     0.24813,
+     0.0,
+     0.0
+    ],
+    [
+     1.64715,
+     0.33321,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.33321,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.24813,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.24813,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "011",
+   "seed": 97531011,
+   "scene_seed": 98431011,
+   "trajectory_group_id": "color-native-97531011",
+   "initial_pose": {
+    "x": -0.11434,
+    "y": -0.26972,
+    "yaw": -0.17807
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.42757,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.42757,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "012",
+   "seed": 97531012,
+   "scene_seed": 98431012,
+   "trajectory_group_id": "color-native-97531012",
+   "initial_pose": {
+    "x": -0.18635,
+    "y": -0.12943,
+    "yaw": -0.10211
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.40714,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.40714,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "013",
+   "seed": 97531013,
+   "scene_seed": 98431013,
+   "trajectory_group_id": "color-native-97531013",
+   "initial_pose": {
+    "x": -0.12982,
+    "y": -0.25689,
+    "yaw": 0.15983
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.48558,
+     0.0,
+     0.0
+    ],
+    [
+     1.13259,
+     0.48558,
+     0.0,
+     0.0
+    ],
+    [
+     1.43259,
+     0.48558,
+     0.0,
+     -0.44611
+    ],
+    [
+     3.8,
+     0.48558,
+     0.0,
+     -0.44611
+    ],
+    [
+     4.15,
+     0.48558,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.48558,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "014",
+   "seed": 97531014,
+   "scene_seed": 98431014,
+   "trajectory_group_id": "color-native-97531014",
+   "initial_pose": {
+    "x": 0.29243,
+    "y": -0.15694,
+    "yaw": 0.11487
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.22292,
+     0.0,
+     0.0
+    ],
+    [
+     1.1121,
+     0.22292,
+     0.0,
+     0.0
+    ],
+    [
+     1.5121,
+     0.22292,
+     0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.22292,
+     0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.22292,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.22292,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "015",
+   "seed": 97531015,
+   "scene_seed": 98431015,
+   "trajectory_group_id": "color-native-97531015",
+   "initial_pose": {
+    "x": -0.24133,
+    "y": -0.14453,
+    "yaw": 0.12458
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.27824,
+     0.0,
+     0.0
+    ],
+    [
+     1.10045,
+     0.27824,
+     0.0,
+     0.0
+    ],
+    [
+     1.65045,
+     0.33789,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.33789,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.27824,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.27824,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "016",
+   "seed": 97531016,
+   "scene_seed": 98431016,
+   "trajectory_group_id": "color-native-97531016",
+   "initial_pose": {
+    "x": -0.16112,
+    "y": 0.05299,
+    "yaw": -0.09756
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.38613,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.38613,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "017",
+   "seed": 97531017,
+   "scene_seed": 98431017,
+   "trajectory_group_id": "color-native-97531017",
+   "initial_pose": {
+    "x": -0.11747,
+    "y": -0.0431,
+    "yaw": 0.04885
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.39483,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.39483,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "018",
+   "seed": 97531018,
+   "scene_seed": 98431018,
+   "trajectory_group_id": "color-native-97531018",
+   "initial_pose": {
+    "x": -0.21379,
+    "y": 0.04813,
+    "yaw": -0.05407
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.41007,
+     0.0,
+     0.0
+    ],
+    [
+     1.00833,
+     0.41007,
+     0.0,
+     0.0
+    ],
+    [
+     1.30833,
+     0.41007,
+     0.0,
+     0.25544
+    ],
+    [
+     3.8,
+     0.41007,
+     0.0,
+     0.25544
+    ],
+    [
+     4.15,
+     0.41007,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.41007,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "019",
+   "seed": 97531019,
+   "scene_seed": 98431019,
+   "trajectory_group_id": "color-native-97531019",
+   "initial_pose": {
+    "x": 0.17832,
+    "y": -0.01239,
+    "yaw": -0.09244
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.25711,
+     0.0,
+     0.0
+    ],
+    [
+     1.24062,
+     0.25711,
+     0.0,
+     0.0
+    ],
+    [
+     1.64062,
+     0.25711,
+     -0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.25711,
+     -0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.25711,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.25711,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "020",
+   "seed": 97531020,
+   "scene_seed": 98431020,
+   "trajectory_group_id": "color-native-97531020",
+   "initial_pose": {
+    "x": -0.14719,
+    "y": -0.01076,
+    "yaw": -0.19778
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.26029,
+     0.0,
+     0.0
+    ],
+    [
+     1.46053,
+     0.26029,
+     0.0,
+     0.0
+    ],
+    [
+     2.01053,
+     0.40843,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.40843,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.26029,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.26029,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "021",
+   "seed": 97531021,
+   "scene_seed": 98431021,
+   "trajectory_group_id": "color-native-97531021",
+   "initial_pose": {
+    "x": 0.03387,
+    "y": -0.07579,
+    "yaw": 0.19971
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.4746,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.4746,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "022",
+   "seed": 97531022,
+   "scene_seed": 98431022,
+   "trajectory_group_id": "color-native-97531022",
+   "initial_pose": {
+    "x": 0.18589,
+    "y": -0.02944,
+    "yaw": 0.16412
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.3842,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.3842,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "023",
+   "seed": 97531023,
+   "scene_seed": 98431023,
+   "trajectory_group_id": "color-native-97531023",
+   "initial_pose": {
+    "x": 0.2077,
+    "y": -0.06778,
+    "yaw": -0.16267
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.40076,
+     0.0,
+     0.0
+    ],
+    [
+     1.30665,
+     0.40076,
+     0.0,
+     0.0
+    ],
+    [
+     1.60665,
+     0.40076,
+     0.0,
+     0.34003
+    ],
+    [
+     3.8,
+     0.40076,
+     0.0,
+     0.34003
+    ],
+    [
+     4.15,
+     0.40076,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.40076,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "024",
+   "seed": 97531024,
+   "scene_seed": 98431024,
+   "trajectory_group_id": "color-native-97531024",
+   "initial_pose": {
+    "x": -0.02996,
+    "y": 0.02672,
+    "yaw": -0.09459
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.25345,
+     0.0,
+     0.0
+    ],
+    [
+     1.14616,
+     0.25345,
+     0.0,
+     0.0
+    ],
+    [
+     1.54616,
+     0.25345,
+     -0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.25345,
+     -0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.25345,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.25345,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "025",
+   "seed": 97531025,
+   "scene_seed": 98431025,
+   "trajectory_group_id": "color-native-97531025",
+   "initial_pose": {
+    "x": -0.03817,
+    "y": 0.26755,
+    "yaw": 0.02056
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.24283,
+     0.0,
+     0.0
+    ],
+    [
+     1.28072,
+     0.24283,
+     0.0,
+     0.0
+    ],
+    [
+     1.83072,
+     0.36716,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.36716,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.24283,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.24283,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "026",
+   "seed": 97531026,
+   "scene_seed": 98431026,
+   "trajectory_group_id": "color-native-97531026",
+   "initial_pose": {
+    "x": 0.06323,
+    "y": -0.14026,
+    "yaw": -0.14687
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.42771,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.42771,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "027",
+   "seed": 97531027,
+   "scene_seed": 98431027,
+   "trajectory_group_id": "color-native-97531027",
+   "initial_pose": {
+    "x": 0.25758,
+    "y": -0.08317,
+    "yaw": 0.16718
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.41061,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.41061,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "028",
+   "seed": 97531028,
+   "scene_seed": 98431028,
+   "trajectory_group_id": "color-native-97531028",
+   "initial_pose": {
+    "x": 0.13492,
+    "y": -0.06577,
+    "yaw": 0.05472
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.34828,
+     0.0,
+     0.0
+    ],
+    [
+     1.35795,
+     0.34828,
+     0.0,
+     0.0
+    ],
+    [
+     1.65795,
+     0.34828,
+     0.0,
+     0.49859
+    ],
+    [
+     3.8,
+     0.34828,
+     0.0,
+     0.49859
+    ],
+    [
+     4.15,
+     0.34828,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.34828,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "029",
+   "seed": 97531029,
+   "scene_seed": 98431029,
+   "trajectory_group_id": "color-native-97531029",
+   "initial_pose": {
+    "x": 0.194,
+    "y": 0.04893,
+    "yaw": 0.13964
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.19622,
+     0.0,
+     0.0
+    ],
+    [
+     1.01831,
+     0.19622,
+     0.0,
+     0.0
+    ],
+    [
+     1.41831,
+     0.19622,
+     -0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.19622,
+     -0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.19622,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.19622,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "030",
+   "seed": 97531030,
+   "scene_seed": 98431030,
+   "trajectory_group_id": "color-native-97531030",
+   "initial_pose": {
+    "x": -0.03309,
+    "y": 0.17034,
+    "yaw": -0.13716
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.20022,
+     0.0,
+     0.0
+    ],
+    [
+     1.09521,
+     0.20022,
+     0.0,
+     0.0
+    ],
+    [
+     1.64521,
+     0.45551,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.45551,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.20022,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.20022,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "031",
+   "seed": 97531031,
+   "scene_seed": 98431031,
+   "trajectory_group_id": "color-native-97531031",
+   "initial_pose": {
+    "x": 0.28998,
+    "y": -0.12343,
+    "yaw": -0.06696
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.42771,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.42771,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "032",
+   "seed": 97531032,
+   "scene_seed": 98431032,
+   "trajectory_group_id": "color-native-97531032",
+   "initial_pose": {
+    "x": -0.15442,
+    "y": 0.22476,
+    "yaw": 0.00979
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.37418,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.37418,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "033",
+   "seed": 97531033,
+   "scene_seed": 98431033,
+   "trajectory_group_id": "color-native-97531033",
+   "initial_pose": {
+    "x": -0.00311,
+    "y": 0.26988,
+    "yaw": 0.1725
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.32347,
+     0.0,
+     0.0
+    ],
+    [
+     1.28098,
+     0.32347,
+     0.0,
+     0.0
+    ],
+    [
+     1.58098,
+     0.32347,
+     0.0,
+     -0.39437
+    ],
+    [
+     3.8,
+     0.32347,
+     0.0,
+     -0.39437
+    ],
+    [
+     4.15,
+     0.32347,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.32347,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "034",
+   "seed": 97531034,
+   "scene_seed": 98431034,
+   "trajectory_group_id": "color-native-97531034",
+   "initial_pose": {
+    "x": 0.14444,
+    "y": 0.11243,
+    "yaw": 0.13713
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.18427,
+     0.0,
+     0.0
+    ],
+    [
+     1.17984,
+     0.18427,
+     0.0,
+     0.0
+    ],
+    [
+     1.57984,
+     0.18427,
+     0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.18427,
+     0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.18427,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.18427,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "035",
+   "seed": 97531035,
+   "scene_seed": 98431035,
+   "trajectory_group_id": "color-native-97531035",
+   "initial_pose": {
+    "x": -0.03934,
+    "y": 0.22447,
+    "yaw": 0.038
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.24249,
+     0.0,
+     0.0
+    ],
+    [
+     1.46587,
+     0.24249,
+     0.0,
+     0.0
+    ],
+    [
+     2.01587,
+     0.32834,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.32834,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.24249,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.24249,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "036",
+   "seed": 97531036,
+   "scene_seed": 98431036,
+   "trajectory_group_id": "color-native-97531036",
+   "initial_pose": {
+    "x": 0.02613,
+    "y": 0.26071,
+    "yaw": -0.18311
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.425,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.425,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "037",
+   "seed": 97531037,
+   "scene_seed": 98431037,
+   "trajectory_group_id": "color-native-97531037",
+   "initial_pose": {
+    "x": -0.22445,
+    "y": 0.01472,
+    "yaw": -0.00378
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.46887,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.46887,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "038",
+   "seed": 97531038,
+   "scene_seed": 98431038,
+   "trajectory_group_id": "color-native-97531038",
+   "initial_pose": {
+    "x": 0.11622,
+    "y": -0.28325,
+    "yaw": 0.0865
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.33181,
+     0.0,
+     0.0
+    ],
+    [
+     1.16288,
+     0.33181,
+     0.0,
+     0.0
+    ],
+    [
+     1.46288,
+     0.33181,
+     0.0,
+     -0.23565
+    ],
+    [
+     3.8,
+     0.33181,
+     0.0,
+     -0.23565
+    ],
+    [
+     4.15,
+     0.33181,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.33181,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "039",
+   "seed": 97531039,
+   "scene_seed": 98431039,
+   "trajectory_group_id": "color-native-97531039",
+   "initial_pose": {
+    "x": -0.23922,
+    "y": -0.17615,
+    "yaw": -0.07073
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.28438,
+     0.0,
+     0.0
+    ],
+    [
+     1.00403,
+     0.28438,
+     0.0,
+     0.0
+    ],
+    [
+     1.40403,
+     0.28438,
+     0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.28438,
+     0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.28438,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.28438,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "040",
+   "seed": 97531040,
+   "scene_seed": 98431040,
+   "trajectory_group_id": "color-native-97531040",
+   "initial_pose": {
+    "x": 0.08194,
+    "y": -0.01449,
+    "yaw": 0.00838
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.22763,
+     0.0,
+     0.0
+    ],
+    [
+     1.47499,
+     0.22763,
+     0.0,
+     0.0
+    ],
+    [
+     2.02499,
+     0.34351,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.34351,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.22763,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.22763,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "041",
+   "seed": 97531041,
+   "scene_seed": 98431041,
+   "trajectory_group_id": "color-native-97531041",
+   "initial_pose": {
+    "x": -0.17769,
+    "y": -0.23037,
+    "yaw": -0.08863
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "straight",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.40022,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.40022,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "042",
+   "seed": 97531042,
+   "scene_seed": 98431042,
+   "trajectory_group_id": "color-native-97531042",
+   "initial_pose": {
+    "x": -0.00873,
+    "y": 0.15137,
+    "yaw": -0.14932
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "accelerate_brake",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.4,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.37098,
+     0.0,
+     0.0
+    ],
+    [
+     3.5,
+     0.37098,
+     0.0,
+     0.0
+    ],
+    [
+     4.15,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "043",
+   "seed": 97531043,
+   "scene_seed": 98431043,
+   "trajectory_group_id": "color-native-97531043",
+   "initial_pose": {
+    "x": 0.08629,
+    "y": -0.08518,
+    "yaw": -0.18646
+   },
+   "surface": "flat",
+   "split": "confirmation",
+   "profile": "turn",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.36704,
+     0.0,
+     0.0
+    ],
+    [
+     1.47349,
+     0.36704,
+     0.0,
+     0.0
+    ],
+    [
+     1.77349,
+     0.36704,
+     0.0,
+     -0.25956
+    ],
+    [
+     3.8,
+     0.36704,
+     0.0,
+     -0.25956
+    ],
+    [
+     4.15,
+     0.36704,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.36704,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "044",
+   "seed": 97531044,
+   "scene_seed": 98431044,
+   "trajectory_group_id": "color-native-97531044",
+   "initial_pose": {
+    "x": -0.29029,
+    "y": 0.07714,
+    "yaw": -0.12166
+   },
+   "surface": "wave",
+   "split": "confirmation",
+   "profile": "lateral",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.20087,
+     0.0,
+     0.0
+    ],
+    [
+     1.33652,
+     0.20087,
+     0.0,
+     0.0
+    ],
+    [
+     1.73652,
+     0.20087,
+     0.18,
+     0.0
+    ],
+    [
+     3.7,
+     0.20087,
+     0.18,
+     0.0
+    ],
+    [
+     4.15,
+     0.20087,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.20087,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "clip_id": "045",
+   "seed": 97531045,
+   "scene_seed": 98431045,
+   "trajectory_group_id": "color-native-97531045",
+   "initial_pose": {
+    "x": -0.16594,
+    "y": 0.05157,
+    "yaw": 0.13615
+   },
+   "surface": "uneven",
+   "split": "confirmation",
+   "profile": "changing_speed",
+   "command_waypoints": [
+    [
+     -2.0,
+     0.26388,
+     0.0,
+     0.0
+    ],
+    [
+     1.10846,
+     0.26388,
+     0.0,
+     0.0
+    ],
+    [
+     1.65846,
+     0.41485,
+     0.0,
+     0.0
+    ],
+    [
+     3.3,
+     0.41485,
+     0.0,
+     0.0
+    ],
+    [
+     4.0,
+     0.26388,
+     0.0,
+     0.0
+    ],
+    [
+     5.0,
+     0.26388,
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "frame_ids": [
+  7,
+  22,
+  37,
+  52,
+  67,
+  82,
+  97,
+  112,
+  127,
+  142
+ ],
+ "noise": {
+  "electrons_per_unit": 2500,
+  "read_noise_electrons": 3
+ }
+}

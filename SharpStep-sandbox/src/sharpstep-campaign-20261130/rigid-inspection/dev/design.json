@@ -1,0 +1,614 @@
+{
+ "sample_hz": 200,
+ "control_hz": 50,
+ "warmup_s": 2,
+ "duration_s": 1.8,
+ "observer_transport_ms": 0,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "frames": 18,
+ "subframes": 48,
+ "clips": [
+  {
+   "family": "bodycam-dev-01",
+   "clip_id": "bodycam-dev-01-left",
+   "seed": 99430500,
+   "scene_seed": 99630500,
+   "branch": "left",
+   "surface": "flat",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.09611,
+    "y": -0.04703,
+    "yaw": 0.12665
+   },
+   "depth": 0.987,
+   "bearing": 0.0088,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.62,
+    "start": 0.74,
+    "stop": 1.22,
+    "ramp": 0.04,
+    "vy": 0.53166
+   }
+  },
+  {
+   "family": "bodycam-dev-01",
+   "clip_id": "bodycam-dev-01-right",
+   "seed": 99430500,
+   "scene_seed": 99630500,
+   "branch": "right",
+   "surface": "flat",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.09611,
+    "y": -0.04703,
+    "yaw": 0.12665
+   },
+   "depth": 0.987,
+   "bearing": 0.0088,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.62,
+    "start": 0.74,
+    "stop": 1.22,
+    "ramp": 0.04,
+    "vy": -0.53166
+   }
+  },
+  {
+   "family": "bodycam-dev-02",
+   "clip_id": "bodycam-dev-02-left",
+   "seed": 99430501,
+   "scene_seed": 99630501,
+   "branch": "left",
+   "surface": "wave",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.14278,
+    "y": -0.12631,
+    "yaw": -0.07707
+   },
+   "depth": 0.9002,
+   "bearing": 0.0244,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.68,
+    "start": 0.8,
+    "stop": 1.28,
+    "ramp": 0.04,
+    "vy": 0.48967
+   }
+  },
+  {
+   "family": "bodycam-dev-02",
+   "clip_id": "bodycam-dev-02-right",
+   "seed": 99430501,
+   "scene_seed": 99630501,
+   "branch": "right",
+   "surface": "wave",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.14278,
+    "y": -0.12631,
+    "yaw": -0.07707
+   },
+   "depth": 0.9002,
+   "bearing": 0.0244,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.68,
+    "start": 0.8,
+    "stop": 1.28,
+    "ramp": 0.04,
+    "vy": -0.48967
+   }
+  },
+  {
+   "family": "bodycam-dev-03",
+   "clip_id": "bodycam-dev-03-left",
+   "seed": 99430502,
+   "scene_seed": 99630502,
+   "branch": "left",
+   "surface": "uneven",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.07118,
+    "y": 0.09968,
+    "yaw": 0.00603
+   },
+   "depth": 0.80578,
+   "bearing": -0.0174,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.547
+   }
+  },
+  {
+   "family": "bodycam-dev-03",
+   "clip_id": "bodycam-dev-03-right",
+   "seed": 99430502,
+   "scene_seed": 99630502,
+   "branch": "right",
+   "surface": "uneven",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.07118,
+    "y": 0.09968,
+    "yaw": 0.00603
+   },
+   "depth": 0.80578,
+   "bearing": -0.0174,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.547
+   }
+  },
+  {
+   "family": "bodycam-dev-04",
+   "clip_id": "bodycam-dev-04-left",
+   "seed": 99430503,
+   "scene_seed": 99630503,
+   "branch": "left",
+   "surface": "flat",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.11602,
+    "y": -0.05766,
+    "yaw": 0.01431
+   },
+   "depth": 0.82947,
+   "bearing": 0.0843,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.62,
+    "start": 0.74,
+    "stop": 1.22,
+    "ramp": 0.04,
+    "vy": 0.54814
+   }
+  },
+  {
+   "family": "bodycam-dev-04",
+   "clip_id": "bodycam-dev-04-right",
+   "seed": 99430503,
+   "scene_seed": 99630503,
+   "branch": "right",
+   "surface": "flat",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": -0.11602,
+    "y": -0.05766,
+    "yaw": 0.01431
+   },
+   "depth": 0.82947,
+   "bearing": 0.0843,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.62,
+    "start": 0.74,
+    "stop": 1.22,
+    "ramp": 0.04,
+    "vy": -0.54814
+   }
+  },
+  {
+   "family": "bodycam-dev-05",
+   "clip_id": "bodycam-dev-05-left",
+   "seed": 99430504,
+   "scene_seed": 99630504,
+   "branch": "left",
+   "surface": "wave",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.11518,
+    "y": -0.07586,
+    "yaw": -0.07026
+   },
+   "depth": 0.91928,
+   "bearing": 0.0043,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.68,
+    "start": 0.8,
+    "stop": 1.28,
+    "ramp": 0.04,
+    "vy": 0.46775
+   }
+  },
+  {
+   "family": "bodycam-dev-05",
+   "clip_id": "bodycam-dev-05-right",
+   "seed": 99430504,
+   "scene_seed": 99630504,
+   "branch": "right",
+   "surface": "wave",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.11518,
+    "y": -0.07586,
+    "yaw": -0.07026
+   },
+   "depth": 0.91928,
+   "bearing": 0.0043,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.68,
+    "start": 0.8,
+    "stop": 1.28,
+    "ramp": 0.04,
+    "vy": -0.46775
+   }
+  },
+  {
+   "family": "bodycam-dev-06",
+   "clip_id": "bodycam-dev-06-left",
+   "seed": 99430505,
+   "scene_seed": 99630505,
+   "branch": "left",
+   "surface": "uneven",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.08957,
+    "y": 0.06463,
+    "yaw": -0.1076
+   },
+   "depth": 0.77369,
+   "bearing": 0.1304,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.50588
+   }
+  },
+  {
+   "family": "bodycam-dev-06",
+   "clip_id": "bodycam-dev-06-right",
+   "seed": 99430505,
+   "scene_seed": 99630505,
+   "branch": "right",
+   "surface": "uneven",
+   "profile": "inspect",
+   "initial_pose": {
+    "x": 0.08957,
+    "y": 0.06463,
+    "yaw": -0.1076
+   },
+   "depth": 0.77369,
+   "bearing": 0.1304,
+   "command_waypoints": [
+    [
+     -2.0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.15,
+     0,
+     0,
+     0
+    ],
+    [
+     0.45,
+     0.14,
+     0,
+     0
+    ],
+    [
+     1.8,
+     0.14,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.50588
+   }
+  }
+ ],
+ "arms": [
+  "visual72",
+  "visual144",
+  "gyro72",
+  "gyro144",
+  "feed",
+  "feedplan",
+  "mpc",
+  "plan"
+ ]
+}

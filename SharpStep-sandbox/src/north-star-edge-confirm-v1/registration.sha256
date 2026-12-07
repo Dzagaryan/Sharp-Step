@@ -1,0 +1,7 @@
+182ffe14e683ab09852ffb78a388bcec0347eb12453404e26ae9499752f3965b  physics-design.sha256
+0b6aeceac10cf9efd3ed7387c1fe366f54da38bed505a9353e7736411c7fc307  detector-freeze.sha256
+2d0a8518c0959b12b5c3ff00936635ed24f35cf5a1b4723ac15dd6c31d7e8736  pixel_detector.py
+19aa50156cde13a6b70520ba50eacb0eb53f82ef42f6a3859635375bb3c4a881  threshold.json
+047b73ecf970d1138ce77931458b23484f2f9c4336346e6150ca35517e6ed0c1  ../north-star-window-live-v1/system.py
+14be61df4a7456c3274ad21a7401f2f9db4a6c9a9a06f5ce230c1bc35fa3fad7  ../north-star-window-live-v1/run.py
+1167c12c011b4af9092d054dc2c4db89cfae5fb28994cdd2672a1d5f9d55d9a1  ../north-star-edge-signal-v1/edge.py

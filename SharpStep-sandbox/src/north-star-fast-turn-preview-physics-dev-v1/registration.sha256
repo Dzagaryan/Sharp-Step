@@ -1,0 +1,12 @@
+a0c66d5e3054b9b1501a263abaa79a736ac6be6c37b31ad6f27fbc82ac66aaa5  REGISTRATION.md
+528dc9aa930ffcddbebb3e538ea0a7461ebe6ec4bbeb0022313fe640bed37d6c  design.json
+2b4e166f093c104d21472533fb00216d399c9ee1e72d851044f4bb15a5a89d11  register.py
+ab3e807151e9c3322d6bf551ee3c983bd4344eee2b3da46f5660250117b148d0  native.py
+1d77226ba885fb549827e3c38266ede8a9acf3ba797b89a97ddbd953e2ab60f5  launch.py
+1f37730738a3755d95d889d2879ea714d3732c0b653bb4cc603c1eadc71eff7f  ../go2-gs-controls-v1/calibration.json
+c81b2e08a12e256ba0b65234bcc4a9591e082a8ba95bc7b04d0e73d00eed2ddb  ../../control_gs/motions_isaac.py
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py
+2d44549d68bdb1f77517d4053f9b1a5b0792132a08e056d07a519c8a6d3fb90f  ../north-star-window-policy-v1/window_schedule.py
+270bc0b1400f2463842f22d0311a490a01cf13ba9093778914cae7fb6458c106  ../north-star-absolute-shutter-dev-v1/policy.py
+3ab7558a47bd70aeed69e357c49231e13ed64303022154999acc410df4c20048  ../north-star-absolute-shutter-dev-v1/threshold.json
+758b3c9381a2c6bf36bc247dbcf256ecf83f4db289369c8bc1a934162707b711  ../north-star-fresh-gs20-motion-dev-v1/native.py

@@ -1,0 +1,12 @@
+b665fe8e9a9ebe95119506ea7fe33bda8d599b083e862bff3c717bce7f838021  DESIGN.md
+e667898574108da7886931e0c7224d9b894564dd46d28edbc23bef3a0f4f2a85  evaluate.py
+51b77fb99f84899f7073c92c8f79ace8412784488ddc8503034b051724610b05  check_keras.py
+3220a3f2a7eb253aa1834c1ddc26bbe5b7f8e4bdf4b63e25514108f9f48b2194  ../go2-published-baselines.uqFOEQkd/DeepBlind.hdf5
+292321e8e4c717098df2c31781eb8911ebf27ea3f7465b181c28560af129a7c8  ../go2-published-baselines.uqFOEQkd/DeepGyro.hdf5
+e07635f580c20174e5f43133992412937307f5f6ddcd49f3c672cb543c7e26d8  ../go2-published-baselines.uqFOEQkd/published.py
+7ddf439286c63ad803a399fd8433b5eea2471ac9cf73dfcc57f02ace1c3b37cb  ../go2-published-baselines.uqFOEQkd/DeepGyro/models.py
+24589de22fc64e6560fc62fe774458304b470efe3def5b44a3bfd67f45204fba  ../go2-published-baselines.uqFOEQkd/DeepGyro/deepgyro.py
+b5706f21e4b802ca0feb0e4446e9a3fed9189a6d98f358175c4547a44a43f623  ../go2-published-baselines.uqFOEQkd/DeepGyro/deepblind.py
+6dea98a51c807bb41b3d1eb84de0172c97811bc2621dd940f9b33eb8ad722a98  ../go2-published-baselines.uqFOEQkd/DeepGyro/preprocess/utils.py
+7069957d632bdbf46361f72490911133fe084916f848321abd6109973b1717e0  ../north-star-preview-forks-v1/registration.sha256
+8410762d72f913eb537d2288c02481f0e6a00063447977ed16aa74505132fedb  ../north-star-preview-phase-v1/replay.py

@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=1in]{geometry}
+
+\title{Do Timely Locomotion Commands Improve Causal Video Restoration on Quadrupeds?}
+\author{SharpStep project}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Rolling readout and camera shake during exposure degrade the geometric consistency of video from a walking robot. A perception system may observe commands before inertial measurements of the associated motion arrive. We study the incremental value of these commands in a causal restoration pipeline with a shared image network, inertial measurements, and stance-foot kinematics. On Go2 trajectories we compare fresh commands, delayed commands, and commands from matched maneuvers with different onset times. Both compared systems can choose the same waiting options. Paired evaluations measure landmark displacement, 12-frame feature tracking, full-frame fidelity, and output latency. Exact simulator pose and depth probe remaining geometric headroom. An independent rendering check and a real ANYmal motion replay assess two distinct aspects of transfer.
+\IfFileExists{abstract-result.generated.tex}{\input{abstract-result.generated.tex}}{The independent Go2 experiment is in progress.}
+\end{abstract}
+
+\section{Introduction}
+
+A sharp frame helps a robot retain image tracks that can support visual odometry, mapping, and localization. A rolling-shutter camera assigns a different capture time to each row. Rotation and translation during readout distort the positions of tracked features. The exposure interval of each row also creates blur. Both effects depend on the camera trajectory, and the translation term depends on scene depth.
+
+A locomotion command can arrive before a perception system receives an informative motion measurement. Its value depends on what was already observed and how closely the robot followed the command. Body velocity commands describe intended motion, while low-level joint targets can contain gait and controller state cues. Contact changes and slippage can also make either signal an inaccurate predictor of camera motion. The comparison therefore conditions on a common set of measurements, including independently timed stance-foot kinematics. The target is usable video restoration after capture under a fixed latency budget.
+
+\section{Related work}
+
+Kim and Ueda estimated motion blur from the dynamics of a single-axis actuated robotic camera \cite{kim}. Robot-mounted arm-camera prior art also describes constructing a blur kernel using arm measurements or planned motion \cite{arm}. Multi-frame deblurring on walking robots has exploited the natural variation of blur over the gait \cite{legged}. Hu et al. used inertial measurements for smartphone image deblurring and addressed rolling readout \cite{hu}. Mo et al. used the IMU to refine motion estimates for rolling-shutter correction \cite{mo}. Ye et al. combine joint correction and deblurring with a preceding and a following frame \cite{ye}. GyroDVD uses the gyroscope and video motion to build exposure kernels \cite{gyro}. We treat these methods as context for restoration. Their reported scores do not provide matched comparisons on our trajectories, sensing clocks, or frame availability. Contact-aided inertial filtering provides a strong precedent for combining contact and kinematic information with inertial data \cite{hartley}. The distinct comparison here measures what the timing of locomotion commands contributes when those signals and the waiting policy family are held fixed.
+
+\section{Causal restoration}
+
+The camera model uses known intrinsics, a fixed exposure duration of 20\,ms and a 10\,ms row readout. A reference time $t$ is the mid-exposure time of the center row. The simulated combined frame becomes available at $t + 15$\,ms. For a frame of height $H$, the relative row time is
+\[
+  \tau(y) = \left(\frac{y}{H-1} - \frac{1}{2}\right) T_{\mathrm{readout}}.
+\]
+The linear radiance integrates over the exposure centered on $t + \tau(y)$. The paired primary data render the same camera path and instantaneous sharp reference with blur only, rolling shutter only, or both. The reference and exact pose are unavailable to the ordinary restoration arms.
+
+We use a short inertial history with explicit availability flags and timestamps. For each observed stance foot, the rigid-body velocity constraint gives an estimate of base velocity from the foot position, its finite difference, and the latest delivered gyro. The estimator pools feet observed in contact and transfers the resulting velocity to the camera mounting point. A ridge regression predicts residual camera translation and rotation at seven times spanning the capture window. The command arms additionally receive histories of body twist, joint targets, or both. They use the same fit procedure and target representation. Command history ends at decoded-frame availability. Waiting can update the delivered IMU and stance signals for either arm.
+
+The estimated trajectory supplies a row-wise sampling grid and the displacement between the start and end of each row's exposure. A 24-channel convolutional network with four residual blocks receives the current and two earlier RGB frames, the displacement fields, and the difference between the warped image and current frame. The network predicts a residual on the unwarped current image. All primary arms use a common checkpoint and nominal depth of 1.5\,m. A separately labeled oracle supplies exact simulator pose, and then exact pose and depth, to the same network. The oracle measures available improvement through this implementation.
+
+\section{Evaluation}
+
+The frozen experiment enrolls 48 new simulation seeds with 16 each on flat, wave, and uneven terrain. The first qualifying uninterrupted rollout per maneuver profile is rendered into independently seeded covered and obstacle layouts. The covered layout provides nearby landmarks during short acceleration, braking, and turning windows. The obstacle layout supports scene transfer analysis. The 384 by 216 camera model uses a 30\,Hz frame rate and the same field of view as the 192 by 108 development benchmark. Secondary experiments change IMU delivered rate, delay, time offset, noise, and the packet-loss process. Simulation records distinguish release, application, observation, and the first subsequent physics-rate IMU sample.
+
+The secondary comparisons use immediate processing in both arms. We test 200\,Hz IMU without delivery delay and 50\,Hz with a 20\,ms delay using the corresponding development fits. Four additional conditions use the frozen nominal 10\,Hz fit. They apply a 50\,ms delivery delay, a $+5$\,ms timestamp offset, Gaussian measurement noise with a standard deviation of 0.25 times the training-sample standard deviation per IMU channel, or 10\% random sample loss combined with a 0.3\,s outage beginning at 3.4\,s in the recorded trace. The last three keep the nominal 20\,ms transport delay. All six comparisons use the shared image checkpoint and the same stance clock in both arms.
+
+Both branches can process immediately, use a fixed 5, 10, 15, or 25\,ms waiting budget, or use a development-trained rule to choose between immediate output and the 25\,ms budget. The rule estimates expected motion-guidance benefit using information available when the decoded frame is ready. The independent comparison uses the same policy family for both branches. Capture and decoding precede the timing origin. Host and GPU computation are measured. Sensor waiting and queueing are replayed from the recorded clock.
+
+An additional workload was active on the GPU during the timing run. The nominal branches were timed sequentially as specified by the original protocol. A supplementary check alternates branch order on consecutive frames to estimate the immediate-mode latency difference with tighter temporal pairing. Any shared-GPU result describes the observed workload on this machine.
+
+The primary task follows sharp-reference landmarks within one meter for 12 frames. The endpoint error includes a capped loss for tracks that fail and is reported at a normalized width of 192 pixels. Quality checks also include the retained-track fraction and cropped PSNR. We assign equal weight to each independent seed, and a stratified paired bootstrap resamples whole seeds within terrain. The latency statistic is the mean of per-seed 95th-percentile output delay. Comparability allows 0.020\,px additional endpoint error, three percentage points of track loss, and 0.10\,dB PSNR loss relative to the sensor-only 25\,ms reference. The predefined useful changes are 5\,ms less latency at comparable quality or 0.020\,px lower tracking error at an identical waiting budget with quality and timing safeguards. Simultaneous intervals support the decisions across policies.
+
+\paragraph{Development choice of optical setting.}
+Nine matched development clips with 215 eligible onset tracks kept identical sharp images, scene geometry, camera motion, and reference times across two shutter settings. With exact pose and depth, endpoint error improved by 0.016\,px at 20\,ms exposure and 10\,ms readout, and by 0.039\,px at 25\,ms exposure and 18\,ms readout. Joint-target point estimates were 0.014\,px and 0.017\,px. These three-seed estimates motivated a supplementary optical test that was locked before the enrolled RGB data were rendered or scored. The supplementary test uses the enrolled seed clusters again at the longer setting. It shares the original RGB checkpoint, refits the pose estimator using development trajectories and the longer shutter times, and compares immediate output with the same tracking and image-quality safeguards. Results at the two optical settings are paired through the same underlying trajectories.
+
+\section{Results}
+
+\IfFileExists{results.generated.tex}{\input{results.generated.tex}}{The independent confirmation results will be added after the complete fixed enrollment is scored.}
+\IfFileExists{optical/results.generated.tex}{\input{optical/results.generated.tex}}{}
+\input{timing-sensitivity/results.generated.tex}
+
+\IfFileExists{figures/quality-latency.pdf}{
+  \begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{figures/quality-latency.pdf}
+    \caption{Quality against output latency. Each plotted arm uses the common RGB model, IMU, and contact-aided stance measurements. The command arm additionally receives joint targets. Filled markers indicate policies that met all predefined quality margins.}
+  \end{figure}
+}{}
+
+\IfFileExists{figures/command-timing-controls.pdf}{
+  \begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{figures/command-timing-controls.pdf}
+    \caption{Paired command-input and timing interventions during maneuver onsets in the covered scene. Hollow markers indicate point estimates where the secondary analysis had too few independent runs to report an interval.}
+  \end{figure}
+}{}
+
+\IfFileExists{figures/restoration-example.pdf}{
+  \begin{figure}[ht]
+    \centering
+    \includegraphics[width=\textwidth]{figures/restoration-example.pdf}
+    \caption{Illustrative turn-onset frame for the lowest enrolled seed on each terrain in the covered scene with procedural textures. The two immediate restoration arms use the same network and inputs except for joint targets. The selection uses recording IDs and the command clock. Quantitative comparisons use the paired results across runs.}
+  \end{figure}
+}{}
+
+\section{Transfer and limitations}
+
+The value of an earlier command depends on what has already arrived from other streams. In the Go2 test, stance measurements remained available at 100\,Hz with 5\,ms delivery delay, even under IMU degradation. In the nominal clock audit, a post-onset stance packet was available at every evaluated onset frame. That leaves a limited window in which joint targets could add information about a maneuver that the sensor baseline has yet to observe. How much trajectory information a packet carries depends on the robot's response and contact state. The IMU stress results therefore apply to a pipeline with fast stance measurements. Changes to contact availability, camera resolution or field of view, or combined degradation across sensor streams would require separate evaluation.
+
+We replay the same trained pipeline on images computed with a separate Mitsuba scene, diffuse materials, shadowed lighting, and linear-light integration. Six clips from three development motion seeds provide 270 matched frame sets. On 34 frames with nearby landmarks at maneuver onset, the descriptive seed-weighted mean paired alignment improvement was 0.035\,px at the native width of 384. Only two seeds yielded eligible 12-frame nearby tracks. The endpoint difference was 0.001\,px against the joint-target branch after normalizing to width 192. Across the clips, immediate joint guidance reduced PSNR from 34.724 to 34.694\,dB. This sample checks that the pipeline works across rendering models and illustrates the limited coverage of the downstream task.
+
+The external GrandTour replay \cite{grandtour} uses co-timestamped ANYmal velocity commands, camera triggers, inertial and joint measurements, and state-estimator contact flags. At a modeled 10\,Hz IMU rate and 20\,ms delivery delay, the mean angular-spread errors over four held-out missions were 0.01975 degrees for the sensor arm, 0.01739 degrees with velocity commands, and 0.01734 degrees when those commands were delayed by another 60\,ms. The additional command signal was informative for that scalar task. The delayed control provides comparable accuracy. The audited recordings lack measured estimator arrival times, issued joint targets, and synchronized sharp target images. Camera/IMU alignment, exposure/readout timing, command arrival jitter, and cross-platform results require a controlled physical acquisition. The simulated feature-tracking task provides evidence about image usability. Whole-system SLAM drift and on-robot compute are separate outcomes.
+
+The hardware check first measures camera-to-IMU pose, synchronization error and drift, and the actual exposure, row readout direction, and row readout time. It logs command issue and application, inertial and stance-packet sampling and arrival, dropped frames, and decoded-frame and output timestamps. It reports capture-to-output and decoded-frame-to-output delay separately. The trial uses near and far textured targets, steady periods, and repeated acceleration, braking, and turning. A synchronized and geometrically registered short-exposure view or independently surveyed landmarks provide the reference. Both variants consume matched raw video and native-rate telemetry in replay, followed by a live timing check on the target computer. A separate hardware pilot establishes coverage, sample size, and practical latency and quality thresholds before scoring new runs.
+
+\section{Reproducibility}
+
+The research package includes the pre-recording hash manifest, code, frozen weights, simulation trajectories, lossless RGB pairs, evaluation-only labels, per-seed measurements, statistical replay, and plots. A checksummed scoring amendment corrects the signs of retention and PSNR losses in the matched-wait safeguards. It was recorded after the calibration plot exposed the error and before any independent images or outcomes were examined. The original freeze remains available for verification. CPU replay uses the same model and may produce small numerical differences from mixed-precision GPU inference. Timing depends on hardware and load. The confidence intervals can be recomputed from the original saved policy measurements without the simulator.
+
+\begin{thebibliography}{10}
+\bibitem{kim} M. Kim and J. Ueda. Dynamics-based motion de-blurring for a PZT-driven, compliant camera orientation mechanism. IJRR, 2015. \url{https://doi.org/10.1177/0278364914557968}.
+\bibitem{arm} Reducing motion blur for robot-mounted cameras. US11472036B2, 2022. \url{https://patents.google.com/patent/US11472036B2/en}.
+\bibitem{legged} Multi-frame motion deblurring of video using the natural oscillatory motion of dexterous legged robots. IET Image Processing, 2019. \url{https://doi.org/10.1049/iet-ipr.2018.6678}.
+\bibitem{hu} Z. Hu, L. Yuan, S. Lin, and M.-H. Yang. Image Deblurring Using Smartphone Inertial Sensors. CVPR, 2016. \url{https://openaccess.thecvf.com/content_cvpr_2016/html/Hu_Image_Deblurring_Using_CVPR_2016_paper.html}.
+\bibitem{mo} J. Mo, M. J. Islam, and J. Sattar. IMU-Assisted Learning of Single-View Rolling Shutter Correction. CoRL proceedings, 2022. \url{https://proceedings.mlr.press/v164/mo22a.html}.
+\bibitem{ye} Ye et al. Towards Rolling Shutter Correction and Deblurring in Dynamic Scenes, 2021. \url{https://arxiv.org/abs/2104.01601}.
+\bibitem{gyro} J. Rim et al. Gyro-based Deep Video Deblurring. CVPR, 2026. \url{https://cg.postech.ac.kr/researches/GyroDVD/}.
+\bibitem{hartley} R. Hartley et al. Contact-Aided Invariant Extended Kalman Filtering for Robot State Estimation, 2019. \url{https://arxiv.org/abs/1904.09251}.
+\bibitem{grandtour} GrandTour: A Legged Robotics Dataset in the Wild for Multi-Modal Perception and State Estimation, 2026. \url{https://arxiv.org/abs/2602.18164}.
+\end{thebibliography}
+
+\end{document}

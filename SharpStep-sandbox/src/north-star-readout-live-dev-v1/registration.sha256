@@ -1,0 +1,16 @@
+2a1c603e262b7e801e74e4ea7fc2019bdc31ab45e6cd7d6438434e22ed4354ff  REGISTRATION.md
+9c6a4fa26deae0e8426ffa4cff51c8fff0e4a9f9ba8d7214d812dedfbf3dab70  design.py
+e7b52d3dfce4d5fbacb3cc94112b9c10f08154d065be84481b8f61e9fc2597df  design.json
+d31063936da90d257752fd28e7a52fbc8a1292877e8d64ea73cdc02d6d0d6b2b  system.py
+e2b89f2d461f7dee401dee6cf6b2680286676c8231540b4e8e14c40f786ebdcb  launch.py
+e4e8cfa8e345c4342ac97145c4106d2fe62f4c9154b4aa4d826751b5af7813a9  registered-utc.txt
+4b89a50084105b38a7218b48ed9451b3d398fe6cecac962660578ed45b9cc20c  ../north-star-readout-bench-v1/completed.sha256
+f34f4f6252b9c138e93b6ab0da327292706fa4cf41ca7c4f0e24acc683a1ecda  ../north-star-readout-bench-v1/filter.so
+a0c907b24560fcd91fba505f7bdade973c9e58d33d9783f93cad5b4fa29ed33c  ../north-star-readout-bench-v1/optimized.py
+521b95bc56b87df4424aa89db56372fc0662d14a9f1ee97b28575533729e9e9c  ../north-star-readout-bench-v1/filter.cpp
+c68771048d776a2c42c89ca2da6645b0bbf7dc47eba54859b33b0f9cbd7c9432  ../north-star-early-phase-live-v1/completed.sha256
+040867a17a12d5f4778854847e9b6947063b8c89d99435cacecc5ed2f883ea64  ../north-star-early-phase-live-v1/system.py
+1d1a54afd2e12fd2cdf6b0ea01abedf415f665c6735a7d67cdf7e570070b37fb  ../north-star-phase-live-v1/collector-v2.sha256
+338ef1f0ea5286dd720c1ca6e1e14783d073ebb139d7cf933923f405d4009f75  ../north-star-phase-live-v1/system.py
+483e67d509cb2d5fb78335fc685fe6664c71a9b2bb0214dcc3ddf0285ed0c184  ../north-star-phase-live-v1/phase_camera.py
+14be61df4a7456c3274ad21a7401f2f9db4a6c9a9a06f5ce230c1bc35fa3fad7  ../north-star-window-live-v1/run.py

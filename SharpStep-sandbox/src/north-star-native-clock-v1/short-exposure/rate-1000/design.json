@@ -1,0 +1,149 @@
+{
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "subframes": 48,
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 266701,
+      "scene_seed": 1266701,
+      "split": "new-mechanism",
+      "trajectory_group_id": "native-266701",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 266702,
+      "scene_seed": 1266702,
+      "split": "new-mechanism",
+      "trajectory_group_id": "native-266702",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 266703,
+      "scene_seed": 1266703,
+      "split": "new-mechanism",
+      "trajectory_group_id": "native-266703",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "physics_clocks": [
+    1000
+  ],
+  "arms": [
+    "fixed2-photon",
+    "fixed2-photon_s",
+    "fixed2-photon_c"
+  ],
+  "purpose": "Mechanism study: can a frame that closes between two physics steps reach an earlier actual 50Hz action if the camera poses and sensor are truly sampled at 1kHz? Active camera models retain the nominal delivered sensor history in both clocks. Immediate-native/wait-native use the full native IMU with zero modeled transport. Fixed2-raw is an optical availability control.",
+  "design": "Three independent new seeds, 36 intended 30Hz frames and the same 50Hz actor per cell. Physical integration changes trajectories across rates, so assess interventions within each clock, report absolute and paired speed across clocks as descriptive. Do not transfer action deadlines calibrated on 200Hz as proof of 1kHz action success. Compare fastest eligible rival in each regime. Never expand nominal 200Hz gyro packets to 1000Hz.",
+  "reporting": "Use actual frame usage and simultaneous issuance/application stamp, all-intended p95 from center, fraction <=33.33ms, near EPE, PSNR, queue/drop and work. Use true camera poses only for generating input and scoring. This is a finite engineering investigation; no confirmation claim on 3 seeds.",
+  "scope": "Secondary extension on the same 3 mechanism routes: retain the 2 ms shutter but replace the raw image by the same photon-denoising and precomputed sensor/command decoders as the 8ms reference. Count every real action. Compare versus fixed8-photon and strongest direct fixed2-S as descriptive, with no new confirmation claim.",
+  "sample_hz": 1000
+}

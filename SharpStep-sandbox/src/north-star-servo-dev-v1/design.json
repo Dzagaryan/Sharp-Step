@@ -1,0 +1,15 @@
+{
+  "format": "sharpstep-visual-servo-dev-v1",
+  "duration_s": 2.8, "warmup_s": 2, "sample_hz": 200, "control_hz": 50,
+  "observer_transport_ms": 0, "camera_offset_m": [0.15, 0, 0.15],
+  "frames": 72, "fps": 30, "global_exposure_ms": 20, "subframes": 48,
+  "purpose": "Development only. Align the orange box centroid to column 250 while walking. Use RGB exclusively for steering. GPU ray tracing and real-time wall playback are outside this CPU PhysX experiment.",
+  "comparisons": ["disabled", "raw", "sensor", "sensor_wait25", "commands", "fusion"],
+  "delay_calibration_ms": [0, 20, 40, 80, 120],
+  "scoring": "Match frame ID to applied 12-dimensional joint action and consumed body yaw. Score all intended frames, dropped as infinite latency. Evaluate independent mask-based tracking of the target in the last 0.8 s, normalized 12-frame endpoint error on near features and PSNR. A deployment deadline must come from a reproducible maneuver-specific outcome threshold on disjoint calibration routes; this one-trajectory engineering pilot does not supply it.",
+  "clips": [
+    {"clip_id":"01","seed":264201,"scene_seed":1264201,"split":"development","trajectory_group_id":"servo-264201","surface":"flat","profile":"steer to box from moving camera",
+     "initial_pose":{"x":0,"y":0,"yaw":0},
+     "command_waypoints":[[-2,0,0,0],[0,0,0,0],[0.4,0.10,0,0],[2.4,0.10,0,0],[2.8,0,0,0]]}
+  ]
+}

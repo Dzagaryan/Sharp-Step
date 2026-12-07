@@ -1,0 +1,16 @@
+{
+  "purpose": "Compare published pretrained methods with the frozen SharpStep restoration stack on identical held-out Go2 frames, and measure commands in a matched SharpStep ablation.",
+  "dataset": "../go2-command-value-trial.52Nva0ZI/results/dataset/manifest.json",
+  "split": "confirmation",
+  "scenes": ["covered", "obstacles"],
+  "selection": "Use all 48 seeds and all clips. In each logged 0–250 ms maneuver window take the first and middle frame. For steady clips take the 1/4 and 3/4 frame. Require two past frames and one following frame for all selected indices.",
+  "camera": "384×216, 30 fps. Matched instantaneous reference at the middle-row timestamp. Pure motion blur at 20 ms global exposure. Combined case at 20 ms exposure and 10 ms row readout. Rolling-shutter-only case at 10 ms readout and instantaneous row exposure.",
+  "primary_imu": "10 Hz with 20 ms delivery delay, no added bias, noise or loss. All causal arms can start when the native degraded frame is ready. For SharpStep use the logged nominal readiness for combined and the corresponding earlier capture completion for single degradations.",
+  "secondary_imu": "200 Hz with zero delivery delay. No future IMU sample used by any causal arm.",
+  "deepgyro": "Use Mustaniemi et al. author checkpoints and original gyro map code with Go2 camera calibration. For zero readout, reuse the single global exposure displacement on all rows with native x/y ray coordinates. Clip into [0,1] for the common metric, and retain the authors' PNG contrast scaling as a sensitivity arm. Also use the reference DeepBlind ablation.",
+  "jcd": "Use the BS-RSCD author weights. Score the center frame with one past and one future frame. For pure blur use a zero row-offset prior. For rolling shutter use the original middle-row prior.",
+  "mo": "Use the original depth and pose checkpoints for rolling_only. Adapt camera intrinsics, resize network inputs to 320×256, use an identity scan-line lookup, and recenter predicted row transforms from the first to the middle readout time. Apply the original inverse-flow rectification at the common native scoring resolution.",
+  "sharpstep": "Use one frozen RGB restorer. Change the frozen camera-motion estimator inputs between sensors only, sensors plus body velocity command, sensors plus joint position targets, and sensors plus both command streams. Sensors contain IMU and measured stance-foot kinematics and contact forces.",
+  "metric": "RGB PSNR, SSIM and LPIPS v0.1 AlexNet on the same 8 px interior crop, with predictions clipped to [0,1]. Average frames within each seed, then average 48 seeds. Report per-pair differences and 95% percentile bootstrap intervals with 4999 resamples of complete seeds stratified by terrain. Report each degradation separately and retain scenario summaries.",
+  "interpretation": "Published checkpoints are evaluated zero-shot. SharpStep was trained on separate synthetic clips from the Go2 benchmark. Results measure transfer and system quality on this benchmark. Only the matched SharpStep comparisons isolate the command inputs. This is an evaluation of camera-output quality, without an end-to-end runtime claim."
+}

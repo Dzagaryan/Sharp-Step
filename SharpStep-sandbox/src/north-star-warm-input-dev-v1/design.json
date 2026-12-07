@@ -1,0 +1,246 @@
+{
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 265111,
+      "scene_seed": 1265111,
+      "split": "development",
+      "trajectory_group_id": "integrated-265111",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 265112,
+      "scene_seed": 1265112,
+      "split": "development",
+      "trajectory_group_id": "integrated-265112",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 265113,
+      "scene_seed": 1265113,
+      "split": "development",
+      "trajectory_group_id": "integrated-265113",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "format": "sharpstep-warm-input-development-1",
+  "subframes": 24,
+  "light": 1000,
+  "modes": [
+    "cold",
+    "warm"
+  ],
+  "arms": [
+    "motion_c-photon_c",
+    "motion_s-photon_s",
+    "fixed8-photon"
+  ],
+  "mechanism": "Only change is whether the native current PhysX telemetry/stance and issued body/12 joint targets in [-1.0,0) reach the frozen PhotonServo observer. Both runs use identical wall-paced prehistory and a first real programming tick at -0.005s. Physics/actor warmup 2s; input history 1s; t=0 trajectory/maneuver origin unchanged; no camera or true pose on negative callbacks; steering starts at t>=0.",
+  "endpoints": "Primary mechanism on frames 0..5: count real history-valid acquisition/pose estimates, nonzero motion maps, camera windows, frozen-basis input source stamps/decoder outputs, before-open wall preparation. All 36 camera frames and all 50Hz actions per assignment collected. Paired on each complete physical seed, 3 seeds flat/wave/uneven. Compare warm vs cold on same arm plus warm C vs warm S and fixed8 photon. Three original 12-frame windows, near<=1m sharp-trackable EPE at192 with lost=2, cropped PSNR+full PSNR, retention. Preserve all intended center-to-motor ages incl inf when unused. Timeliness refers to prior independent 4px maneuver phase limits aligned to frame 0. No statistical acceptance from three dev seeds.",
+  "clocks": "Paced PhysX 200Hz, actor 50Hz; observer IMU 10Hz +20ms, measured joints 50Hz +20ms, contact 100Hz +5ms, commands at actual issued/applied available clock. Pose and decoder weights unchanged. Timings monotonic live on original P-core worker assignment with phase=0, 3ms grace. No physical hardware.",
+  "gate": "A new independent test is eligible only when warm C vs strongest matched warm S AND warm fixed8 has equal-route near EPE reduction >=.020 px both, full/crop PSNR and retention losses <=.10dB/3pp, >=2 of 3 wins per contrast, complete per-arm age p95 <=33.333ms, >=95% all frames within fixed phase action cutoff, and >=5ms age gain vs the fastest of those two with comparable quality (reference EPE <= candidate+.020, PSNR >=candidate-.10, retention>=candidate-.03). Absent qualifying competitor => indeterminate. Distinguish opening the honest early-input opportunity from science success.",
+  "first_lock": "Discrete 5ms planning tick floor((frame_center\u221220ms)/5ms). First lock \u22125ms. For arms without available history preset fixed8 is permitted and recorded. Independent monotonic timestamps determine if choice/maps finished before actual shutter opened. No future or GT in observation path.",
+  "audit": "Save all delivered native input values and their measured/received stamps, selected history stamps for each coefficient evaluation, exact frame exposure/pose hash and max-norm, actor/RGB/target provenance, monotonic release/issue/prepare/used stamps. Frozen source checksums checked prior to every case. Every original path preserved, one run per preassigned condition; log infrastructure retries.",
+  "order": [
+    [
+      "01",
+      "cold",
+      "motion_c-photon_c"
+    ],
+    [
+      "01",
+      "cold",
+      "motion_s-photon_s"
+    ],
+    [
+      "01",
+      "cold",
+      "fixed8-photon"
+    ],
+    [
+      "01",
+      "warm",
+      "motion_c-photon_c"
+    ],
+    [
+      "01",
+      "warm",
+      "motion_s-photon_s"
+    ],
+    [
+      "01",
+      "warm",
+      "fixed8-photon"
+    ],
+    [
+      "02",
+      "warm",
+      "fixed8-photon"
+    ],
+    [
+      "02",
+      "cold",
+      "motion_c-photon_c"
+    ],
+    [
+      "02",
+      "cold",
+      "motion_s-photon_s"
+    ],
+    [
+      "02",
+      "cold",
+      "fixed8-photon"
+    ],
+    [
+      "02",
+      "warm",
+      "motion_c-photon_c"
+    ],
+    [
+      "02",
+      "warm",
+      "motion_s-photon_s"
+    ],
+    [
+      "03",
+      "warm",
+      "motion_s-photon_s"
+    ],
+    [
+      "03",
+      "warm",
+      "fixed8-photon"
+    ],
+    [
+      "03",
+      "cold",
+      "motion_c-photon_c"
+    ],
+    [
+      "03",
+      "cold",
+      "motion_s-photon_s"
+    ],
+    [
+      "03",
+      "cold",
+      "fixed8-photon"
+    ],
+    [
+      "03",
+      "warm",
+      "motion_c-photon_c"
+    ]
+  ]
+}

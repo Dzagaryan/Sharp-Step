@@ -4,6 +4,22 @@ from envrun import ROOT,OLD
 from data import read
 from summary_stats import save_rows
 
+INPUTS = {
+    "A": "Картинка",
+    "B": "Картинка + траектория камеры",
+    "C": "Картинка + датчики + траектория камеры",
+    "D": "Картинка + датчики + команды + траектория камеры",
+}
+POSE_SOURCE = {"A": "—", "B": "По датчикам", "C": "По датчикам", "D": "По датчикам и командам"}
+ARCH = {
+    "spatial": "Пространственная карта", "temporal": "Временные энкодеры",
+    "trust": "Адаптивное доверие", "nominal": "Номинальное движение",
+    "inverse": "Фильтрация на трёх глубинах", "consistency": "Повторное размытие",
+    "no_delta": "Без разности углов", "oracle": "Временные энкодеры с истинной траекторией",
+    "inverse_oracle": "Фильтрация на трёх глубинах с истинной траекторией",
+    "consistency_oracle": "Повторное размытие с истинной траекторией",
+}
+
 def read_rows(split,name):
     with (ROOT/"results"/split/(name+".csv")).open() as f:return list(csv.DictReader(f))
 
@@ -26,6 +42,10 @@ def build():
                 mse=r["mse"],psnr_db=r["psnr"],ssim=r["ssim"],versus=ref,gain_pct=gain["gain"],ci95_low=gain["low"],ci95_high=gain["high"],
                 same_arch_gain_pct=same.get("gain",""),same_arch_ci95_low=same.get("low",""),same_arch_ci95_high=same.get("high",""),
                 restoration_parameters=pr["restorer_params"],pose_parameters=pr["predictor_params"],total_parameters=pr["total"],
-                median_ms=pr["ms_p50"],p95_ms=pr["ms_p95"]))
+                median_ms=pr["ms_p50"],p95_ms=pr["ms_p95"],
+                backbone="DeepBlind", model_inputs=INPUTS[a], architecture=ARCH[lock["selected"][a]],
+                trajectory_source=POSE_SOURCE[a], reference_model=lock["primary"][ref],
+                reference_inputs=INPUTS[ref], reference_architecture=ARCH[lock["selected"][ref]],
+                same_arch_reference_model=(lock["selected"][a]+"-"+ref) if same else ""))
     save_rows(ROOT/"results"/"main-table.csv",out)
 if __name__=="__main__":build()

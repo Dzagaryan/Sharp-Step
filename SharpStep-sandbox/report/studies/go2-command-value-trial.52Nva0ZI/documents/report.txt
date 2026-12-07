@@ -1,0 +1,193 @@
+SharpStep Go2 command-value study
+Scope and data
+
+The study measures how much controller timing adds to a causal post-capture video restoration pipeline. Both branches use the same current and two preceding frames, IMU, stance data, image network, and waiting options. The independent test scored 48 seeds, 384 matched clips and 63360 frame sets at 384×216 and 30 FPS in covered and obstacle scenes. The primary endpoint included 8523 nearby feature tracks that survived in the sharp reference. A separate audit using the sharp images covered 48 runs. Its per-run track counts differed from scoring in 0 runs. We independently replayed the queue for all 316,800 fixed-wait frame timings. We audited 3168 causal pose estimates and 288 decisions about waiting. The number of seeds with missing profiles was 0. The practical margins and sample size were fixed before acquisition. A sign correction for the matched-wait quality safeguards was recorded before any independent frames or scores were examined. The separate audit at turn onset verified 3,168 pose estimates and 288 wait decisions using only data delivered in time.
+
+The median clip had 17.0% of its visible pixels within 1 m in the covered scene and 10.5% in the obstacle scene. Across clips, the median p95 displacement from rolling shutter was 0.90 and 0.82 px at native width 384. These measurements describe the degradation before restoration.
+
+Independent result
+
+A latency gain of at least 5 ms was ruled out within the tested conditions. A tracking gain of at least 0.020 px at the same wait was ruled out within the tested conditions.
+When both process immediately, mean per-seed p95 was 3.492 vs. 3.487 ms, endpoint error was 0.3848 vs. 0.3828 px at width 192, and PSNR was 26.509 vs. 26.489 dB (sensors first, joint targets second).
+The conservative lower and optimistic upper bounds on latency gain are — and +0.030 ms. A dash indicates that the qualifying comparison needed for that bound was unavailable. A separate workload used the GPU during timing. The measured delay describes this shared-GPU run. A supplementary immediate-output replay alternates which arm executes first on consecutive frames. The immediate sensor-only policy met all quality margins against the 25 ms sensor-only reference. This leaves little waiting time for adding commands to save.
+
+Wait (ms) | Tracking improvement (px at 192) | Retention loss (pp) | PSNR loss (dB) | p95 loss (ms)
+--------- | --------------- | --------------- | -------------- | -------------
+0 | +0.0020 [-0.0023, +0.0063] | -0.6356 [-1.4138, +0.1426] | +0.0200 [-0.0923, +0.1323] | -0.0051 [-0.0302, +0.0200]
+5 | +0.0019 [-0.0027, +0.0064] | -0.8062 [-1.7827, +0.1703] | +0.0207 [-0.0886, +0.1301] | -0.0009 [-0.0842, +0.0824]
+10 | +0.0014 [-0.0028, +0.0056] | -0.3215 [-1.0238, +0.3807] | +0.0230 [-0.0758, +0.1218] | -0.0080 [-0.0327, +0.0166]
+15 | +0.0008 [-0.0040, +0.0057] | -0.5640 [-1.3471, +0.2192] | +0.0330 [-0.0734, +0.1394] | -0.0489 [-0.1193, +0.0214]
+25 | +0.0008 [-0.0041, +0.0056] | -0.1699 [-0.8894, +0.5496] | +0.0369 [-0.0682, +0.1419] | -0.0228 [-0.0746, +0.0290]
+
+Mechanism, headroom and stress tests
+
+The table shows paired improvements at maneuver onset in the covered scene. Positive values favor the named command variant. These secondary intervals quantify uncertainty for individual contrasts. 235 maneuver events had a qualifying wrong-onset donor and 53 had none. The donor started earlier in 127 pairs and later in 108. The median absolute offset was 440 ms. Coverage was 64/96 for turns, 89/96 for braking and 82/96 for acceleration. The donor contrast describes matched events. Replacing a command stream also changes the donor's gait phase and joint-target values.
+
+Contrast | Near landmark alignment (384 px width) | 12-frame endpoint (192 px width)
+-------- | --------------- | ---------------
+Fresh joint targets vs. sensors | +0.0040 [+0.0019, +0.0062] | +0.0020 [-0.0006, +0.0044]
+Body command vs. sensors | +0.0024 [+0.0001, +0.0047] | +0.0054 [+0.0028, +0.0079]
+Body command and joint targets vs. sensors | +0.0070 [+0.0038, +0.0102] | +0.0044 [+0.0014, +0.0074]
+Fresh vs. +20 ms targets | +0.0013 [-0.0001, +0.0027] | +0.0017 [-0.0006, +0.0044]
+Fresh vs. +60 ms targets | +0.0076 [+0.0054, +0.0098] | +0.0008 [-0.0017, +0.0032]
+Fresh vs. +1000 ms targets | +0.2422 [+0.2196, +0.2631] | +0.0401 [+0.0322, +0.0483]
+Fresh vs. different maneuver onset | +0.0130 [+0.0097, +0.0166] | +0.0079 [+0.0034, +0.0125]
+
+Fresh joint targets changed translation error by +0.0749 [+0.0259, +0.1182] mm and rotation error by +0.0048 [-0.0017, +0.0102] degrees. Positive values indicate less pose error over the shutter span. These motion estimates and the image metrics measure different outcomes.
+
+At immediate processing, the onset command had arrived before any post-onset IMU sample for 20.5% of onset frame observations. At frame readiness, the stance stream still lacked a post-onset sample in 0.0% of observations. The latest IMU, stance and joint-target data were 68.6, 8.3 and 8.3 ms old on average across runs. The clock measures availability. Useful motion information depends on the robot's response. Every IMU stress case retained the same stance stream at 100 Hz with a 5 ms delivery delay. The effect of slower or missing stance measurements remains open. The descriptive near-landmark gain from fresh joint targets was +0.0072 [+0.0030, +0.0119] px before and +0.0035 [+0.0009, +0.0063] px after the first post-onset IMU packet arrived. The same-run difference in these gains was +0.0037 [-0.0017, +0.0091] px, at native width 384. Timing groups contain different frames. Within each group, both restoration methods used the same frames.
+
+Exact pose and depth gave a tracking improvement of +0.0218 [+0.0145, +0.0289] px at width 192 on the covered headroom subset. This is the improvement available through the tested restoration pipeline on those tracks.
+
+The exact-pose image comparison uses the prespecified headroom runs, scoring maneuver-onset frames and sampled steady frames. Gains are relative to estimated pose with fixed depth, with a shared image checkpoint. Intervals are pointwise 95% paired intervals across runs.
+
+Degradation | Scene | Guidance | Near landmark gain (native px) | PSNR gain (dB)
+----------- | ----- | -------- | --------------- | --------------
+Rolling shutter | Covered | Exact pose, fixed depth | +0.0175 [+0.0135, +0.0224] | +0.2325 [+0.1835, +0.2862]
+Rolling shutter | Covered | Exact pose and depth | +0.0252 [+0.0214, +0.0301] | +0.2333 [+0.1843, +0.2863]
+Rolling shutter | Obstacles | Exact pose, fixed depth | +0.0336 [+0.0204, +0.0478] | +0.5576 [+0.4395, +0.6823]
+Rolling shutter | Obstacles | Exact pose and depth | +0.0454 [+0.0315, +0.0601] | +0.5411 [+0.4193, +0.6681]
+Blur and rolling shutter | Covered | Exact pose, fixed depth | +0.0221 [+0.0174, +0.0271] | +0.1470 [+0.1052, +0.1947]
+Blur and rolling shutter | Covered | Exact pose and depth | +0.0307 [+0.0255, +0.0358] | +0.1482 [+0.1065, +0.1961]
+Blur and rolling shutter | Obstacles | Exact pose, fixed depth | +0.0204 [+0.0118, +0.0295] | +0.4118 [+0.3016, +0.5335]
+Blur and rolling shutter | Obstacles | Exact pose and depth | +0.0305 [+0.0207, +0.0396] | +0.4055 [+0.2937, +0.5273]
+
+Maneuver or reported IMU age (ms) | Near landmark alignment gain (384 px width)
+--------------- | ---------------
+Turn | +0.0030 [-0.0008, +0.0072]
+Braking | +0.0033 [-0.0001, +0.0069]
+Acceleration | +0.0062 [+0.0020, +0.0101]
+Steady | +0.0016 [-0.0000, +0.0033]
+<30 | -0.0040 [-0.0121, +0.0022]
+30–<70 | +0.0051 [+0.0007, +0.0102]
+≥70 | +0.0053 [+0.0024, +0.0081]
+
+IMU condition | Covered scene geometry gain (px) | Obstacle scene geometry gain (px)
+------------- | --------------- | ---------------
+200 Hz, no delay | -0.0000 [-0.0003, +0.0002] | -0.0000 [-0.0003, +0.0003]
+50 Hz, 20 ms delay | -0.0002 [-0.0006, +0.0002] | +0.0006 [-0.0001, +0.0012]
+10 Hz, 50 ms delay | +0.0011 [+0.0001, +0.0019] | +0.0033 [+0.0015, +0.0050]
+10 Hz, 20 ms delay, +5 ms timestamp offset | +0.0015 [+0.0004, +0.0026] | +0.0021 [+0.0005, +0.0035]
+10 Hz, 20 ms delay, noise at 0.25 training SD | +0.0011 [+0.0001, +0.0021] | +0.0016 [-0.0000, +0.0030]
+10 Hz, 20 ms delay, 10% random loss and 0.3 s outage | +0.0016 [+0.0006, +0.0026] | +0.0024 [+0.0008, +0.0037]
+
+The next table shows 12-frame endpoint gains from fresh joint targets at maneuver onset. Both arms process immediately. The count n is the number of independent runs with eligible near tracks in that scene. These pointwise 95% intervals describe each comparison. The simultaneous primary decision applies to the nominal sensor condition.
+
+IMU condition | Covered scene tracking gain (px at width 192) | Obstacle scene tracking gain (px at width 192)
+------------- | --------------- | ---------------
+200 Hz, no delay | -0.0001 [-0.0010, +0.0010] (n=48) | +0.0006 [-0.0013, +0.0024] (n=43)
+50 Hz, 20 ms delay | +0.0011 [-0.0002, +0.0025] (n=48) | +0.0013 [-0.0011, +0.0041] (n=43)
+10 Hz, 50 ms delay | +0.0018 [-0.0005, +0.0043] (n=48) | +0.0105 [+0.0008, +0.0247] (n=43)
+10 Hz, 20 ms delay, +5 ms timestamp offset | +0.0015 [-0.0008, +0.0037] (n=48) | +0.0040 [-0.0010, +0.0093] (n=43)
+10 Hz, 20 ms delay, noise at 0.25 training SD | +0.0029 [+0.0003, +0.0053] (n=48) | +0.0103 [-0.0015, +0.0286] (n=43)
+10 Hz, 20 ms delay, 10% random loss and 0.3 s outage | +0.0021 [-0.0003, +0.0044] (n=48) | +0.0023 [-0.0027, +0.0077] (n=43)
+
+Transfer and physical evidence
+
+Mitsuba produced 270 matched frame sets with different geometry, materials and lighting. Immediate sensor and joint guidance scored 34.724 and 34.694 dB. Two of three development seeds supplied eligible nearby 12-frame tracks. This check tests transfer across rendering models. On four GrandTour ANYmal missions, the mean angular spread error was 0.01975 degrees with sensors, 0.01739 with timestamped body commands, and 0.01734 with an extra 60 ms delay. The paired error reduction from adding commands was +0.002361° [+0.002050, +0.002959]. Near recorded command changes, the advantage of fresh over 60 ms-delayed commands was -0.000009° [-0.000093, +0.000049]. These descriptive 95% intervals resample complete missions. The real data support a motion check and a modeled-delay sensitivity test. Camera-to-estimator arrival times, issued joint targets, sharp reference frames, physical restoration latency, and full SLAM performance remain unverified.
+
+For physical validation, calibrate camera-to-IMU pose and clock offset. Use repeated trigger events to measure synchronization error and drift. Record actual per-frame exposure, readout time and direction, and dropped frames. Log command issue and application, packet sampling and arrival for the IMU and stance streams, and decoded-frame and restored-output timestamps. Report both capture-to-output and decoded-frame-to-output delay.
+
+Record textured near and far targets during repeated steady runs, turns, acceleration, and braking. Use a synchronized, geometrically registered short-exposure reference or independently measured landmark positions. Replay both branches on the same raw video and native-rate telemetry, then measure live processing on the target computer. Use a separate physical pilot to choose coverage, sample size, latency limits and quality thresholds before evaluating new runs.
+
+Scientific interpretation
+
+Both practical gains were excluded for the nominal shutter and the tested policies. The exact-pose-and-depth comparison still leaves uncertainty about the available tracking headroom at this shutter setting.
+
+
+Исследование SharpStep на Go2 о вкладе команд
+Объём работы и данные
+
+Исследование измеряет вклад времени команды контроллера в каузальное восстановление видео после съёмки. Оба варианта используют одни и те же текущий и два предыдущих кадра, IMU, кинематику опорных лап, сеть и варианты ожидания. Независимый тест охватил 48 прогонов, 384 парных клипов и 63360 наборов кадров при 384×216 и 30 кадрах/с в крытых сценах и сценах с препятствиями. Для первичной метрики были пригодны 8523 близких треков резкого эталона. Отдельная проверка по резким кадрам охватила 48 прогонов. Число треков отличалось от основного расчёта в 0 прогонах. Отдельно воспроизвели расчёт очереди для всех 316,800 замеров при фиксированном ожидании. Мы проверили каузальность 3168 оценок позы и 288 решений об ожидании. Число прогонов с отсутствующими профилями движения составило 0. Практические пороги и размер выборки зафиксировали до записи. Поправку знаков в проверке качества при равном ожидании задокументировали до просмотра независимых кадров или результатов. Отдельный аудит в начале поворотов проверил 3,168 оценок позы и 288 решений об ожидании по данным, доступным к моменту решения.
+
+Медианная доля видимых пикселей на расстоянии до 1 м составила 17.0% в крытой сцене и 10.5% в сцене с препятствиями. Медиана p95 смещения от построчного считывания по клипам составила 0.90 и 0.82 пикселя при исходной ширине 384. Эти измерения характеризуют искажения до восстановления.
+
+Независимый результат
+
+Выигрыш по задержке от 5 мс исключён в проверенных условиях. Выигрыш по трекингу от 0.020 пикселя при том же ожидании исключён в проверенных условиях.
+Когда оба варианта начинают обработку сразу, средняя p95 по прогонам составила 3.492 и 3.487 мс, ошибка конца трека — 0.3848 и 0.3828 пикселя при ширине 192, а PSNR — 26.509 и 26.489 дБ (сначала датчики, затем добавление заданий суставов).
+Консервативная нижняя и оптимистичная верхняя границы выигрыша по задержке — — и +0.030 мс. Прочерк означает, что для этой границы не было сравнения с подтверждённым качеством. Во время замера видеокарта обслуживала ещё одну нагрузку. Измеренная задержка относится к этому совместному режиму. В отдельной проверке немедленной обработки порядок запуска двух вариантов чередуется на последовательных кадрах. Немедленная обработка по датчикам уложилась во все допустимые отклонения качества от эталона с ожиданием 25 мс. Поэтому добавление команд оставляет мало возможностей сэкономить время ожидания.
+
+Ожидание (мс) | Выигрыш трекинга (пикселя при 192) | Потеря треков (п.п.) | Потеря PSNR (дБ) | Потеря p95 (мс)
+------------- | --------------- | --------------- | --------------- | ---------------
+0 | +0.0020 [-0.0023, +0.0063] | -0.6356 [-1.4138, +0.1426] | +0.0200 [-0.0923, +0.1323] | -0.0051 [-0.0302, +0.0200]
+5 | +0.0019 [-0.0027, +0.0064] | -0.8062 [-1.7827, +0.1703] | +0.0207 [-0.0886, +0.1301] | -0.0009 [-0.0842, +0.0824]
+10 | +0.0014 [-0.0028, +0.0056] | -0.3215 [-1.0238, +0.3807] | +0.0230 [-0.0758, +0.1218] | -0.0080 [-0.0327, +0.0166]
+15 | +0.0008 [-0.0040, +0.0057] | -0.5640 [-1.3471, +0.2192] | +0.0330 [-0.0734, +0.1394] | -0.0489 [-0.1193, +0.0214]
+25 | +0.0008 [-0.0041, +0.0056] | -0.1699 [-0.8894, +0.5496] | +0.0369 [-0.0682, +0.1419] | -0.0228 [-0.0746, +0.0290]
+
+Механизм, запас и стресс-тесты
+
+В таблице приведён парный выигрыш на начале манёвров в крытой сцене. Положительное значение в пользу указанного варианта. Вторичные интервалы оценивают неопределённость отдельных сравнений. Для 235 манёвров нашёлся подходящий донор с другим временем начала, для 53 — нет. Донор начинал движение раньше в 127 парах и позже в 108. Медианное абсолютное смещение составило 440 мс. Покрытие составило 64/96 для поворотов, 89/96 для торможения и 82/96 для разгона. Результат с донором относится к сопоставленным событиям. При замене потока команд также меняются фаза шага и заданные положения суставов.
+
+Сравнение | Положение близких ориентиров (ширина 384) | Ошибка конца 12-кадрового трека (ширина 192)
+--------- | --------------- | ---------------
+Актуальные задания против варианта с датчиками | +0.0040 [+0.0019, +0.0062] | +0.0020 [-0.0006, +0.0044]
+Команда корпуса против варианта с датчиками | +0.0024 [+0.0001, +0.0047] | +0.0054 [+0.0028, +0.0079]
+Команда корпуса и задания против варианта с датчиками | +0.0070 [+0.0038, +0.0102] | +0.0044 [+0.0014, +0.0074]
+Актуальные задания против задержки +20 мс | +0.0013 [-0.0001, +0.0027] | +0.0017 [-0.0006, +0.0044]
+Актуальные задания против задержки +60 мс | +0.0076 [+0.0054, +0.0098] | +0.0008 [-0.0017, +0.0032]
+Актуальные задания против задержки +1000 мс | +0.2422 [+0.2196, +0.2631] | +0.0401 [+0.0322, +0.0483]
+Актуальные задания против другого времени начала манёвра | +0.0130 [+0.0097, +0.0166] | +0.0079 [+0.0034, +0.0125]
+
+С актуальными заданиями суставов выигрыш по оценке смещения составил +0.0749 [+0.0259, +0.1182] мм, а по оценке поворота — +0.0048 [-0.0017, +0.0102]°. Положительное значение означает меньшую ошибку позы за время съёмки кадра. Оценка движения и метрики изображения измеряют разные результаты.
+
+При немедленной обработке команда уже была доступна до первого измерения IMU, сделанного с начала манёвра, в 20.5% наблюдений кадров. К моменту готовности кадра данные кинематики опорных лап с начала манёвра ещё не поступили в 0.0% наблюдений. Средний по прогонам возраст последних данных IMU, опорных лап и заданий суставов составил 68.6, 8.3 и 8.3 мс. Здесь измеряется доступность данных. Полезность этих данных для оценки движения зависит от реакции робота. Во всех стресс-тестах IMU данные опорных лап поступали с частотой 100 Гц и задержкой 5 мс. Эффект более редких или отсутствующих данных опорных лап остаётся открытым вопросом. Описательная оценка выигрыша по близким ориентирам от актуальных заданий суставов составила +0.0072 [+0.0030, +0.0119] пикселя до и +0.0035 [+0.0009, +0.0063] пикселя после получения первого пакета IMU, измеренного с начала манёвра. Разность выигрышей внутри тех же прогонов составила +0.0037 [-0.0017, +0.0091] пикселя при исходной ширине 384. В двух группах разные кадры. Внутри группы оба метода оценивались на одних кадрах.
+
+Точная поза и глубина дали выигрыш трекинга +0.0218 [+0.0145, +0.0289] пикселя при ширине 192 на подвыборке крытой сцены. Эта величина показывает доступный запас улучшения через проверенную систему на этих треках.
+
+В сравнении изображений с точной позой использованы заранее выбранные прогоны, кадры начала манёвров и выборка кадров равномерного движения. Выигрыш измерен относительно оценённой позы и фиксированной глубины. Веса нейросети одинаковы. Для каждого сравнения приведён отдельный 95%-й парный интервал по прогонам.
+
+Искажение | Сцена | Подсказка | Выигрыш по близким ориентирам (пиксели) | Выигрыш PSNR (дБ)
+--------- | ----- | --------- | --------------- | ---------------
+Построчное считывание | Крытая сцена | Точная поза, фиксированная глубина | +0.0175 [+0.0135, +0.0224] | +0.2325 [+0.1835, +0.2862]
+Построчное считывание | Крытая сцена | Точные поза и глубина | +0.0252 [+0.0214, +0.0301] | +0.2333 [+0.1843, +0.2863]
+Построчное считывание | Сцена с препятствиями | Точная поза, фиксированная глубина | +0.0336 [+0.0204, +0.0478] | +0.5576 [+0.4395, +0.6823]
+Построчное считывание | Сцена с препятствиями | Точные поза и глубина | +0.0454 [+0.0315, +0.0601] | +0.5411 [+0.4193, +0.6681]
+Смаз и построчное считывание | Крытая сцена | Точная поза, фиксированная глубина | +0.0221 [+0.0174, +0.0271] | +0.1470 [+0.1052, +0.1947]
+Смаз и построчное считывание | Крытая сцена | Точные поза и глубина | +0.0307 [+0.0255, +0.0358] | +0.1482 [+0.1065, +0.1961]
+Смаз и построчное считывание | Сцена с препятствиями | Точная поза, фиксированная глубина | +0.0204 [+0.0118, +0.0295] | +0.4118 [+0.3016, +0.5335]
+Смаз и построчное считывание | Сцена с препятствиями | Точные поза и глубина | +0.0305 [+0.0207, +0.0396] | +0.4055 [+0.2937, +0.5273]
+
+Манёвр или возраст IMU по метке времени (мс) | Выигрыш по близким ориентирам (ширина 384)
+--------------- | ---------------
+Поворот | +0.0030 [-0.0008, +0.0072]
+Торможение | +0.0033 [-0.0001, +0.0069]
+Разгон | +0.0062 [+0.0020, +0.0101]
+Равномерное движение | +0.0016 [-0.0000, +0.0033]
+<30 | -0.0040 [-0.0121, +0.0022]
+30–<70 | +0.0051 [+0.0007, +0.0102]
+≥70 | +0.0053 [+0.0024, +0.0081]
+
+Режим IMU | Выигрыш геометрии в крытой сцене (пикселя) | Выигрыш геометрии в сцене с препятствиями (пикселя)
+--------- | --------------- | ---------------
+200 Гц, без задержки | -0.0000 [-0.0003, +0.0002] | -0.0000 [-0.0003, +0.0003]
+50 Гц, задержка 20 мс | -0.0002 [-0.0006, +0.0002] | +0.0006 [-0.0001, +0.0012]
+10 Гц, задержка 50 мс | +0.0011 [+0.0001, +0.0019] | +0.0033 [+0.0015, +0.0050]
+10 Гц, задержка 20 мс, смещение меток +5 мс | +0.0015 [+0.0004, +0.0026] | +0.0021 [+0.0005, +0.0035]
+10 Гц, задержка 20 мс, шум 0,25 СКО IMU на обучении | +0.0011 [+0.0001, +0.0021] | +0.0016 [-0.0000, +0.0030]
+10 Гц, задержка 20 мс, 10% случайных потерь и разрыв 0,3 с | +0.0016 [+0.0006, +0.0026] | +0.0024 [+0.0008, +0.0037]
+
+В следующей таблице показан выигрыш по ошибке конца 12-кадрового трека от актуальных заданий суставов в начале манёвров. Оба варианта обрабатывают кадры сразу. Число n — количество независимых прогонов с пригодными близкими треками в соответствующей сцене. 95%-е интервалы характеризуют каждое сравнение по отдельности. Основной вывод с одновременными интервалами относится к исходному режиму датчиков.
+
+Режим IMU | Выигрыш трекинга в крытой сцене (пиксели при ширине 192) | Выигрыш трекинга в сцене с препятствиями (пиксели при ширине 192)
+--------- | --------------- | ---------------
+200 Гц, без задержки | -0.0001 [-0.0010, +0.0010] (n=48) | +0.0006 [-0.0013, +0.0024] (n=43)
+50 Гц, задержка 20 мс | +0.0011 [-0.0002, +0.0025] (n=48) | +0.0013 [-0.0011, +0.0041] (n=43)
+10 Гц, задержка 50 мс | +0.0018 [-0.0005, +0.0043] (n=48) | +0.0105 [+0.0008, +0.0247] (n=43)
+10 Гц, задержка 20 мс, смещение меток +5 мс | +0.0015 [-0.0008, +0.0037] (n=48) | +0.0040 [-0.0010, +0.0093] (n=43)
+10 Гц, задержка 20 мс, шум 0,25 СКО IMU на обучении | +0.0029 [+0.0003, +0.0053] (n=48) | +0.0103 [-0.0015, +0.0286] (n=43)
+10 Гц, задержка 20 мс, 10% случайных потерь и разрыв 0,3 с | +0.0021 [-0.0003, +0.0044] (n=48) | +0.0023 [-0.0027, +0.0077] (n=43)
+
+Перенос и физические данные
+
+Mitsuba сгенерировал 270 парных наборов кадров с другой геометрией, материалами и освещением. При обработке без ожидания варианты с датчиками и с заданиями получили 34.724 и 34.694 дБ. Пригодные близкие 12-кадровые треки были в двух из трёх прогонов разработки. Это проверка переноса между моделями рендеринга. По четырём маршрутам ANYmal из GrandTour средняя ошибка углового размаха составила 0.01975° по датчикам, 0.01739° с командами корпуса и 0.01734° при дополнительной задержке 60 мс. Парное снижение ошибки от добавления команд составило +0.002361° [+0.002050, +0.002959]. Вблизи зарегистрированных изменений команд преимущество свежих команд над задержанными на 60 мс составило -0.000009° [-0.000093, +0.000049]. Эти описательные 95%-е интервалы рассчитаны по целым маршрутам. Реальные записи позволяют проверить оценку движения и чувствительность к моделируемой задержке. Время доставки кадров в оценщик, выданные задания суставов, резкие эталонные кадры, задержка восстановления на роботе и работа полного SLAM пока не проверены.
+
+Для физической проверки откалибруйте взаимное положение камеры и IMU и смещение их часов. По повторным импульсам синхронизации измерьте ошибку и дрейф часов. Запишите фактическую выдержку каждого кадра, время и направление считывания строк и пропуски кадров. Запишите моменты выдачи и применения команд, измерения и доставки пакетов IMU и данных опорных лап, готовности декодированных кадров и выдачи восстановленных изображений. Измерьте задержку от съёмки до выдачи и отдельно от готовности декодированного кадра до выдачи.
+
+Используйте текстурные мишени на близких и дальних расстояниях при повторных прогонах с равномерным движением, поворотами, разгоном и торможением. В качестве эталона используйте синхронную камеру с короткой выдержкой, изображение которой геометрически совмещено с рабочей камерой, или независимо измеренные положения ориентиров. Сравните оба варианта на одних кадрах и телеметрии с исходной частотой. Затем измерьте задержку живой обработки на целевом компьютере. По отдельному физическому пилоту зафиксируйте требования к покрытию, число прогонов, пределы задержки и пороги качества до проверки на новых прогонах.
+
+Научная интерпретация
+
+Оба практических выигрыша исключены при исходных настройках съёмки и проверенных политиках. Сравнение с точной позой и глубиной оставляет неопределённость в доступном запасе трекинга при этих настройках съёмки.
+

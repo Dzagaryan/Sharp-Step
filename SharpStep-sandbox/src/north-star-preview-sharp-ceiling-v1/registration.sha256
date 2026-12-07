@@ -1,0 +1,12 @@
+623e05102bcac7b1258fa8696bb287ca15a7b0fc6823471152d1b13ad41cd4dc  REGISTRATION.md
+86bd6a2d19f82180ec627b106c671bdcf9b97cd9f62c81acc5ae20fa595df6ee  score.py
+b790f9fca4b593865c025cf3882b4308cb1c3078d71402f2df098e3b7fe42ed1  run.sh
+a4f2348a0b7c2e1e1db6f50007cba9bd1f8adb958854a253f2b30448af78361b  ../north-star-preview-confirm-v1/design.json
+ab93adb53a19df65babf6b489fb94d041ae521254f3a9c4562a99a44114fc2d3  ../north-star-preview-confirm-v1/recordings.sha256
+552bee7ebfb5de267c31001765d44f3d4235e9e0a3a969ded933573aebb3f1ac  ../north-star-preview-psf-v1/evaluate.py
+c38241c26401a8a73bcee16dbf87c0e46c401488002b2852919a12a2b1163a08  ../north-star-preview-psf-v1/results.json
+bd8a1d6d23f3ff1409cfa1e548b5a36c1970f0b3df86a7616b84a0ead8b4401e  ../north-star-collider-scene-dev-v1/scene_v2.py
+91fe4b19f74c305c5ff88ca1efc8bc41f3d2fd404a0c05e2af1b5e7d3a30a8e7  ../north-star-wall-clock-v1/scene_avx2_gather.cpp
+19f51ce3a2296c24b42a08cb9c44ee8add287331201162b34cad7b077ea18e26  ../north-star-wall-clock-v1/tile_noise.py
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py

@@ -1,0 +1,6 @@
+{
+  "status": "Secondary development after the first Wiener decoder showed over-restoration on validation. All new test clips remain sealed. Validation is reused for diagnosis and does not independently confirm the selected decoder.",
+  "methods": ["image_only", "gyro", "S_joint", "C_joint"],
+  "train": "Use exactly 40 training GS clips. Frames 0,5,...,145 and every third row/column in those frames. Least squares on RGB8 linear values.",
+  "model": "Single shared two-coefficient residual for gyro, S_joint and C_joint, fitted to pooled equal weights on all three. Predict sharp-B = a*(B-GaussianBlur(B, sigma=0.8, kernel=5)) + b*(Wiener(prediction,B)-B). Fit a separate image-only one-coefficient ablation. No per-scene conditioning, target-derived depth or motion. Reuse the original immutable local Wiener unchanged. Round/clip to RGB8 before scoring all 150 frames per validation clip. Equal seed weight for comparison."
+}

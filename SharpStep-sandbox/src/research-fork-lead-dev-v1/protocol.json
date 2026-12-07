@@ -1,0 +1,29 @@
+{
+  "stage": "Development mechanism check before outcome extraction",
+  "seeds": [218301, 218302, 218303, 218304, 218305, 218306],
+  "body_command_time_zero": "First actually unequal released body command. Recheck recorded publication, assumed delivery, and identical sensor/pose prefixes before it.",
+  "maximum_window_after_issue_s": 0.5,
+  "nominal_paired_thresholds": {
+    "camera_position_m": 0.001,
+    "camera_orientation_deg": 0.1,
+    "gyro_rad_s": 0.02,
+    "accelerometer_m_s2": 0.2,
+    "foot_position_m": 0.0005,
+    "contact_force_n": 5.0,
+    "joint_target_rad": 0.005,
+    "exposure_relative_projection_rms_px_width192": 0.1
+  },
+  "threshold_multipliers": [0.5, 1.0, 2.0],
+  "crossings": "Position, orientation, gyro, and acceleration use Euclidean norm. For a foot, take the norm of its 3-vector then the maximum across feet. Forces and actuator targets use the maximum absolute component. Native physics crossings require two consecutive samples and are dated at the second. A delivered packet can show a signal difference in one observation. A period with no qualifying observation within 0.5 s is missing.",
+  "observers": [
+    {"stream": "imu", "rate_hz": 200, "delay_ms": 0},
+    {"stream": "imu", "rate_hz": 50, "delay_ms": 20},
+    {"stream": "imu", "rate_hz": 10, "delay_ms": 20},
+    {"stream": "stance", "rate_hz": 100, "delay_ms": 5},
+    {"stream": "stance", "rate_hz": 50, "delay_ms": 20}
+  ],
+  "observer_phase": "Enumerate every realizable downsampling phase of the 200 Hz recording. Phase 0 is additionally used as one specified example of sensor and camera timing. Delivery is simulated, using distinct measurement and receipt timestamps.",
+  "camera": {"fps": 30, "exposure_ms": 20, "readout_ms": 10, "depth_m": 1.0, "projection_width_px": 192, "reference_centers": "First 12 centers on the zero-phase 30 Hz capture grid at or after actual issue. Nominal readout-ready is center+15 ms, with no extra ISP or link latency. Seven time samples over 30 ms and 63 grid points yield RMS of the 2D displacement difference between branches, each measured relative to its own central pose."},
+  "camera_checks": "Count qualifying frames where body intent is known at first-row opening, capture-relative projected motion differs above threshold, and no distinguishable delivered packet is available at that opening. Also score before frame readiness, plus the first post-issue frame even when the command arrived during its exposure. Report IMU-only and IMU-with-fast-stance separately.",
+  "interpretation": "Matched-branch upper bound on observability under selected thresholds. An online robot cannot subtract its counterfactual branch; packet differences are not an online classifier. Simulation truth and paired pixel-trajectory geometry are scoring references only. No quality, hardware or downstream benefit inference."
+}

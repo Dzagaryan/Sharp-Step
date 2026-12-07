@@ -1,0 +1,9 @@
+6dcaf5f3a956b206010978d6d01c96f467516eeac024d1f563d306258824bced  REGISTRATION.md
+efd04ba6fd5f1c9c937544a20841c6fcfa8f4def7dd3f0aa8a0c420e123fdc0f  registered-utc.txt
+4b27ed660b4dc3bbeccb449550d4bed41929011f3aed554073f91e15818e2d41  register.py
+fdafcbc9e686690653d667d05391c14a95122b27c9d71398ac4a63fd55960389  design.json
+e8b7b8bd1f08c9d43f533a71d77547592e504f095fb331669aebccc74beb2927  ../north-star-frame-deadline-dev-v1/system.py
+0c8c8e6cbfefc718bf62b0b9fabe57f276fe11a81d4dc710c151855695704630  ../north-star-vision-gap-dev-v1/score.py
+c81b2e08a12e256ba0b65234bcc4a9591e082a8ba95bc7b04d0e73d00eed2ddb  ../../control_gs/motions_isaac.py
+d7f1c58a18d75edf43287f9529cf66b869839754100d41539e8153828436cc41  ../../control_gs/photon_servo.py
+f2066693a05d1abbb8ac610c80d8301b8b2da08b58fe36a8979254acaf7fb7c3  ../../control_gs/scene.cpp

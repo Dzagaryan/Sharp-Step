@@ -1,0 +1,430 @@
+{
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "subframes": 24,
+  "per_8ms_electrons": 1000,
+  "objects": [
+    {
+      "id": 3,
+      "name": "cue_left",
+      "min_m": [
+        3.0,
+        0.21000000000000002,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        0.47000000000000003,
+        0.96
+      ]
+    },
+    {
+      "id": 4,
+      "name": "cue_center",
+      "min_m": [
+        3.0,
+        -0.55,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        -0.29,
+        0.96
+      ]
+    },
+    {
+      "id": 5,
+      "name": "cue_right",
+      "min_m": [
+        3.0,
+        -1.31,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        -1.0499999999999998,
+        0.96
+      ]
+    }
+  ],
+  "neutral_rgb": [
+    32,
+    184,
+    196
+  ],
+  "active_rgb": [
+    230,
+    140,
+    30
+  ],
+  "duration_s": 2.4,
+  "frames": 72,
+  "assigned_centers": 60,
+  "stream_self_probability": 0.6,
+  "clips": [
+    {
+      "clip_id": "cue-flow-01",
+      "seed": 870094071,
+      "scene_seed": 290324506,
+      "probe": 12,
+      "stream_seed": 525665104,
+      "stream": "LLLRLLLLRLLLLRLRLLLRRRRRLLRRRLRLLLLRLLRRRLLRLLLLLLLRLLRRRLLLLLRRLRLRLRRR",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.052801233046154264,
+        "y": 0.031098693819994055,
+        "yaw": -0.021845886142436034
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    },
+    {
+      "clip_id": "cue-flow-02",
+      "seed": 598419061,
+      "scene_seed": 13108001,
+      "probe": 53,
+      "stream_seed": 944951185,
+      "stream": "LLLLLRRRLRLRLLRRRLRRLLLLLLRRLRLLRRLRLLRRRRLRRRRLLRRLLRRRRLLRRRRRRRRRRRLL",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.05112920247127521,
+        "y": 0.007638310589995159,
+        "yaw": -0.02003705960630589
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    },
+    {
+      "clip_id": "cue-flow-03",
+      "seed": 303461645,
+      "scene_seed": 609443683,
+      "probe": 38,
+      "stream_seed": 256341774,
+      "stream": "RLLRRLRLLRRRRLLLRRLLLRLRLRLLLLLLLLLLLLLLLLLRRLRRLLLLRRRRRRRRRRRRLLLLRRLR",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.062444604465363866,
+        "y": 0.01149913954351002,
+        "yaw": -0.004270451084820159
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    },
+    {
+      "clip_id": "cue-flow-04",
+      "seed": 58236898,
+      "scene_seed": 98965061,
+      "probe": 57,
+      "stream_seed": 519129652,
+      "stream": "LRRRRRRLLLRLLLLRRLRRLRRLRLRRRRRRLRRRRRRLLRRRLLRLLRRLLLLLRLLRLRRLLLRLRRLR",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.10338076148856024,
+        "y": -0.0024007521658100384,
+        "yaw": -0.021321154989849923
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    },
+    {
+      "clip_id": "cue-flow-05",
+      "seed": 757967468,
+      "scene_seed": 606387115,
+      "probe": 24,
+      "stream_seed": 784138849,
+      "stream": "LLLRRLRLRRRLRRRLLLLRRLLLRLLLRRLRRLLLLRLRRLRLRLRLLLRRLRRRRRRRLRRRLRRLLLLL",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.11430789951503985,
+        "y": -0.02702430052580262,
+        "yaw": -0.0077473859397275135
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    },
+    {
+      "clip_id": "cue-flow-06",
+      "seed": 538435473,
+      "scene_seed": 165344786,
+      "probe": 19,
+      "stream_seed": 995626461,
+      "stream": "RRLLLLLRLRLRLRLLRLRRLRLLRLLLRLRRRRLLLRRLRRRRRLLLRLLLLLLRLLRRRRLRRRRRRLLL",
+      "split": "prospective-continuous-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.06242447220039428,
+        "y": 0.015377104628756993,
+        "yaw": -0.020696052720755195
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.4,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "profile": "Independent Markov visible L/R target flags on every 30 Hz frame"
+    }
+  ],
+  "assignments": [
+    [
+      "cue-flow-06",
+      "lag1"
+    ],
+    [
+      "cue-flow-02",
+      "base"
+    ],
+    [
+      "cue-flow-05",
+      "lag1"
+    ],
+    [
+      "cue-flow-01",
+      "lag1"
+    ],
+    [
+      "cue-flow-06",
+      "omit"
+    ],
+    [
+      "cue-flow-02",
+      "lag1"
+    ],
+    [
+      "cue-flow-02",
+      "lag2"
+    ],
+    [
+      "cue-flow-01",
+      "base"
+    ],
+    [
+      "cue-flow-04",
+      "lag1"
+    ],
+    [
+      "cue-flow-03",
+      "lag1"
+    ],
+    [
+      "cue-flow-04",
+      "base"
+    ],
+    [
+      "cue-flow-03",
+      "lag2"
+    ],
+    [
+      "cue-flow-05",
+      "lag2"
+    ],
+    [
+      "cue-flow-01",
+      "omit"
+    ],
+    [
+      "cue-flow-01",
+      "lag2"
+    ],
+    [
+      "cue-flow-05",
+      "base"
+    ],
+    [
+      "cue-flow-04",
+      "lag2"
+    ],
+    [
+      "cue-flow-06",
+      "base"
+    ],
+    [
+      "cue-flow-05",
+      "omit"
+    ],
+    [
+      "cue-flow-03",
+      "base"
+    ],
+    [
+      "cue-flow-04",
+      "omit"
+    ],
+    [
+      "cue-flow-03",
+      "omit"
+    ],
+    [
+      "cue-flow-02",
+      "omit"
+    ],
+    [
+      "cue-flow-06",
+      "lag2"
+    ]
+  ],
+  "rng_seeds": {
+    "physics": 45012867,
+    "frame": 72215493,
+    "stream": 66910532,
+    "run_order": 83506078
+  }
+}

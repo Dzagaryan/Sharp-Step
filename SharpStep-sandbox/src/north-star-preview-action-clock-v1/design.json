@@ -1,0 +1,30 @@
+{
+  "cases": [
+    "fork-01-positive",
+    "fork-02-negative",
+    "fork-03-hold"
+  ],
+  "doses": [
+    "base",
+    "d20",
+    "d100",
+    "d200",
+    "positive"
+  ],
+  "extra_native_ticks": {
+    "base": 0,
+    "d20": 1,
+    "d100": 5,
+    "d200": 10,
+    "positive": 10
+  },
+  "positive_lateral_m_s": 0.8,
+  "probe": 36,
+  "start_render_frame": 34,
+  "end_render_frame": 47,
+  "image_threshold_px": 4.0,
+  "horizon_s": 0.3,
+  "fps": 30,
+  "hz": 50,
+  "source": "north-star-preview-forks-v1"
+}

@@ -1,0 +1,348 @@
+{
+ "duration_s": 2,
+ "warmup_s": 2,
+ "control_hz": 50,
+ "observer_transport_ms": 0,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "frames": 36,
+ "fps": 30,
+ "subframes": 48,
+ "clips": [
+  {
+   "clip_id": "predict-opt-001",
+   "seed": 97394001,
+   "scene_seed": 98394001,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-001",
+   "surface": "flat",
+   "profile": "A",
+   "initial_pose": {
+    "x": 0.029770428500513937,
+    "y": 0.04584773228141001,
+    "yaw": 0.08908043244341429
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.1,
+     0,
+     0
+    ],
+    [
+     2,
+     0.1,
+     0,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip_id": "predict-opt-002",
+   "seed": 97394002,
+   "scene_seed": 98394002,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-002",
+   "surface": "wave",
+   "profile": "A",
+   "initial_pose": {
+    "x": 0.001813875064415188,
+    "y": -0.024035658307744297,
+    "yaw": -0.01640669609926275
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.1,
+     0,
+     0
+    ],
+    [
+     2,
+     0.1,
+     0,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip_id": "predict-opt-003",
+   "seed": 97394003,
+   "scene_seed": 98394003,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-003",
+   "surface": "uneven",
+   "profile": "A",
+   "initial_pose": {
+    "x": 0.03953470782205788,
+    "y": 0.0611046168511844,
+    "yaw": 0.11341407736642228
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.1,
+     0,
+     0
+    ],
+    [
+     2,
+     0.1,
+     0,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip_id": "predict-opt-004",
+   "seed": 97394004,
+   "scene_seed": 98394004,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-004",
+   "surface": "flat",
+   "profile": "B",
+   "initial_pose": {
+    "x": -0.06067742193752265,
+    "y": 0.005556516609557333,
+    "yaw": -0.014820444262985594
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.3,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     0.75,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     1.15,
+     0.12,
+     0.06,
+     0
+    ],
+    [
+     2,
+     0.12,
+     0.06,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip_id": "predict-opt-005",
+   "seed": 97394005,
+   "scene_seed": 98394005,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-005",
+   "surface": "wave",
+   "profile": "B",
+   "initial_pose": {
+    "x": 0.05520817310011064,
+    "y": -0.004882310365196471,
+    "yaw": -0.04481714396143488
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.3,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     0.75,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     1.15,
+     0.12,
+     0.06,
+     0
+    ],
+    [
+     2,
+     0.12,
+     0.06,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "clip_id": "predict-opt-006",
+   "seed": 97394006,
+   "scene_seed": 98394006,
+   "split": "nominal",
+   "trajectory_group_id": "predict-opt-006",
+   "surface": "uneven",
+   "profile": "B",
+   "initial_pose": {
+    "x": -0.00903732479891907,
+    "y": -0.0643144773505641,
+    "yaw": 0.02328732851493384
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0.3,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     0.75,
+     0.22,
+     -0.05,
+     0
+    ],
+    [
+     1.15,
+     0.12,
+     0.06,
+     0
+    ],
+    [
+     2,
+     0.12,
+     0.06,
+     0
+    ]
+   ],
+   "camera_response": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "physics_clocks": [
+  200,
+  1000
+ ],
+ "arms": [
+  "visual-24-0",
+  "visual-24-60",
+  "visual-48-0",
+  "visual-48-60",
+  "visual-72-0",
+  "visual-72-60",
+  "imu-24-0",
+  "imu-24-60",
+  "imu-48-0",
+  "imu-48-60",
+  "imu-72-0",
+  "imu-72-60",
+  "geometry-24-0",
+  "geometry-24-60",
+  "geometry-48-0",
+  "geometry-48-60",
+  "geometry-72-0",
+  "geometry-72-60"
+ ],
+ "purpose": "Confirm usable at-actuation target position",
+ "sample_hz": 200
+}

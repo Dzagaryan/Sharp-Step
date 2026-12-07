@@ -1,0 +1,8 @@
+{
+  "python": "3.11.18",
+  "torch": "2.7.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "driver": "580.178.04",
+  "timing": "one GPU, batch=1, warm, 30 raw full frames, playback signals already in RAM, includes causal features, predictor, GPU transfers, restoration and conversion to CPU RGB8; excludes opening archive, weight loading and PNG encoding"
+}

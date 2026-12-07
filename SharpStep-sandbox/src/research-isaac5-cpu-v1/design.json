@@ -1,0 +1,13 @@
+{
+  "scope": "Development pilot. New Go2 physics in Isaac Sim 5.1 CPU. Whole paired seeds are the independent units. Both branches start in separate fresh processes with the same reset seed, terrain and all inputs until the fork. A fixed randomization determines recording order. The 6.1 GPU trials are a separate historical domain.",
+  "sample_hz": 200, "control_hz": 50, "warmup_s": 2, "duration_s": 10, "observer_transport_ms": 0,
+  "camera_offset_m": [0.15, 0.0, 0.15], "command_ramp_s": 0.20,
+  "pairs": [
+    {"seed": 218301, "surface": "flat", "maneuver": "turn", "onset_s": 2.34, "initial_vx": 0.48, "amplitude": 0.55},
+    {"seed": 218302, "surface": "wave", "maneuver": "braking", "onset_s": 3.08, "initial_vx": 0.53, "amplitude": 0.04},
+    {"seed": 218303, "surface": "uneven", "maneuver": "lateral", "onset_s": 3.72, "initial_vx": 0.40, "amplitude": -0.30},
+    {"seed": 218304, "surface": "wave", "maneuver": "turn", "onset_s": 3.34, "initial_vx": 0.45, "amplitude": -0.48},
+    {"seed": 218305, "surface": "uneven", "maneuver": "braking", "onset_s": 4.02, "initial_vx": 0.50, "amplitude": 0.06},
+    {"seed": 218306, "surface": "flat", "maneuver": "lateral", "onset_s": 2.68, "initial_vx": 0.42, "amplitude": 0.32}
+  ]
+}

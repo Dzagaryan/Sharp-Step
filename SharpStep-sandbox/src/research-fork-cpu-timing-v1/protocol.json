@@ -1,0 +1,13 @@
+{
+  "scope": "Supplementary warmed local CPU timing for the first nine prospectively registered Go2 fork pairs (both branches), nominal sensors only. No access to new image quality outcomes. Speed acceptance also requires joint quality from an independent analysis.",
+  "primary_design": "research-scope-v1/fork_confirmation_design.json",
+  "expected_seeds": [218701,218702,218703,218704,218705,218706,218707,218708,218709],
+  "sampling": "Both branches, median row center on 30 FPS grid at/after the fork plus next 11 frames. Two preceding RGB frames supply visual history. Source posture, clocks, joint order, scene, camera and fitted weights match fork_quality.py.",
+  "methods": ["A zero guidance", "B planar command only", "C all delivered inputs, immediate", "D same inputs, wait upper bound 25ms"],
+  "sensors": "10 Hz IMU with 20 ms delivery, stance 100 Hz with 5 ms delay, commands at their recorded delivery. No added clock skew. The same archived RGB and fork trace enter all approaches.",
+  "compute": "PyTorch eager baseline MotionFields and original frozen 384x216 decoder in FP32. Three fixed physical cores, torch intra-op 3, inter-op 1, OpenBLAS 1. Per-frame wall clock includes causal motion estimate, online image fields, stack, network and materialized CPU uint8 RGB. Scene rendering, reading and training excluded.",
+  "replay": "One separate 30fps FIFO per arm/branch/repeat starting empty at the fork. Warm 8 calls per arm by alternating two pre-fork frames. Reset state, then prepare the two true predecessor inputs in order. Two fresh-state passes with opposite initial arm order. Cyclic forward/reverse rotation balances all four positions every four frames. Timestamp modeled wait, measured compute, modeled queue, latency from ready and first row opening separately. No dropped input frames.",
+  "analysis": "Compute arm-specific p95 within seed over two branches/two passes; average 9 seed p95 equally. Report C-B and D-B paired differences and descriptive intervals using 9999 seed bootstraps within the three terrain groups (three independent seeds per group, branches/repeats nested). No general throughput or target-platform conclusion. Archive rows and cross-check queue independently.",
+  "recovery": "Stop on missing/incompatible input, mixed front-wall scene or changed frozen hashes. Affected partial trial can be retried only for a technical failure; keep all off-budget times.",
+  "metadata": "Record wall UTC, cpuset, load averages, CPU pressure, full model and selected motion-file SHA256, per-frame raw RGB hashes. No reads from confirmation score directories."
+}

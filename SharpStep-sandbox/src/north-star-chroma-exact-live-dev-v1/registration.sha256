@@ -1,0 +1,8 @@
+6c4377496836d887e36c87e59eecdecf47b81b689909df38157fae246c694079  REGISTRATION.md
+19f3272b0ed6f32466e960cd5e04d68ad014f297585d1fb23dbc399cbfb41cab  register.py
+b5c4c28126d0db16f61d03249c8bf4945c5c9308eea842615275422e386be8bd  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+b42e87d54f250c2af265b38380b1845976605267254a174095705da271e6ce70  ../north-star-directional-luma-optics-dev-v1/operators.py
+14e16896bbf847bf7963f11d2f28a36587e11382e032b7e8b13e203f196a9316  ../north-star-chroma-exact-bench-v1/implementation.sha256
+01c9f0643029b4e363d93466674c282d4917f3039c02e8c5598d4c096333f50f  ../north-star-chroma-exact-bench-v1/fast_chroma.py
+b4b1e4a495e9dfb07ccb1a9c67b8e0ae066a8f039a31c57f18a39979a28f7afe  ../north-star-chroma-exact-bench-v1/chroma.so

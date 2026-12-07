@@ -1,0 +1,8 @@
+4c633ac8ae119b4555d02d1dcccbfedebfc66ca97b2f962311cfa6a2e3c1a4c2  REGISTRATION.md
+092499d8fc5ee5ca5ccc747cc8b3bd54583d838e6140fd26dcfd1740b9eef238  registered-utc.txt
+58bcfe22406528c55335e8ee564cccc32e2bd853583d79b31974c091e15d432f  ../north-star-acquisition-confirm-audit-v1/completed.sha256
+528610b3417444e5ea8b184df4d9d8100f0e8784811c6ebd66b8cb04eaafbb59  ../north-star-acquisition-confirm-v1/registration.sha256
+e07635f580c20174e5f43133992412937307f5f6ddcd49f3c672cb543c7e26d8  ../go2-gs-confirmation-v1/frozen/runs/go2-published-baselines.uqFOEQkd/published.py
+3220a3f2a7eb253aa1834c1ddc26bbe5b7f8e4bdf4b63e25514108f9f48b2194  ../go2-gs-confirmation-v1/frozen/runs/go2-published-baselines.uqFOEQkd/DeepBlind.hdf5
+7cd480d7a046951cc74832bc1b39a2db8e544364f57676d1b52f4196ffd21de0  ../north-star-preview-external-v1/parity/results.json
+b5706f21e4b802ca0feb0e4446e9a3fed9189a6d98f358175c4547a44a43f623  ../go2-published-baselines.uqFOEQkd/DeepGyro/deepblind.py

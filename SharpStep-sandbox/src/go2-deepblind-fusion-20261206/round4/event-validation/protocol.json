@@ -1,0 +1,53 @@
+{
+  "cases": [
+    [
+      "return_path",
+      "rgb",
+      "path"
+    ],
+    [
+      "cmd_response",
+      "path",
+      "path_commands"
+    ],
+    [
+      "cmd_near_contact",
+      "path_sensors",
+      "full"
+    ],
+    [
+      "cmd_near_contact",
+      "no_commands",
+      "full"
+    ],
+    [
+      "cmd_near_contact",
+      "donor_commands",
+      "full"
+    ],
+    [
+      "impact",
+      "path_commands",
+      "full"
+    ],
+    [
+      "support_change",
+      "path_commands",
+      "full"
+    ],
+    [
+      "joint_gap",
+      "path_commands",
+      "full"
+    ]
+  ],
+  "files": {
+    "groups/maneuvers-development.csv": "9de31ac37c11893fe18df6a6cd601fed5a8051cc32f9af47ce6f8badefed6dd0",
+    "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+    "fourth_event_validation.py": "4bc49a6de12fe50bc971f6a9d2098515c5c8fcfe23e7ddd13fd576243aeca073",
+    "groups/thresholds.json": "8e7e22169a684a9241ba0e66fca6e9d2f8c804f3cff249cd67a6670442719833",
+    "round4/series-design.json": "73162d4fe9c08ae68806041bfe7246b6f76911a30c2ccd02c162b4822d972212"
+  },
+  "seed": 6261201,
+  "population": "all previously defined strong development frames"
+}

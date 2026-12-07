@@ -1,0 +1,10 @@
+1c5bfd7ad286da14da9194915d3fac01e09eecd23d5a3dca2e976ee2427d24c0  ../REGISTRATION.md
+c2d4e7c493509dd56122ebc411382d6b00525869e9abe4c742b6507818d3ec41  ../results.json
+fe586d021c71c2cee10d29f6f329d8cffec716731edd59efd9f97da5a04f7a3f  ../../north-star-point-time-native-confirm-v1/design.json
+fe97745e6da6667528196017a21aa49e84778bfdb529553757f402ef0d809da3  ../../north-star-point-time-native-confirm-v1/registration.sha256
+7c78871efb5686a3c73b03db721a303f95c833e974dc33ec8783fd48a5d557b5  ../../north-star-point-time-native-confirm-v1/implementation.sha256
+873e540a4426eb1d461fcb34d07b089b86d3a4d1d6192252021ffd189fcde195  ../../north-star-point-time-native-confirm-v1/completed.sha256
+60d769b0545f911f1350e69ecef023a60df2f5b5956f9b812808ae697e5a000a  ../../north-star-affine-native-point-dev-v1/geometry.py
+0bb2b5022c138bb4527e3417f94f2b95732432fbaeb68b2d18cd03340ff0b14a  ../../north-star-affine-native-point-dev-v1/surface.py
+b42898bb86f3d6fdf65f0aa2cbb893da70215462562de3f422134b0a40b2e55f  ../../north-star-affine-native-point-dev-v1/ray.py
+0b77d0746f3919b25af055d65cb9d0071dac226a6ece90edb0b5a2ea4524b94e  ../../north-star-moving-target-deadline-dev-v1/world.py

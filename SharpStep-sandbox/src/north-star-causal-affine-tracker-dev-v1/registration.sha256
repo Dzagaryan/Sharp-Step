@@ -1,0 +1,9 @@
+a14473b01e1ace48f15e6b0a08c5d3188ac399621ba3eac33250fae4178213eb  REGISTRATION.md
+b939af00e4203e08940e6463e9495cf03e040ff72672274d14f34749fa2310bd  registered-utc.txt
+81679b6ebc4156926b9b1e3284e7ee0b973384324dd3a3bf1f155f79eec0a7d2  ../north-star-common-landmark-lk-projective-dev-v1/completed.sha256
+34501202d69e6ee8950b9fb7e1c95163b35bce9e89631d87fc8e9ed746121985  ../north-star-common-landmark-optics-dev-v1/completed.sha256
+266d6537a45f8aee0efafe764d4013c8888ab2e3e8bac278cc620c7ad7ab2e13  ../north-star-common-landmark-optics-dev-v1/results.json
+20c979edb91423405fa210c1ea57b47673354873b915f7e55a807bc849b58f9c  ../north-star-common-landmark-optics-dev-v1/images.sha256
+4cb1c8fff494d535b4d736bdcfe29cdac94a97dacf253913f637dfb8dc464df3  ../north-star-shutter-schedule-capacity-dev-v1/schedules.json
+956880f15b9f884d3426ef03fc720063788b54a34981af39bebed24cfb00db08  ../north-star-shutter-schedule-capacity-dev-v1/results.json
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py

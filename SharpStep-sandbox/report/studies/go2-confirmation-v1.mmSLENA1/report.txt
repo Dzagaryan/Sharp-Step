@@ -1,0 +1,84 @@
+SharpStep Go2 independent simulation confirmation
+
+English
+The preregistered practical criterion was unmet.
+Isaac Sim PhysX produced 169 uninterrupted Go2 rollouts across 9 new seeds. The frozen renderer used 36 of those rollouts, giving 72 scene clips and 11880 matched frame sets.
+The 192×108 benchmark used 30 FPS. Each frame set contains the sharp reference and three variants with motion blur, rolling shutter or both.
+
+Primary comparison at 50 Hz with 20 ms IMU delivery delay
+Both systems process immediately. The deblurring network uses the current frame and two prior frames. The geometric guidance uses pose estimates from observations available by the decision time.
+Sensor-only geometry 0.0633 px, PSNR 30.160 dB, p95 latency 1.96 ms.
+Command-assisted geometry 0.0634 px, PSNR 30.074 dB, p95 latency 1.76 ms.
+Command-assisted improvement with paired 95% intervals, geometry -0.0000 px [-0.0007, +0.0019], PSNR -0.086 dB [-0.266, +0.010], p95 latency +0.20 ms [+0.06, +0.39].
+The comparison covers 2016 quality samples, 2015 observable geometry samples, and 11880 timed frames per method. Timing starts at decoded RGB availability and includes observed compute, modeled sensor waiting and the replayed output queue.
+The protocol requires a geometry improvement of at least 10% and 0.10 px, or at least 5 ms lower p95 latency at comparable quality.
+In development, replacing the candidate's estimated motion and fixed depth with exact simulator pose and depth changed its combined-degradation error from 0.0692 to 0.0647 px. The deblurring checkpoint was identical in both branches.
+On frames without observable sharp-reference landmarks, all methods retain quality and timing scores. Geometry is undefined for every method on these frames.
+The rollout dynamics come from Isaac Sim PhysX. A procedural renderer synthesizes the camera images. The stance-foot baseline uses contact and kinematic signals from the simulation.
+
+Matched models on combined distortion
+Condition | Method | Landmark error (px) | PSNR (dB) | p95 (ms) | Deadline misses
+50Hz_20ms-wait0 | Video + integrated gyro | 0.0665 | 30.161 | 3.09 | 0/11880
+50Hz_20ms-wait0 | Video only | 0.0762 | 30.118 | 1.76 | 0/11880
+50Hz_20ms-wait0 | Video + IMU | 0.0736 | 30.097 | 2.07 | 0/11880
+50Hz_20ms-wait0 | Video + IMU + body commands | 0.0644 | 30.144 | 1.71 | 0/11880
+50Hz_20ms-wait0 | Video + IMU + body commands + joint targets | 0.0634 | 30.074 | 1.76 | 0/11880
+50Hz_20ms-wait0 | Video + IMU + body commands + shifted joint targets | 0.0651 | 30.084 | 1.78 | 0/11880
+50Hz_20ms-wait0 | Video + IMU + stance-foot kinematics | 0.0633 | 30.160 | 1.96 | 0/11880
+
+Sensor-rate and robustness checks
+200Hz-wait0 | Video + IMU | 0.0639 | 31.960 | 1.71 | 0/3240
+200Hz-wait0 | Video + IMU + body commands + joint targets | 0.0550 | 32.046 | 1.78 | 0/3240
+200Hz-wait0 | Video + IMU + stance-foot kinematics | 0.0551 | 32.069 | 1.82 | 0/3240
+10Hz_20ms-wait0 | Video + IMU | 0.0657 | 31.947 | 1.68 | 0/3240
+10Hz_20ms-wait0 | Video + IMU + body commands + joint targets | 0.0612 | 31.890 | 1.75 | 0/3240
+10Hz_20ms-wait0 | Video + IMU + stance-foot kinematics | 0.0620 | 31.956 | 1.84 | 0/3240
+50Hz_delay50-wait0 | Video + IMU | 0.0649 | 31.947 | 1.63 | 0/3240
+50Hz_delay50-wait0 | Video + IMU + body commands + joint targets | 0.0610 | 31.968 | 1.74 | 0/3240
+50Hz_delay50-wait0 | Video + IMU + stance-foot kinematics | 0.0599 | 31.988 | 1.83 | 0/3240
+50Hz_offset5-wait0 | Video + IMU | 0.0634 | 31.962 | 1.70 | 0/3240
+50Hz_offset5-wait0 | Video + IMU + body commands + joint targets | 0.0558 | 32.019 | 1.77 | 0/3240
+50Hz_offset5-wait0 | Video + IMU + stance-foot kinematics | 0.0560 | 32.027 | 1.82 | 0/3240
+50Hz_noise25-wait0 | Video + IMU | 0.0638 | 31.960 | 1.69 | 0/3240
+50Hz_noise25-wait0 | Video + IMU + body commands + joint targets | 0.0582 | 31.975 | 1.77 | 0/3240
+50Hz_noise25-wait0 | Video + IMU + stance-foot kinematics | 0.0582 | 31.990 | 1.83 | 0/3240
+50Hz_bias10-wait0 | Video + IMU | 0.0631 | 31.961 | 1.68 | 0/3240
+50Hz_bias10-wait0 | Video + IMU + body commands + joint targets | 0.0563 | 32.021 | 1.76 | 0/3240
+50Hz_bias10-wait0 | Video + IMU + stance-foot kinematics | 0.0561 | 32.025 | 1.80 | 0/3240
+50Hz_loss-wait0 | Video + IMU | 0.0641 | 31.956 | 1.66 | 0/3240
+50Hz_loss-wait0 | Video + IMU + body commands + joint targets | 0.0565 | 31.995 | 1.70 | 0/3240
+50Hz_loss-wait0 | Video + IMU + stance-foot kinematics | 0.0568 | 31.986 | 1.79 | 0/3240
+50Hz_corrupted-wait0 | Video + IMU | 0.0658 | 31.954 | 1.62 | 0/3240
+50Hz_corrupted-wait0 | Video + IMU + body commands + joint targets | 0.0572 | 31.886 | 1.67 | 0/3240
+50Hz_corrupted-wait0 | Video + IMU + stance-foot kinematics | 0.0589 | 31.964 | 1.80 | 0/3240
+
+Matched wait-budget sweep at 50 Hz with 20 ms IMU delay
+Wait budget | Sensor error | Command error | Sensor p95 | Command p95 | Sensor PSNR | Command PSNR
+0 ms | 0.0609 px | 0.0603 px | 1.87 ms | 1.74 ms | 31.487 dB | 31.395 dB
+5 ms | 0.0602 px | 0.0597 px | 6.85 ms | 6.74 ms | 31.501 dB | 31.443 dB
+10 ms | 0.0588 px | 0.0585 px | 11.84 ms | 11.75 ms | 31.501 dB | 31.455 dB
+15 ms | 0.0593 px | 0.0580 px | 16.83 ms | 16.75 ms | 31.511 dB | 31.467 dB
+20 ms | 0.0588 px | 0.0577 px | 21.81 ms | 21.74 ms | 31.506 dB | 31.457 dB
+25 ms | 0.0590 px | 0.0584 px | 26.81 ms | 26.73 ms | 31.510 dB | 31.487 dB
+
+The largest p95 reduction at the same wait budget was 0.13 ms. The largest point estimate of geometry improvement under the tested sensor perturbations was 0.0017 px.
+For the rolling-shutter-only reference, the landmark detector's median disagreement with rendered correspondences was 0.0255 px. The 90th percentile was 0.2412 px.
+The matched timing intervention includes 43 maneuvers. 11 maneuvers lacked a qualifying donor.
+Fresh joint and body commands improved geometry by +0.0031 px [+0.0002, +0.0085] relative to matched commands with a different onset. Against the sensor baseline, the exploratory onset gain was +0.0027 px [-0.0051, +0.0050] over 129 sampled frames. The steady-motion gain was +0.0000 px over 504 frames.
+In 2268 motion-estimator checks, restricting the replay to delivered inputs reproduced the pose and waiting time of the full-trace replay. Command transport in these simulations was modeled as instantaneous.
+The 12-frame test retained 90.86% of sharp-trackable points for the sensor-only method and 90.82% for the command-assisted method.
+The paired results, regional effects, clock audits, waiting budget curves and seed-level uncertainty are provided in the accompanying data.
+
+Русский
+Заранее заданный критерий практического выигрыша не выполнен.
+Isaac Sim PhysX записал 169 непрерывных траекторий Go2 на 9 новых seed. Для рендера выбраны 36 траекторий. Получилось 72 клипов и 11880 парных наборов кадров.
+Разрешение 192×108, частота 30 FPS. Для каждого момента есть резкий эталон и три версии кадра со смазом, rolling shutter и обоими эффектами.
+При IMU 50 Гц и задержке 20 мс базовый метод с кинематикой опорных лап получил 0.0633 px, 30.160 дБ и 1.96 мс p95. Вариант с командами и заданиями суставов получил 0.0634 px, 30.074 дБ и 1.76 мс p95.
+На данных для разработки точная поза и глубина из симулятора снизили ошибку с 0.0692 до 0.0647 px при той же сети восстановления.
+Оценки выигрыша с парными 95%-интервалами приведены выше. Оба варианта начинают обработку сразу после готовности декодированного кадра. Задержка IMU и очередь моделируются на записанных часах, вычисления измеряются на рабочей станции.
+При одинаковых бюджетах ожидания от 0 до 25 мс выигрыш команды по p95 составил до 0.13 мс.
+На максимуме среди проверенных сбоев и частот выигрыш в геометрии составил 0.0017 px.
+В анализе момента команды есть 43 парных манёвров. В 12-кадровом тесте базовый метод удержал 90.86% точек, устойчивых на резком эталоне. Вариант с командами удержал 90.82%.
+Свежие команды дали выигрыш +0.0031 px [+0.0002, +0.0085] относительно команд из похожего манёвра с другим моментом начала. Прямой выигрыш против базового метода на 129 кадрах начала манёвра составил +0.0027 px [-0.0051, +0.0050], при равномерной ходьбе +0.0000 px.
+В 2268 проверках оценка движения и время ожидания совпали при воспроизведении по полному журналу и по данным, доставленным к моменту решения. Доставка команд в симуляции считалась мгновенной.
+Детальные измерения для разных частот, задержек, шума, смещения и пропусков сохранены вместе с независимым протоколом, исходными данными и контрольными суммами.

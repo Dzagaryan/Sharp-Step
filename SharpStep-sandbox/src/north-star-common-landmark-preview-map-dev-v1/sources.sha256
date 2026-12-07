@@ -1,0 +1,16 @@
+34501202d69e6ee8950b9fb7e1c95163b35bce9e89631d87fc8e9ed746121985  ../north-star-common-landmark-optics-dev-v1/completed.sha256
+20c979edb91423405fa210c1ea57b47673354873b915f7e55a807bc849b58f9c  ../north-star-common-landmark-optics-dev-v1/images.sha256
+4ae114aa4228e32ffd2448eef92442ac5d50d5649d7e78041fcd0f15217ef2cb  ../north-star-fast-turn-preview-map-transfer-dev-v1/operator_map.py
+fec331777d88e69b7f0abf2398ab5c25bb33c8e1bcb06c03a1d2589cc77e3173  ../north-star-fast-turn-preview-map-transfer-dev-v1/measure.py
+3eab91ec5b52b09a61179b1488a74a9c7d99d4d893c1194532774c7c95c69e70  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-01-keep.json
+9cb4250e02c31182be5635d68524e753e1b80e97f51f7b24cd536d2169e4d1cd  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-01-reverse.json
+5616f2c8169701d53ad99a03869cf63080e34808b0afdda9419f6245bffdccc5  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-01-zero.json
+ebb832b7385c4653cd3ffc13f9a7a6bb9db912f16c0107a54fe19d2c680a78a0  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-02-keep.json
+7e4ea154d30f9b32554943eef8e57474c3ab24aebec6e5271420d939ac21d8e7  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-02-reverse.json
+8d99cb4f704043bcf52dbd8492860cb8dda0697ed19b5efcc67c179d8b3568cd  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-02-zero.json
+8ecf10fc862229b3ee5c4f1bbea1a3692ec572345acdb77ecc70cc725f3be51a  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-03-keep.json
+68f2d0c86148298478d9d9d95c78bdc96ae81415a26cc1904cb53e143183552a  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-03-reverse.json
+1f337b696c5a87e8ad698957758f423f5fe28d57f68686d9c6c3f4aa1b3ca94b  ../north-star-fast-turn-preview-map-transfer-dev-v1/scores/turn-03-zero.json
+fc756da4c2cc19f076bc8535d61b7f3cc0ce5308b6da8595c3d63296f48633fe  ../north-star-fast-turn-preview-physics-dev-v1/completed.sha256
+528dc9aa930ffcddbebb3e538ea0a7461ebe6ec4bbeb0022313fe640bed37d6c  ../north-star-fast-turn-preview-physics-dev-v1/design.json
+57afe143e83d3b6363210acea76cacbfc186886dc0da03286191371df05eb736  ../north-star-preview-mechanism-v1/head-preview60.npz

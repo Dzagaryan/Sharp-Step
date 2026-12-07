@@ -1,0 +1,538 @@
+{
+ "sources": [
+  {
+   "name": "Clouds_by_Tibor_Mokanszki",
+   "path": "/usr/share/backgrounds/Clouds_by_Tibor_Mokanszki.jpg",
+   "kind": "photo",
+   "sha256": "745b1e5329d71dd79e4fcfae346922f0b3653b130da00590b7abe56349f264f5",
+   "resolution": [
+    3840,
+    2160
+   ]
+  },
+  {
+   "name": "Monument_valley_by_orbitelambda",
+   "path": "/usr/share/backgrounds/Monument_valley_by_orbitelambda.jpg",
+   "kind": "photo",
+   "sha256": "be4d8b484a88ee5b7d3738909318bce0997778479f4b58941931a23187ee64e5",
+   "resolution": [
+    4736,
+    2656
+   ]
+  },
+  {
+   "name": "Province_of_the_south_of_france_by_orbitelambda",
+   "path": "/usr/share/backgrounds/Province_of_the_south_of_france_by_orbitelambda.jpg",
+   "kind": "photo",
+   "sha256": "99f9d0eae46fb5e31945f88f65ead0c839fd4e56c1f4f0bec5c7b838a25a1a58",
+   "resolution": [
+    10000,
+    5622
+   ]
+  },
+  {
+   "name": "astronaut",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/skimage/data/astronaut.png",
+   "kind": "photo",
+   "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+   "resolution": [
+    512,
+    512
+   ]
+  },
+  {
+   "name": "china",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/sklearn/datasets/images/china.jpg",
+   "kind": "photo",
+   "sha256": "8378025ad2519d649d02e32bd98990db4ab572357d9f09841c2fbfbb4fefad29",
+   "resolution": [
+    640,
+    427
+   ]
+  },
+  {
+   "name": "coffee",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/skimage/data/coffee.png",
+   "kind": "photo",
+   "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+   "resolution": [
+    600,
+    400
+   ]
+  },
+  {
+   "name": "dikhololo_night_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/dikhololo_night_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "6861489f983cdc0c22435b781a3487171bd25f25f9cc52c46ac402d48e08249e",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "empty_warehouse_01_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/empty_warehouse_01_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "9b3d611cadc32c3a0c7e084ce5611c0650293881c4a041e7fa13748fe0dc6451",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "flower",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/sklearn/datasets/images/flower.jpg",
+   "kind": "photo",
+   "sha256": "a77f6ec41e353afdf8bdff2ea981b2955535d8d83294f8cfa49cf4e423dd5638",
+   "resolution": [
+    640,
+    427
+   ]
+  },
+  {
+   "name": "forest_slope_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/forest_slope_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "926a6bb81897919b2924f42407162b8d54be91eab2da3fe7fe19daf308cfa09a",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "kiara_1_dawn_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/kiara_1_dawn_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "ee70fb8c8fb3e34566802191d83b299e179ecc392b97639e6c750f66e161c8e2",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "lebombo_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/lebombo_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "a02c9615adeba91a753c3e4737c3ce7a719273df822eeaa85d24982bd43c9ecb",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "parking",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Room/Simple_Room/SubUSDs/textures/abandoned_parking_4k.hdr",
+   "kind": "hdr4k",
+   "sha256": "3797789e0e71990f3129c5ebdd052883c458b5834845a239d8c822f5a577a389",
+   "resolution": [
+    4096,
+    2048
+   ]
+  },
+  {
+   "name": "photostudio",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Background/brown_photostudio_02_4k.hdr",
+   "kind": "hdr4k",
+   "sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+   "resolution": [
+    4096,
+    2048
+   ]
+  },
+  {
+   "name": "potsdamer_platz_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/potsdamer_platz_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "7afe4c2f9700ee78c7477c53fa355463d7dda1fdede401432d6b5f9ff0a95696",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "rooitou_park_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/rooitou_park_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "af15cb5ca49de469e2ee74fcb6622cb32b36e3f9ee95504fc762d9c3d62c5163",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "st_fagans_interior_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/st_fagans_interior_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "8b73849c956e2d97e7a6cfacbe9396d90a84fcbd9b24327a37a6629150055cca",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "studio_small_03_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/studio_small_03_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "29267a4aa8c10de26cae758e4e3c4daadde88673798666ad657724bab7224a35",
+   "resolution": [
+    1024,
+    512
+   ]
+  },
+  {
+   "name": "venice_sunset_1k",
+   "path": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/venice_sunset_1k.hdr",
+   "kind": "hdr1k",
+   "sha256": "0e72ed46b5316cb5fb67fc81ff85b024a09146fd89ef3811a8d2299647ada118",
+   "resolution": [
+    1024,
+    512
+   ]
+  }
+ ],
+ "assignments": [
+  {
+   "source": "Clouds_by_Tibor_Mokanszki",
+   "key": "00-0",
+   "motion": "0001",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80195211
+  },
+  {
+   "source": "Clouds_by_Tibor_Mokanszki",
+   "key": "00-1",
+   "motion": "0002",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 2.0943951023931953,
+   "seed": 80195212
+  },
+  {
+   "source": "Monument_valley_by_orbitelambda",
+   "key": "01-0",
+   "motion": "0003",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 2.399827721492203,
+   "seed": 80195213
+  },
+  {
+   "source": "Monument_valley_by_orbitelambda",
+   "key": "01-1",
+   "motion": "0004",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 4.494222823885399,
+   "seed": 80195214
+  },
+  {
+   "source": "Province_of_the_south_of_france_by_orbitelambda",
+   "key": "02-0",
+   "motion": "0005",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 4.799655442984406,
+   "seed": 80195215
+  },
+  {
+   "source": "Province_of_the_south_of_france_by_orbitelambda",
+   "key": "02-1",
+   "motion": "0006",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.6108652381980153,
+   "seed": 80195216
+  },
+  {
+   "source": "astronaut",
+   "key": "03-0",
+   "motion": "0007",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.9162978572970231,
+   "seed": 80195217
+  },
+  {
+   "source": "astronaut",
+   "key": "03-1",
+   "motion": "0008",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 3.0106929596902186,
+   "seed": 80195218
+  },
+  {
+   "source": "china",
+   "key": "04-0",
+   "motion": "0009",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 3.3161255787892263,
+   "seed": 80195219
+  },
+  {
+   "source": "china",
+   "key": "04-1",
+   "motion": "0010",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 5.410520681182422,
+   "seed": 80195220
+  },
+  {
+   "source": "coffee",
+   "key": "05-0",
+   "motion": "0011",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 5.715953300281429,
+   "seed": 80195221
+  },
+  {
+   "source": "coffee",
+   "key": "05-1",
+   "motion": "0012",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 1.5271630954950381,
+   "seed": 80195222
+  },
+  {
+   "source": "dikhololo_night_1k",
+   "key": "06-0",
+   "motion": "0013",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 1.8325957145940461,
+   "seed": 80195223
+  },
+  {
+   "source": "dikhololo_night_1k",
+   "key": "06-1",
+   "motion": "0014",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 3.9269908169872414,
+   "seed": 80195224
+  },
+  {
+   "source": "empty_warehouse_01_1k",
+   "key": "07-0",
+   "motion": "0015",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 4.232423436086249,
+   "seed": 80195225
+  },
+  {
+   "source": "empty_warehouse_01_1k",
+   "key": "07-1",
+   "motion": "0016",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.04363323129985824,
+   "seed": 80195226
+  },
+  {
+   "source": "flower",
+   "key": "08-0",
+   "motion": "0017",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.3490658503988659,
+   "seed": 80195227
+  },
+  {
+   "source": "flower",
+   "key": "08-1",
+   "motion": "0018",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 2.443460952792061,
+   "seed": 80195228
+  },
+  {
+   "source": "forest_slope_1k",
+   "key": "09-0",
+   "motion": "0019",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 2.748893571891069,
+   "seed": 80195229
+  },
+  {
+   "source": "forest_slope_1k",
+   "key": "09-1",
+   "motion": "0020",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 4.843288674284265,
+   "seed": 80195230
+  },
+  {
+   "source": "kiara_1_dawn_1k",
+   "key": "10-0",
+   "motion": "0021",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 5.1487212933832724,
+   "seed": 80195231
+  },
+  {
+   "source": "kiara_1_dawn_1k",
+   "key": "10-1",
+   "motion": "0022",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.9599310885968813,
+   "seed": 80195232
+  },
+  {
+   "source": "lebombo_1k",
+   "key": "11-0",
+   "motion": "0023",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 1.2653637076958888,
+   "seed": 80195233
+  },
+  {
+   "source": "lebombo_1k",
+   "key": "11-1",
+   "motion": "0024",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 3.3597588100890845,
+   "seed": 80195234
+  },
+  {
+   "source": "parking",
+   "key": "12-0",
+   "motion": "0025",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 3.6651914291880923,
+   "seed": 80195235
+  },
+  {
+   "source": "parking",
+   "key": "12-1",
+   "motion": "0026",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 5.759586531581287,
+   "seed": 80195236
+  },
+  {
+   "source": "photostudio",
+   "key": "13-0",
+   "motion": "0027",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 6.065019150680295,
+   "seed": 80195237
+  },
+  {
+   "source": "photostudio",
+   "key": "13-1",
+   "motion": "0028",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 1.876228945893904,
+   "seed": 80195238
+  },
+  {
+   "source": "potsdamer_platz_1k",
+   "key": "14-0",
+   "motion": "0029",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 2.1816615649929116,
+   "seed": 80195239
+  },
+  {
+   "source": "potsdamer_platz_1k",
+   "key": "14-1",
+   "motion": "0030",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 4.276056667386107,
+   "seed": 80195240
+  },
+  {
+   "source": "rooitou_park_1k",
+   "key": "15-0",
+   "motion": "0031",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 4.581489286485115,
+   "seed": 80195241
+  },
+  {
+   "source": "rooitou_park_1k",
+   "key": "15-1",
+   "motion": "0032",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.39269908169872414,
+   "seed": 80195242
+  },
+  {
+   "source": "st_fagans_interior_1k",
+   "key": "16-0",
+   "motion": "0033",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.6981317007977318,
+   "seed": 80195243
+  },
+  {
+   "source": "st_fagans_interior_1k",
+   "key": "16-1",
+   "motion": "0034",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 2.792526803190927,
+   "seed": 80195244
+  },
+  {
+   "source": "studio_small_03_1k",
+   "key": "17-0",
+   "motion": "0035",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 3.097959422289935,
+   "seed": 80195245
+  },
+  {
+   "source": "studio_small_03_1k",
+   "key": "17-1",
+   "motion": "0036",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 5.19235452468313,
+   "seed": 80195246
+  },
+  {
+   "source": "venice_sunset_1k",
+   "key": "18-0",
+   "motion": "0037",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 5.497787143782138,
+   "seed": 80195247
+  },
+  {
+   "source": "venice_sunset_1k",
+   "key": "18-1",
+   "motion": "0038",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 1.3089969389957472,
+   "seed": 80195248
+  }
+ ]
+}

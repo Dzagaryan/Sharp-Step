@@ -1,0 +1,13 @@
+199bd59d842ac7c23ed96b2961572c3abe4b2942103a1c469c03a12afbdd52f7  design.py
+2fb7a00f9ed216920fdc1967ddafa81d49ea8b0b847b09985d14ea8524d26138  design.json
+238bcbec2f82e33565950d1e4c2be8d52a407a2222e2a6e7f5db319893fb3654  REGISTRATION.md
+040867a17a12d5f4778854847e9b6947063b8c89d99435cacecc5ed2f883ea64  system.py
+e2b89f2d461f7dee401dee6cf6b2680286676c8231540b4e8e14c40f786ebdcb  launch.py
+0ebd1266d0677938cef0a99c9950237e001578870580e8f32a8a1961eeaebd49  archive.py
+a5422c66db63f3a7728bb500b5fd202b51c804ac81c28d2167fabf5793bce0e1  registered-utc.txt
+1d1a54afd2e12fd2cdf6b0ea01abedf415f665c6735a7d67cdf7e570070b37fb  ../north-star-phase-live-v1/collector-v2.sha256
+338ef1f0ea5286dd720c1ca6e1e14783d073ebb139d7cf933923f405d4009f75  ../north-star-phase-live-v1/system.py
+483e67d509cb2d5fb78335fc685fe6664c71a9b2bb0214dcc3ddf0285ed0c184  ../north-star-phase-live-v1/phase_camera.py
+14be61df4a7456c3274ad21a7401f2f9db4a6c9a9a06f5ce230c1bc35fa3fad7  ../north-star-window-live-v1/run.py
+ca6959fd412c7ff9ab77617c52bb329d4a1256c46a49a5de5043a75241b63e7e  ../north-star-phase-live-v1/score_phase.py
+481861cacba7cef15cef3468b4872fc1bd0eb5ea465ebb72e34af2f23af20dd3  ../north-star-edge-confirm-v1/clock-records.sha256

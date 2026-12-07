@@ -1,0 +1,1194 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "S",
+    "E"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "window-02",
+      "seed": 174503865,
+      "scene_seed": 175631353,
+      "surface": "flat",
+      "split": "prospective-window-system-development",
+      "initial_pose": {
+        "x": -1.66,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "trajectory_group_id": "window-02",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.42,
+      "signal_s": 1.85,
+      "phase_fraction_gs8": 0.5,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "edge-confirm-01",
+      "seed": 186401211,
+      "scene_seed": 184223591,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6449308538769778,
+        "y": 0.01709404605456001,
+        "yaw": 0.03534993374364541
+      },
+      "trajectory_group_id": "edge-confirm-01",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.34,
+      "signal_s": 1.7853333333333334,
+      "phase_fraction_gs8": 0.25,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 53
+    },
+    {
+      "clip_id": "edge-confirm-02",
+      "seed": 186401338,
+      "scene_seed": 184223764,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6701249239423184,
+        "y": 0.009596417250249331,
+        "yaw": 0.009949488237868231
+      },
+      "trajectory_group_id": "edge-confirm-02",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.42,
+      "signal_s": 1.85,
+      "phase_fraction_gs8": 0.5,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 55
+    },
+    {
+      "clip_id": "edge-confirm-03",
+      "seed": 186401465,
+      "scene_seed": 184223937,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6810129224859405,
+        "y": -0.0219945004488582,
+        "yaw": 0.015846696383105013
+      },
+      "trajectory_group_id": "edge-confirm-03",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.5,
+      "signal_s": 1.9146666666666667,
+      "phase_fraction_gs8": 0.75,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 57
+    },
+    {
+      "clip_id": "edge-confirm-04",
+      "seed": 186401592,
+      "scene_seed": 184224110,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6665419052109163,
+        "y": 0.015635045287418582,
+        "yaw": -0.04356959918749271
+      },
+      "trajectory_group_id": "edge-confirm-04",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.58,
+      "signal_s": 1.8126666666666666,
+      "phase_fraction_gs8": 1.0,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 54
+    },
+    {
+      "clip_id": "edge-confirm-05",
+      "seed": 186401719,
+      "scene_seed": 184224283,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6904781723139684,
+        "y": 0.003249946463871861,
+        "yaw": 0.01852115007889163
+      },
+      "trajectory_group_id": "edge-confirm-05",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.34,
+      "signal_s": 1.8833333333333333,
+      "phase_fraction_gs8": 0.5,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 56
+    },
+    {
+      "clip_id": "edge-confirm-06",
+      "seed": 186401846,
+      "scene_seed": 184224456,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.693545639169327,
+        "y": 0.022447186232981836,
+        "yaw": 0.03639805307481468
+      },
+      "trajectory_group_id": "edge-confirm-06",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.42,
+      "signal_s": 1.8146666666666667,
+      "phase_fraction_gs8": 0.75,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 54
+    },
+    {
+      "clip_id": "edge-confirm-07",
+      "seed": 186401973,
+      "scene_seed": 184224629,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.63909092610586,
+        "y": 0.022816759979045496,
+        "yaw": 0.00010382930791003053
+      },
+      "trajectory_group_id": "edge-confirm-07",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.5,
+      "signal_s": 1.852,
+      "phase_fraction_gs8": 0.25,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 55
+    },
+    {
+      "clip_id": "edge-confirm-08",
+      "seed": 186402100,
+      "scene_seed": 184224802,
+      "surface": "flat",
+      "split": "edge-confirmatory-independent",
+      "initial_pose": {
+        "x": -1.6325427203155007,
+        "y": 0.0018895381994371643,
+        "yaw": 0.029350845584272117
+      },
+      "trajectory_group_id": "edge-confirm-08",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.58,
+      "signal_s": 1.9126666666666667,
+      "phase_fraction_gs8": 1.0,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "signal_frame": 57
+    }
+  ],
+  "order": [
+    [
+      "edge-confirm-07",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      "S",
+      "stop"
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      "S",
+      "go"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      "E",
+      "go"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      "E",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "E",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "edge-confirm-02",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      120
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      120
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      80
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      20
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      140
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      160
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      40
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      20
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      80
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      "omit"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      80
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      100
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      140
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      180
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      200
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      60
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      80
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      80
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      60
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      0
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      0
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      80
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      140
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      160
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      "omit"
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      120
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      40
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-04",
+      "left",
+      100
+    ],
+    [
+      "edge-confirm-03",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      40
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      80
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      180
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      100
+    ],
+    [
+      "edge-confirm-05",
+      "right",
+      160
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      200
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      20
+    ],
+    [
+      "edge-confirm-08",
+      "right",
+      0
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      60
+    ],
+    [
+      "edge-confirm-02",
+      "right",
+      200
+    ],
+    [
+      "edge-confirm-06",
+      "left",
+      180
+    ],
+    [
+      "edge-confirm-01",
+      "right",
+      "omit"
+    ],
+    [
+      "edge-confirm-07",
+      "right",
+      80
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "window-02",
+      "right"
+    ],
+    [
+      "edge-confirm-01",
+      "right"
+    ],
+    [
+      "edge-confirm-02",
+      "right"
+    ],
+    [
+      "edge-confirm-03",
+      "right"
+    ],
+    [
+      "edge-confirm-04",
+      "left"
+    ],
+    [
+      "edge-confirm-05",
+      "right"
+    ],
+    [
+      "edge-confirm-06",
+      "left"
+    ],
+    [
+      "edge-confirm-07",
+      "right"
+    ],
+    [
+      "edge-confirm-08",
+      "right"
+    ]
+  ],
+  "development_anchor": "window-02"
+}

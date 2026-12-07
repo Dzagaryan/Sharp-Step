@@ -1,0 +1,166 @@
+{
+  "duration_s": 2.8,
+  "warmup_s": 2.0,
+  "sample_hz": 1000,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 84,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "first_start_tick": 40,
+  "block_ticks": 22,
+  "lead_ticks": 3,
+  "per_axis_yaw": 0.8,
+  "clips": [
+    {
+      "clip_id": "khz-01",
+      "seed": 10782617,
+      "scene_seed": 343224749,
+      "split": "native-khz-development",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -1.8255826626213512,
+        "y": -0.014306355972166656,
+        "yaw": -0.00044121380800487067
+      },
+      "profile": "Forward 0.28m/s, two prospective yaw pulses, native 1kHz",
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.7,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.7,
+          0.28,
+          0,
+          0
+        ],
+        [
+          2.8,
+          0.28,
+          0,
+          0
+        ]
+      ],
+      "signs": {
+        "L": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "R": [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "clip_id": "khz-02",
+      "seed": 38108474,
+      "scene_seed": 158150064,
+      "split": "native-khz-development",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -1.868407074841012,
+        "y": -0.0014714882208863543,
+        "yaw": -0.017993067964449237
+      },
+      "profile": "Forward 0.28m/s, two prospective yaw pulses, native 1kHz",
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.7,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.7,
+          0.28,
+          0,
+          0
+        ],
+        [
+          2.8,
+          0.28,
+          0,
+          0
+        ]
+      ],
+      "signs": {
+        "L": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "R": [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "assignments": [
+    [
+      "khz-02",
+      "Z"
+    ],
+    [
+      "khz-02",
+      "R"
+    ],
+    [
+      "khz-01",
+      "R"
+    ],
+    [
+      "khz-01",
+      "L"
+    ],
+    [
+      "khz-01",
+      "Z"
+    ],
+    [
+      "khz-02",
+      "L"
+    ]
+  ]
+}

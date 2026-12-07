@@ -1,0 +1,1588 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "angular_reference_tangent": 0.21195652173913043,
+  "readout_ms": 12,
+  "subframes": 8,
+  "primary_frame_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "sensor_profiles": {
+    "fast": [
+      [
+        200,
+        200,
+        200
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "mid": [
+      [
+        50,
+        50,
+        50
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "start01-p00",
+      "probe": -1,
+      "seed": 254335550,
+      "scene_seed": 448158826,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1081699656963523,
+        "y": 0.0061417742436677865,
+        "yaw": 0.008371851498180784
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.38241514433644197,
+        -0.1476394279038123,
+        0.28617657455266954,
+        0.11268848212114646
+      ],
+      "world_seed": 813251867,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start01-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start01",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start01-p05",
+      "probe": -1,
+      "seed": 254335550,
+      "scene_seed": 448158826,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1081699656963523,
+        "y": 0.0061417742436677865,
+        "yaw": 0.008371851498180784
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.38241514433644197,
+        -0.1476394279038123,
+        0.28617657455266954,
+        0.11268848212114646
+      ],
+      "world_seed": 813251867,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start01-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start01",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start01-p10",
+      "probe": -1,
+      "seed": 254335550,
+      "scene_seed": 448158826,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1081699656963523,
+        "y": 0.0061417742436677865,
+        "yaw": 0.008371851498180784
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.38241514433644197,
+        -0.1476394279038123,
+        0.28617657455266954,
+        0.11268848212114646
+      ],
+      "world_seed": 813251867,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start01-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start01",
+      "camera_phase_ms": 10
+    },
+    {
+      "clip_id": "start02-p00",
+      "probe": -1,
+      "seed": 899110903,
+      "scene_seed": 1065638682,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08507140523499714,
+        "y": 0.006220455817869331,
+        "yaw": -0.01447761648724626
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.062154981414281885,
+        -0.24924786954696757,
+        -0.1325883405115897,
+        -0.3163580803320283
+      ],
+      "world_seed": 605424354,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start02-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start02",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start02-p05",
+      "probe": -1,
+      "seed": 899110903,
+      "scene_seed": 1065638682,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08507140523499714,
+        "y": 0.006220455817869331,
+        "yaw": -0.01447761648724626
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.062154981414281885,
+        -0.24924786954696757,
+        -0.1325883405115897,
+        -0.3163580803320283
+      ],
+      "world_seed": 605424354,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start02-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start02",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start02-p10",
+      "probe": -1,
+      "seed": 899110903,
+      "scene_seed": 1065638682,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08507140523499714,
+        "y": 0.006220455817869331,
+        "yaw": -0.01447761648724626
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.062154981414281885,
+        -0.24924786954696757,
+        -0.1325883405115897,
+        -0.3163580803320283
+      ],
+      "world_seed": 605424354,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start02-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start02",
+      "camera_phase_ms": 10
+    },
+    {
+      "clip_id": "start03-p00",
+      "probe": -1,
+      "seed": 265178491,
+      "scene_seed": 24382106,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1117333322117519,
+        "y": -0.006821868552828439,
+        "yaw": 0.0002132079774422816
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.1627861203558339,
+        0.15074849907542853,
+        -0.21038065516368282,
+        0.2120748118882939
+      ],
+      "world_seed": 594235321,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start03-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start03",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start03-p05",
+      "probe": -1,
+      "seed": 265178491,
+      "scene_seed": 24382106,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1117333322117519,
+        "y": -0.006821868552828439,
+        "yaw": 0.0002132079774422816
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.1627861203558339,
+        0.15074849907542853,
+        -0.21038065516368282,
+        0.2120748118882939
+      ],
+      "world_seed": 594235321,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start03-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start03",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start03-p10",
+      "probe": -1,
+      "seed": 265178491,
+      "scene_seed": 24382106,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1117333322117519,
+        "y": -0.006821868552828439,
+        "yaw": 0.0002132079774422816
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.1627861203558339,
+        0.15074849907542853,
+        -0.21038065516368282,
+        0.2120748118882939
+      ],
+      "world_seed": 594235321,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start03-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start03",
+      "camera_phase_ms": 10
+    },
+    {
+      "clip_id": "start04-p00",
+      "probe": -1,
+      "seed": 948063473,
+      "scene_seed": 757264744,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.06314875186543037,
+        "y": -0.010225853198269106,
+        "yaw": -0.011585319751022576
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1842088829403401,
+        -0.23444667114000736,
+        0.3485501955119801,
+        -0.050602440238036006
+      ],
+      "world_seed": 483500440,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start04-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start04",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start04-p05",
+      "probe": -1,
+      "seed": 948063473,
+      "scene_seed": 757264744,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.06314875186543037,
+        "y": -0.010225853198269106,
+        "yaw": -0.011585319751022576
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1842088829403401,
+        -0.23444667114000736,
+        0.3485501955119801,
+        -0.050602440238036006
+      ],
+      "world_seed": 483500440,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start04-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start04",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start04-p10",
+      "probe": -1,
+      "seed": 948063473,
+      "scene_seed": 757264744,
+      "split": "prospective-phase",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.06314875186543037,
+        "y": -0.010225853198269106,
+        "yaw": -0.011585319751022576
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1842088829403401,
+        -0.23444667114000736,
+        0.3485501955119801,
+        -0.050602440238036006
+      ],
+      "world_seed": 483500440,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start04-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start04",
+      "camera_phase_ms": 10
+    },
+    {
+      "clip_id": "start05-p00",
+      "probe": -1,
+      "seed": 1021228909,
+      "scene_seed": 675940845,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.0421552545875442,
+        "y": 0.0130713195524341,
+        "yaw": -0.003062425943114974
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3132321286619725,
+        0.3590886151090459,
+        0.2570831697724403,
+        0.3719964192192481
+      ],
+      "world_seed": 356112533,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start05-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start05",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start05-p05",
+      "probe": -1,
+      "seed": 1021228909,
+      "scene_seed": 675940845,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.0421552545875442,
+        "y": 0.0130713195524341,
+        "yaw": -0.003062425943114974
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3132321286619725,
+        0.3590886151090459,
+        0.2570831697724403,
+        0.3719964192192481
+      ],
+      "world_seed": 356112533,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start05-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start05",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start05-p10",
+      "probe": -1,
+      "seed": 1021228909,
+      "scene_seed": 675940845,
+      "split": "prospective-phase",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.0421552545875442,
+        "y": 0.0130713195524341,
+        "yaw": -0.003062425943114974
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3132321286619725,
+        0.3590886151090459,
+        0.2570831697724403,
+        0.3719964192192481
+      ],
+      "world_seed": 356112533,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start05-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start05",
+      "camera_phase_ms": 10
+    },
+    {
+      "clip_id": "start06-p00",
+      "probe": -1,
+      "seed": 717532193,
+      "scene_seed": 99761319,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08373296952923243,
+        "y": -0.0020007826682190283,
+        "yaw": -0.012874141014809482
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.2692512628025696,
+        -0.17685947919314327,
+        0.4684350103567755,
+        0.46246231641938995
+      ],
+      "world_seed": 408260229,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start06-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start06",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "start06-p05",
+      "probe": -1,
+      "seed": 717532193,
+      "scene_seed": 99761319,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08373296952923243,
+        "y": -0.0020007826682190283,
+        "yaw": -0.012874141014809482
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.2692512628025696,
+        -0.17685947919314327,
+        0.4684350103567755,
+        0.46246231641938995
+      ],
+      "world_seed": 408260229,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start06-p05",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start06",
+      "camera_phase_ms": 5
+    },
+    {
+      "clip_id": "start06-p10",
+      "probe": -1,
+      "seed": 717532193,
+      "scene_seed": 99761319,
+      "split": "prospective-phase",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08373296952923243,
+        "y": -0.0020007826682190283,
+        "yaw": -0.012874141014809482
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.2692512628025696,
+        -0.17685947919314327,
+        0.4684350103567755,
+        0.46246231641938995
+      ],
+      "world_seed": 408260229,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "start06-p10",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "start06",
+      "camera_phase_ms": 10
+    }
+  ],
+  "assignments": [
+    [
+      "start02-p10",
+      "A"
+    ],
+    [
+      "start02-p00",
+      "V-mid"
+    ],
+    [
+      "start02-p10",
+      "V-mid"
+    ],
+    [
+      "start02-p05",
+      "A"
+    ],
+    [
+      "start02-p00",
+      "A"
+    ],
+    [
+      "start02-p00",
+      "B-mid"
+    ],
+    [
+      "start02-p10",
+      "B-mid"
+    ],
+    [
+      "start02-p05",
+      "B-mid"
+    ],
+    [
+      "start02-p05",
+      "V-mid"
+    ],
+    [
+      "start03-p05",
+      "B-mid"
+    ],
+    [
+      "start03-p10",
+      "B-mid"
+    ],
+    [
+      "start03-p10",
+      "V-mid"
+    ],
+    [
+      "start03-p00",
+      "V-mid"
+    ],
+    [
+      "start03-p05",
+      "V-mid"
+    ],
+    [
+      "start03-p05",
+      "A"
+    ],
+    [
+      "start03-p00",
+      "A"
+    ],
+    [
+      "start03-p00",
+      "B-mid"
+    ],
+    [
+      "start03-p10",
+      "A"
+    ],
+    [
+      "start05-p10",
+      "A"
+    ],
+    [
+      "start05-p10",
+      "V-mid"
+    ],
+    [
+      "start05-p05",
+      "A"
+    ],
+    [
+      "start05-p05",
+      "V-mid"
+    ],
+    [
+      "start05-p00",
+      "A"
+    ],
+    [
+      "start05-p00",
+      "B-mid"
+    ],
+    [
+      "start05-p00",
+      "V-mid"
+    ],
+    [
+      "start05-p10",
+      "B-mid"
+    ],
+    [
+      "start05-p05",
+      "B-mid"
+    ],
+    [
+      "start06-p05",
+      "B-mid"
+    ],
+    [
+      "start06-p10",
+      "B-mid"
+    ],
+    [
+      "start06-p00",
+      "B-mid"
+    ],
+    [
+      "start06-p05",
+      "V-mid"
+    ],
+    [
+      "start06-p00",
+      "V-mid"
+    ],
+    [
+      "start06-p00",
+      "A"
+    ],
+    [
+      "start06-p10",
+      "V-mid"
+    ],
+    [
+      "start06-p10",
+      "A"
+    ],
+    [
+      "start06-p05",
+      "A"
+    ],
+    [
+      "start01-p05",
+      "B-mid"
+    ],
+    [
+      "start01-p10",
+      "A"
+    ],
+    [
+      "start01-p10",
+      "V-mid"
+    ],
+    [
+      "start01-p05",
+      "A"
+    ],
+    [
+      "start01-p10",
+      "B-mid"
+    ],
+    [
+      "start01-p00",
+      "B-mid"
+    ],
+    [
+      "start01-p05",
+      "V-mid"
+    ],
+    [
+      "start01-p00",
+      "V-mid"
+    ],
+    [
+      "start01-p00",
+      "A"
+    ],
+    [
+      "start04-p10",
+      "A"
+    ],
+    [
+      "start04-p10",
+      "V-mid"
+    ],
+    [
+      "start04-p00",
+      "B-mid"
+    ],
+    [
+      "start04-p05",
+      "A"
+    ],
+    [
+      "start04-p05",
+      "V-mid"
+    ],
+    [
+      "start04-p00",
+      "A"
+    ],
+    [
+      "start04-p05",
+      "B-mid"
+    ],
+    [
+      "start04-p00",
+      "V-mid"
+    ],
+    [
+      "start04-p10",
+      "B-mid"
+    ]
+  ]
+}

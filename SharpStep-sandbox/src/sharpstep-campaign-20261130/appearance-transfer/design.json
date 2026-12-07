@@ -1,0 +1,1634 @@
+{
+ "sources": [
+  {
+   "name": "Candy001_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Candy001_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "2e8a4f8b8e146e38e3b4a215d8757e019739e99ba8dba6af8c3f29e5f95512de"
+  },
+  {
+   "name": "Candy002_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Candy002_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "4a05e4609d620e3f67ee930697d0f9d39d16271d14243fa6c7ffaf0bcc17d1c9"
+  },
+  {
+   "name": "Candy003_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Candy003_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "261ce57059a10df9ecfdf6df2fff332dcaab9df3f4310de9956dbd98d7d0ea67"
+  },
+  {
+   "name": "Carpet006_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Carpet006_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "9d6b63c7059beab120f95ecfb7727e61bf0d68ed1c7e2d2508c5d85b474dcf16"
+  },
+  {
+   "name": "Carpet009_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Carpet009_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "e59e16f99e013f43eb49f6e5273924bb2f4f0e9e097b7d21f8c637a5211471d1"
+  },
+  {
+   "name": "Carpet010_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Carpet010_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "84e4bdb3230d6595b86cf3a8ee6759c4385adffce2bde80ab18680dfd049cc75"
+  },
+  {
+   "name": "Carpet015_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Carpet015_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "3d0af57bf282a8b4fe61641d3b482052df3f9ead626b8db85524dbf61d9b74da"
+  },
+  {
+   "name": "ChristmasTreeOrnament001_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/ChristmasTreeOrnament001_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "9ba0355cb407d0c21838560af4df6468b45e0af5debfff3ee74a06c0acb6a720"
+  },
+  {
+   "name": "ChristmasTreeOrnament003_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/ChristmasTreeOrnament003_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "aaaad7542c428b2508c7127ba7af079a662a0e10f08b9147570c3f56f0823dc7"
+  },
+  {
+   "name": "ChristmasTreeOrnament004_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/ChristmasTreeOrnament004_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "76ffd0c588d01f768a0131b52994fb3b1ab1eb58bb40e1da3ce93cb4256b119e"
+  },
+  {
+   "name": "ChristmasTreeOrnament006_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/ChristmasTreeOrnament006_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "79e903118d2ebc965b7b58b1db3c763810a54bf4ffb89c0eabfe4c67a77db027"
+  },
+  {
+   "name": "GlazedTerracotta001_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/GlazedTerracotta001_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "42467f643d2fe0129025b51ef4a263a48770e9329ceb18b6e1f5bcf6629f63ec"
+  },
+  {
+   "name": "Leather020_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Leather020_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "ace3efd2051dd047bda5915b678bbabda8b259eb88e6ff5976a72d873221144f"
+  },
+  {
+   "name": "Leather035A_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/Leather035A_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "a0b2a7e8d2e7c93dd7a78e273734cc26c98120c366071c4bd82d41a29d4c285f"
+  },
+  {
+   "name": "PaintedPlaster002_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/PaintedPlaster002_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "0506e139f663ee091e8e8b43c479a5754254b7c23e0f738ad68fe90b111a2be3"
+  },
+  {
+   "name": "PaintedPlaster003_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/PaintedPlaster003_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "6fbaa7e9a97914a691883e184fe5f9b75984fb771ba5d3577c3acff03d00ca66"
+  },
+  {
+   "name": "PaintedPlaster005_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/PaintedPlaster005_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "5632a7c9da8d969caf075c0a0bc5d846597518db576c13059bf7bcb4de3d1b03"
+  },
+  {
+   "name": "PavingStones058_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/PavingStones058_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "eaebdcc4ac2b0cbc82384530d2463cd05ba803a19b4357d94ab4c4af567ce47e"
+  },
+  {
+   "name": "SolarPanel004_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/train/SolarPanel004_1K-JPG/BaseColor.jpg",
+   "split": "train",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "03ae43382dddc643f08ecfe3ac99f5f1538e0b026ebbffad4a04a380af71a480"
+  },
+  {
+   "name": "Fabric004_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric004_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "6f825ef50cab7a7d12af2a4726aab8311fb96d574062397c27d984cdf64652a4"
+  },
+  {
+   "name": "Fabric014_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric014_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "4762688864a890f0bf677e6271e1201c6ef437ca2f268a40a342f732c946af79"
+  },
+  {
+   "name": "Fabric018_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric018_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "9759bc2176e806039eca047e21254e189169936f6ea4eef6f29ae2a1e131b99f"
+  },
+  {
+   "name": "Fabric022_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric022_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "dbb18579c65092eae22986303cfdc7dc64d39c858d563f5da9e96452c1ea9369"
+  },
+  {
+   "name": "Fabric027_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric027_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "34424891487feecda76eae0851fbfd73bb61dfcf35db2c6804ee123112fda588"
+  },
+  {
+   "name": "Fabric034_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric034_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "23d4da86236b98235a493d5ab9a79f0345d041fc721544fd5f148a76d96d1f01"
+  },
+  {
+   "name": "Fabric040_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric040_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "7646511ddb1cc168aca43357bfcb564bc9ef593a4577066b52e039e3f0d34850"
+  },
+  {
+   "name": "Fabric045_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric045_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "c262b80d58ae5ad1e87e690188f372a822ad4cdc08f59d944ea5818ac363c9d3"
+  },
+  {
+   "name": "Fabric050_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric050_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "2ae26b800b0af916735ea3b8b4c04afae0534bb7d44a2e2502bb462a7f6ed9dd"
+  },
+  {
+   "name": "Fabric053_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric053_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "e9379cbb61d9da3e2b841401affff454b8038076fd19c04baf26717a7cab54f7"
+  },
+  {
+   "name": "Fabric054_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric054_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "cc56eb9c5f79d83231b89c546a369a1946bd67faf5631201a3607b19e04a7faf"
+  },
+  {
+   "name": "Fabric055_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric055_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "4c5d7d7b3d23e08b4ac8dbeb0bf422200af1985d8710873d18274596f388cdcb"
+  },
+  {
+   "name": "Fabric057_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric057_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "82e640790447faa53ece403ae7b01f60a4a515289325fdd75dd179fac04f02a7"
+  },
+  {
+   "name": "Fabric071_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric071_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "5ef63f2e98eac6573c6dda13945dbb49c1047ee3095e5c9ab7e5300c10b94219"
+  },
+  {
+   "name": "Fabric072_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric072_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "6980c7ae5b815cf492d2d31f926c29d9a09fe14ebb7a69fc5482ea56384c30d1"
+  },
+  {
+   "name": "Fabric076_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric076_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "0b5eacd4ab838519a9a2c008b50b458b5702b6c43c0574441ca70caf9f96117b"
+  },
+  {
+   "name": "Fabric079_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric079_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "047bbbd11b5fa31daf5537feebd12977e7f22f0eda0b0934772a02acc976ac4b"
+  },
+  {
+   "name": "Fabric082B_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Fabric082B_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "a5fe4e271b5ccd84d82ded16c538ce027d0b05b16dae327d4a1351b3b64dc05f"
+  },
+  {
+   "name": "Tiles051_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles051_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "01b8e808ab6e2d75affd7b025e573b5954549033a8b96c7abb9fe0e940ac397a"
+  },
+  {
+   "name": "Tiles054_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles054_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "9c20feefc534d6b8db2b0cc6efec23812b32ef057a0e4a2dc42e8ec79b7e630a"
+  },
+  {
+   "name": "Tiles064_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles064_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "4774f1bb2a890b26f93d56be2bd3836cf2820bd36358354e7f9be91f3c49aa2b"
+  },
+  {
+   "name": "Tiles079_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles079_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "28f2e2df93c29ca104392f82e4c781ca9a009dcea7f437c0379b2b5277488c3c"
+  },
+  {
+   "name": "Tiles081_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles081_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "7a27e18c081f0bff8d5c994bd3203ac122bc31d899d3b18ebe5259d088c8e1b3"
+  },
+  {
+   "name": "Tiles118_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles118_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "02212d5166ca907a213b03d30b63983096714c9a4c6967e963c58d1997b8d48a"
+  },
+  {
+   "name": "Tiles131_1K-JPG",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Material/Garment/test/Tiles131_1K-JPG/BaseColor.jpg",
+   "split": "test",
+   "kind": "material",
+   "resolution": [
+    1024,
+    1024
+   ],
+   "sha256": "8a9dbfb06bd2bba66804f2f7c1926b41da8d64945d78ef5cb068cdfd29ba1430"
+  },
+  {
+   "name": "2024-11-04-13-07-13",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-04-13-07-13.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-04-13-07-13/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "980f6bb296b208d3f71183a181bebc01614c3592288b706ceaa1031a28a19f8a"
+  },
+  {
+   "name": "2024-11-11-12-42-47",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-11-12-42-47.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-11-12-42-47/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "fc93aa3e6dd7ea3115c1a0c19b77e6f94a3aadf94f1c0493aaf30924597c6ae6"
+  },
+  {
+   "name": "2024-11-15-12-06-03",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-15-12-06-03.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-15-12-06-03/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "37bbe1f64bd33c2ff7436c6584fd7d88bb587d30097ed061ae7696034504bd1a"
+  },
+  {
+   "name": "2024-11-15-14-14-12",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-15-14-14-12.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-15-14-14-12/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "9368dfb6b8141a936545e33bb8aaa3cbc27220d8abac075814d5142b1861f615"
+  },
+  {
+   "name": "2024-11-18-16-59-23",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-18-16-59-23.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-18-16-59-23/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "68a25c82913121edfb30c0273933dcd4b7485956387d47cdcd2631f44df21086"
+  },
+  {
+   "name": "2024-11-25-16-36-19",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-11-25-16-36-19.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-11-25-16-36-19/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "1db5016ae2a8aa5d6e45d655d17ff5bc4f8fc6a43947981f84c07d2803e4331e"
+  },
+  {
+   "name": "2024-12-03-13-26-40",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-12-03-13-26-40.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-12-03-13-26-40/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "01a0561f2437bced960eac602c66577dc125c58fd787f9482d04eaabc30cda4d"
+  },
+  {
+   "name": "2024-12-09-09-34-43",
+   "path": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/sharpstep-campaign-20261130/appearance-transfer/camera-sources/2024-12-09-09-34-43.jpg",
+   "split": "test",
+   "kind": "robot_photo",
+   "archive": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/cache/grandtour-exposure/2024-12-09-09-34-43/hdr_frames.tar",
+   "frame": 351,
+   "resolution": [
+    1920,
+    1280
+   ],
+   "sha256": "8bac96584f2270d4a3deac68d0900fe703127f0a4abbe75bb9707c7eebd565df"
+  }
+ ],
+ "assignments": [
+  {
+   "key": "00-0",
+   "source": "Candy001_1K-JPG",
+   "split": "train",
+   "motion": "0001",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984473
+  },
+  {
+   "key": "00-1",
+   "source": "Candy001_1K-JPG",
+   "split": "train",
+   "motion": "0002",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984474
+  },
+  {
+   "key": "01-0",
+   "source": "Candy002_1K-JPG",
+   "split": "train",
+   "motion": "0003",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984475
+  },
+  {
+   "key": "01-1",
+   "source": "Candy002_1K-JPG",
+   "split": "train",
+   "motion": "0004",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984476
+  },
+  {
+   "key": "02-0",
+   "source": "Candy003_1K-JPG",
+   "split": "train",
+   "motion": "0005",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984477
+  },
+  {
+   "key": "02-1",
+   "source": "Candy003_1K-JPG",
+   "split": "train",
+   "motion": "0006",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984478
+  },
+  {
+   "key": "03-0",
+   "source": "Carpet006_1K-JPG",
+   "split": "train",
+   "motion": "0007",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984479
+  },
+  {
+   "key": "03-1",
+   "source": "Carpet006_1K-JPG",
+   "split": "train",
+   "motion": "0008",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984480
+  },
+  {
+   "key": "04-0",
+   "source": "Carpet009_1K-JPG",
+   "split": "train",
+   "motion": "0009",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984481
+  },
+  {
+   "key": "04-1",
+   "source": "Carpet009_1K-JPG",
+   "split": "train",
+   "motion": "0010",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984482
+  },
+  {
+   "key": "05-0",
+   "source": "Carpet010_1K-JPG",
+   "split": "train",
+   "motion": "0011",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984483
+  },
+  {
+   "key": "05-1",
+   "source": "Carpet010_1K-JPG",
+   "split": "train",
+   "motion": "0012",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984484
+  },
+  {
+   "key": "06-0",
+   "source": "Carpet015_1K-JPG",
+   "split": "train",
+   "motion": "0013",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984485
+  },
+  {
+   "key": "06-1",
+   "source": "Carpet015_1K-JPG",
+   "split": "train",
+   "motion": "0014",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984486
+  },
+  {
+   "key": "07-0",
+   "source": "ChristmasTreeOrnament001_1K-JPG",
+   "split": "train",
+   "motion": "0015",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984487
+  },
+  {
+   "key": "07-1",
+   "source": "ChristmasTreeOrnament001_1K-JPG",
+   "split": "train",
+   "motion": "0016",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984488
+  },
+  {
+   "key": "08-0",
+   "source": "ChristmasTreeOrnament003_1K-JPG",
+   "split": "train",
+   "motion": "0017",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984489
+  },
+  {
+   "key": "08-1",
+   "source": "ChristmasTreeOrnament003_1K-JPG",
+   "split": "train",
+   "motion": "0018",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984490
+  },
+  {
+   "key": "09-0",
+   "source": "ChristmasTreeOrnament004_1K-JPG",
+   "split": "train",
+   "motion": "0019",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984491
+  },
+  {
+   "key": "09-1",
+   "source": "ChristmasTreeOrnament004_1K-JPG",
+   "split": "train",
+   "motion": "0020",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984492
+  },
+  {
+   "key": "10-0",
+   "source": "ChristmasTreeOrnament006_1K-JPG",
+   "split": "train",
+   "motion": "0021",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984493
+  },
+  {
+   "key": "10-1",
+   "source": "ChristmasTreeOrnament006_1K-JPG",
+   "split": "train",
+   "motion": "0022",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984494
+  },
+  {
+   "key": "11-0",
+   "source": "GlazedTerracotta001_1K-JPG",
+   "split": "train",
+   "motion": "0023",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984495
+  },
+  {
+   "key": "11-1",
+   "source": "GlazedTerracotta001_1K-JPG",
+   "split": "train",
+   "motion": "0024",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984496
+  },
+  {
+   "key": "12-0",
+   "source": "Leather020_1K-JPG",
+   "split": "train",
+   "motion": "0025",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984497
+  },
+  {
+   "key": "12-1",
+   "source": "Leather020_1K-JPG",
+   "split": "train",
+   "motion": "0026",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984498
+  },
+  {
+   "key": "13-0",
+   "source": "Leather035A_1K-JPG",
+   "split": "train",
+   "motion": "0027",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984499
+  },
+  {
+   "key": "13-1",
+   "source": "Leather035A_1K-JPG",
+   "split": "train",
+   "motion": "0028",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984500
+  },
+  {
+   "key": "14-0",
+   "source": "PaintedPlaster002_1K-JPG",
+   "split": "train",
+   "motion": "0029",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984501
+  },
+  {
+   "key": "14-1",
+   "source": "PaintedPlaster002_1K-JPG",
+   "split": "train",
+   "motion": "0030",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984502
+  },
+  {
+   "key": "15-0",
+   "source": "PaintedPlaster003_1K-JPG",
+   "split": "train",
+   "motion": "0001",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984503
+  },
+  {
+   "key": "15-1",
+   "source": "PaintedPlaster003_1K-JPG",
+   "split": "train",
+   "motion": "0002",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984504
+  },
+  {
+   "key": "16-0",
+   "source": "PaintedPlaster005_1K-JPG",
+   "split": "train",
+   "motion": "0003",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984505
+  },
+  {
+   "key": "16-1",
+   "source": "PaintedPlaster005_1K-JPG",
+   "split": "train",
+   "motion": "0004",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984506
+  },
+  {
+   "key": "17-0",
+   "source": "PavingStones058_1K-JPG",
+   "split": "train",
+   "motion": "0005",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984507
+  },
+  {
+   "key": "17-1",
+   "source": "PavingStones058_1K-JPG",
+   "split": "train",
+   "motion": "0006",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984508
+  },
+  {
+   "key": "18-0",
+   "source": "SolarPanel004_1K-JPG",
+   "split": "train",
+   "motion": "0007",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984509
+  },
+  {
+   "key": "18-1",
+   "source": "SolarPanel004_1K-JPG",
+   "split": "train",
+   "motion": "0008",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984510
+  },
+  {
+   "key": "19-0",
+   "source": "Fabric004_1K-JPG",
+   "split": "test",
+   "motion": "0039",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984511
+  },
+  {
+   "key": "19-1",
+   "source": "Fabric004_1K-JPG",
+   "split": "test",
+   "motion": "0040",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984512
+  },
+  {
+   "key": "20-0",
+   "source": "Fabric014_1K-JPG",
+   "split": "test",
+   "motion": "0041",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984513
+  },
+  {
+   "key": "20-1",
+   "source": "Fabric014_1K-JPG",
+   "split": "test",
+   "motion": "0042",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984514
+  },
+  {
+   "key": "21-0",
+   "source": "Fabric018_1K-JPG",
+   "split": "test",
+   "motion": "0043",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984515
+  },
+  {
+   "key": "21-1",
+   "source": "Fabric018_1K-JPG",
+   "split": "test",
+   "motion": "0044",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984516
+  },
+  {
+   "key": "22-0",
+   "source": "Fabric022_1K-JPG",
+   "split": "test",
+   "motion": "0045",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984517
+  },
+  {
+   "key": "22-1",
+   "source": "Fabric022_1K-JPG",
+   "split": "test",
+   "motion": "0046",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984518
+  },
+  {
+   "key": "23-0",
+   "source": "Fabric027_1K-JPG",
+   "split": "test",
+   "motion": "0047",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984519
+  },
+  {
+   "key": "23-1",
+   "source": "Fabric027_1K-JPG",
+   "split": "test",
+   "motion": "0048",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984520
+  },
+  {
+   "key": "24-0",
+   "source": "Fabric034_1K-JPG",
+   "split": "test",
+   "motion": "0049",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984521
+  },
+  {
+   "key": "24-1",
+   "source": "Fabric034_1K-JPG",
+   "split": "test",
+   "motion": "0050",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984522
+  },
+  {
+   "key": "25-0",
+   "source": "Fabric040_1K-JPG",
+   "split": "test",
+   "motion": "0051",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984523
+  },
+  {
+   "key": "25-1",
+   "source": "Fabric040_1K-JPG",
+   "split": "test",
+   "motion": "0052",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984524
+  },
+  {
+   "key": "26-0",
+   "source": "Fabric045_1K-JPG",
+   "split": "test",
+   "motion": "0053",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984525
+  },
+  {
+   "key": "26-1",
+   "source": "Fabric045_1K-JPG",
+   "split": "test",
+   "motion": "0054",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984526
+  },
+  {
+   "key": "27-0",
+   "source": "Fabric050_1K-JPG",
+   "split": "test",
+   "motion": "0055",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984527
+  },
+  {
+   "key": "27-1",
+   "source": "Fabric050_1K-JPG",
+   "split": "test",
+   "motion": "0056",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984528
+  },
+  {
+   "key": "28-0",
+   "source": "Fabric053_1K-JPG",
+   "split": "test",
+   "motion": "0057",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984529
+  },
+  {
+   "key": "28-1",
+   "source": "Fabric053_1K-JPG",
+   "split": "test",
+   "motion": "0058",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984530
+  },
+  {
+   "key": "29-0",
+   "source": "Fabric054_1K-JPG",
+   "split": "test",
+   "motion": "0059",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984531
+  },
+  {
+   "key": "29-1",
+   "source": "Fabric054_1K-JPG",
+   "split": "test",
+   "motion": "0060",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984532
+  },
+  {
+   "key": "30-0",
+   "source": "Fabric055_1K-JPG",
+   "split": "test",
+   "motion": "0061",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984533
+  },
+  {
+   "key": "30-1",
+   "source": "Fabric055_1K-JPG",
+   "split": "test",
+   "motion": "0062",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984534
+  },
+  {
+   "key": "31-0",
+   "source": "Fabric057_1K-JPG",
+   "split": "test",
+   "motion": "0063",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984535
+  },
+  {
+   "key": "31-1",
+   "source": "Fabric057_1K-JPG",
+   "split": "test",
+   "motion": "0064",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984536
+  },
+  {
+   "key": "32-0",
+   "source": "Fabric071_1K-JPG",
+   "split": "test",
+   "motion": "0065",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984537
+  },
+  {
+   "key": "32-1",
+   "source": "Fabric071_1K-JPG",
+   "split": "test",
+   "motion": "0066",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984538
+  },
+  {
+   "key": "33-0",
+   "source": "Fabric072_1K-JPG",
+   "split": "test",
+   "motion": "0067",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984539
+  },
+  {
+   "key": "33-1",
+   "source": "Fabric072_1K-JPG",
+   "split": "test",
+   "motion": "0068",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984540
+  },
+  {
+   "key": "34-0",
+   "source": "Fabric076_1K-JPG",
+   "split": "test",
+   "motion": "0069",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984541
+  },
+  {
+   "key": "34-1",
+   "source": "Fabric076_1K-JPG",
+   "split": "test",
+   "motion": "0070",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984542
+  },
+  {
+   "key": "35-0",
+   "source": "Fabric079_1K-JPG",
+   "split": "test",
+   "motion": "0071",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984543
+  },
+  {
+   "key": "35-1",
+   "source": "Fabric079_1K-JPG",
+   "split": "test",
+   "motion": "0072",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984544
+  },
+  {
+   "key": "36-0",
+   "source": "Fabric082B_1K-JPG",
+   "split": "test",
+   "motion": "0073",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984545
+  },
+  {
+   "key": "36-1",
+   "source": "Fabric082B_1K-JPG",
+   "split": "test",
+   "motion": "0074",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984546
+  },
+  {
+   "key": "37-0",
+   "source": "Tiles051_1K-JPG",
+   "split": "test",
+   "motion": "0075",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984547
+  },
+  {
+   "key": "37-1",
+   "source": "Tiles051_1K-JPG",
+   "split": "test",
+   "motion": "0076",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984548
+  },
+  {
+   "key": "38-0",
+   "source": "Tiles054_1K-JPG",
+   "split": "test",
+   "motion": "0077",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984549
+  },
+  {
+   "key": "38-1",
+   "source": "Tiles054_1K-JPG",
+   "split": "test",
+   "motion": "0078",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984550
+  },
+  {
+   "key": "39-0",
+   "source": "Tiles064_1K-JPG",
+   "split": "test",
+   "motion": "0079",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984551
+  },
+  {
+   "key": "39-1",
+   "source": "Tiles064_1K-JPG",
+   "split": "test",
+   "motion": "0080",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984552
+  },
+  {
+   "key": "40-0",
+   "source": "Tiles079_1K-JPG",
+   "split": "test",
+   "motion": "0081",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984553
+  },
+  {
+   "key": "40-1",
+   "source": "Tiles079_1K-JPG",
+   "split": "test",
+   "motion": "0082",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984554
+  },
+  {
+   "key": "41-0",
+   "source": "Tiles081_1K-JPG",
+   "split": "test",
+   "motion": "0083",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984555
+  },
+  {
+   "key": "41-1",
+   "source": "Tiles081_1K-JPG",
+   "split": "test",
+   "motion": "0084",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984556
+  },
+  {
+   "key": "42-0",
+   "source": "Tiles118_1K-JPG",
+   "split": "test",
+   "motion": "0085",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984557
+  },
+  {
+   "key": "42-1",
+   "source": "Tiles118_1K-JPG",
+   "split": "test",
+   "motion": "0086",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984558
+  },
+  {
+   "key": "43-0",
+   "source": "Tiles131_1K-JPG",
+   "split": "test",
+   "motion": "0087",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984559
+  },
+  {
+   "key": "43-1",
+   "source": "Tiles131_1K-JPG",
+   "split": "test",
+   "motion": "0088",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984560
+  },
+  {
+   "key": "44-0",
+   "source": "2024-11-04-13-07-13",
+   "split": "test",
+   "motion": "0089",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984561
+  },
+  {
+   "key": "44-1",
+   "source": "2024-11-04-13-07-13",
+   "split": "test",
+   "motion": "0090",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984562
+  },
+  {
+   "key": "45-0",
+   "source": "2024-11-11-12-42-47",
+   "split": "test",
+   "motion": "0001",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984563
+  },
+  {
+   "key": "45-1",
+   "source": "2024-11-11-12-42-47",
+   "split": "test",
+   "motion": "0002",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984564
+  },
+  {
+   "key": "46-0",
+   "source": "2024-11-15-12-06-03",
+   "split": "test",
+   "motion": "0003",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984565
+  },
+  {
+   "key": "46-1",
+   "source": "2024-11-15-12-06-03",
+   "split": "test",
+   "motion": "0004",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984566
+  },
+  {
+   "key": "47-0",
+   "source": "2024-11-15-14-14-12",
+   "split": "test",
+   "motion": "0005",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984567
+  },
+  {
+   "key": "47-1",
+   "source": "2024-11-15-14-14-12",
+   "split": "test",
+   "motion": "0006",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984568
+  },
+  {
+   "key": "48-0",
+   "source": "2024-11-18-16-59-23",
+   "split": "test",
+   "motion": "0007",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984569
+  },
+  {
+   "key": "48-1",
+   "source": "2024-11-18-16-59-23",
+   "split": "test",
+   "motion": "0008",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984570
+  },
+  {
+   "key": "49-0",
+   "source": "2024-11-25-16-36-19",
+   "split": "test",
+   "motion": "0009",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984571
+  },
+  {
+   "key": "49-1",
+   "source": "2024-11-25-16-36-19",
+   "split": "test",
+   "motion": "0010",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984572
+  },
+  {
+   "key": "50-0",
+   "source": "2024-12-03-13-26-40",
+   "split": "test",
+   "motion": "0011",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984573
+  },
+  {
+   "key": "50-1",
+   "source": "2024-12-03-13-26-40",
+   "split": "test",
+   "motion": "0012",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984574
+  },
+  {
+   "key": "51-0",
+   "source": "2024-12-09-09-34-43",
+   "split": "test",
+   "motion": "0013",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 80984575
+  },
+  {
+   "key": "51-1",
+   "source": "2024-12-09-09-34-43",
+   "split": "test",
+   "motion": "0014",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 80984576
+  }
+ ]
+}

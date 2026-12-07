@@ -1,0 +1,303 @@
+{
+  "duration_s": 2,
+  "warmup_s": 2,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "subframes": 48,
+  "clips": [
+    {
+      "clip_id": "flat-A",
+      "seed": 266701,
+      "scene_seed": 1266701,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "flat-A",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          2,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "wave-B",
+      "seed": 6841202,
+      "scene_seed": 7841202,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "wave-B",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.3,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          0.75,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          1.15,
+          0.12,
+          0.06,
+          0
+        ],
+        [
+          2,
+          0.12,
+          0.06,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "uneven-A",
+      "seed": 55391782,
+      "scene_seed": 56391782,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "uneven-A",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          2,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "flat-B",
+      "seed": 6841201,
+      "scene_seed": 7841201,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "flat-B",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.3,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          0.75,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          1.15,
+          0.12,
+          0.06,
+          0
+        ],
+        [
+          2,
+          0.12,
+          0.06,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "wave-A",
+      "seed": 55391781,
+      "scene_seed": 56391781,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "wave-A",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          2,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "uneven-B",
+      "seed": 6841203,
+      "scene_seed": 7841203,
+      "split": "compact-live-mechanism",
+      "trajectory_group_id": "uneven-B",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.3,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          0.75,
+          0.22,
+          -0.05,
+          0
+        ],
+        [
+          1.15,
+          0.12,
+          0.06,
+          0
+        ],
+        [
+          2,
+          0.12,
+          0.06,
+          0
+        ]
+      ]
+    }
+  ],
+  "physics_clocks": [
+    200,
+    1000
+  ],
+  "arms": [
+    "Photon",
+    "RGB",
+    "Gyro"
+  ],
+  "purpose": "Mechanism demonstration of frozen full-frame GS20 restoration in native visual steering",
+  "sample_hz": 200
+}

@@ -1,0 +1,312 @@
+{
+  "duration_s": 4.8,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "fps": 30,
+  "frames": 144,
+  "subframes": 24,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "light_electrons_at_8ms": 1000,
+  "modeled_imu_hz": 10,
+  "per_axis_yaw": 0.85,
+  "first_start_tick": 12,
+  "block_ticks": 18,
+  "lead_ticks": 3,
+  "native_observer_lead_wait_s": 0.005,
+  "scene": "north-star-collider-scene-dev-v1; green LampWorld for optical replay",
+  "clips": [
+    {
+      "clip_id": "dense-01",
+      "seed": 849413522,
+      "scene_seed": 800904884,
+      "split": "dense-native-development",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -1.718278802653919,
+        "y": -0.024786612739563577,
+        "yaw": -0.0256633432427911
+      },
+      "profile": "Forward locomotion at .38 m/s and prospectively balanced twelve yaw command intervals",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.7,
+          0.38,
+          0.0,
+          0.0
+        ],
+        [
+          4.8,
+          0.38,
+          0.0,
+          0.0
+        ]
+      ],
+      "signs": {
+        "A": [
+          -1,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          1,
+          -1,
+          1,
+          0
+        ],
+        "B": [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "clip_id": "dense-02",
+      "seed": 114065363,
+      "scene_seed": 285366088,
+      "split": "dense-native-development",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -1.7066601185026546,
+        "y": -0.00294314263356428,
+        "yaw": -0.023808798433951776
+      },
+      "profile": "Forward locomotion at .38 m/s and prospectively balanced twelve yaw command intervals",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.7,
+          0.38,
+          0.0,
+          0.0
+        ],
+        [
+          4.8,
+          0.38,
+          0.0,
+          0.0
+        ]
+      ],
+      "signs": {
+        "A": [
+          0,
+          1,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -1
+        ],
+        "B": [
+          -1,
+          1,
+          0,
+          1,
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          1,
+          -1,
+          0
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "clip_id": "dense-03",
+      "seed": 763296274,
+      "scene_seed": 748975903,
+      "split": "dense-native-development",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -1.774549324936583,
+        "y": -0.02012706760108733,
+        "yaw": -0.011794111118525675
+      },
+      "profile": "Forward locomotion at .38 m/s and prospectively balanced twelve yaw command intervals",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.7,
+          0.38,
+          0.0,
+          0.0
+        ],
+        [
+          4.8,
+          0.38,
+          0.0,
+          0.0
+        ]
+      ],
+      "signs": {
+        "A": [
+          -1,
+          1,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          -1,
+          0
+        ],
+        "B": [
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          1
+        ],
+        "Z": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "order": [
+    [
+      "dense-03",
+      "A"
+    ],
+    [
+      "dense-02",
+      "B"
+    ],
+    [
+      "dense-01",
+      "A"
+    ],
+    [
+      "dense-03",
+      "Z"
+    ],
+    [
+      "dense-01",
+      "Z"
+    ],
+    [
+      "dense-03",
+      "B"
+    ],
+    [
+      "dense-01",
+      "B"
+    ],
+    [
+      "dense-02",
+      "A"
+    ],
+    [
+      "dense-02",
+      "Z"
+    ]
+  ]
+}

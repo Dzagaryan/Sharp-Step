@@ -1,0 +1,13 @@
+b0ff021e1bc96237bb5b6e2333480e0b5bab0bc72350f287a827c50fa3de1c05  register.py
+8237fb2adfb2ed7b7f275be1eb84415260ad8f2560f814b5444b295541471df9  phase_fit.py
+5d8aa0f2f0695578c6387072b7b844479b342f703df7cc37eac7a4e063e239b2  phase-fit.json
+885f71cbb5a968b1a9ac90fbba4673cc951fda5667a319d31e16299e33c668c2  closure.sha256
+282b999b670e66fd75c67f0fd46c14c75e08764902f8f704102702ab20c27759  design.json
+f4ae906bafcdb67d17803663376c2e86ced78b8bf676c88012517f30e2c8131e  native.py
+9641119d71e518a267f811084b8d5dc278270999f8220d027b386a99f04e6536  launch.py
+bf745d69051f3063eb75a9206e86fc62460bda2ea70f09f5440ff6787f860d00  ../north-star-actor-time-marker-native-dev-v1/native.py
+24ed19dfe385378a3408dcab22bc78550bc41c40892ef0ebe2eed1bdf19521b5  ../north-star-actor-time-marker-native-dev-v1/centroid.py
+0f74e55af6a85655f20fa66ee6beb930b7a54e6651a804d9a27212de54dd58ca  ../north-star-native-full-proprioception-dev-v1/native.py
+020de6083b80ed1bf8008158c8936ac6ad232802bac362a62ccfa34d84443e15  ../north-star-native-full-proprioception-dev-v1/ingress.py
+b5096ba61d9dbb98ed2613075db72dafde80690a445b88a780cfa95df284a69d  ../north-star-wide-adc-servo-integration-dev-v1/native.py
+fb9926c66760bc6dba73717ac614a788b9e7763ea69c39e2d3186bf492678231  ../north-star-wide-adc-servo-integration-dev-v1/camera.py

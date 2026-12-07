@@ -1,0 +1,163 @@
+{
+  "format_version": 2,
+  "seed": 54,
+  "settings": {
+    "frames_per_run": 16,
+    "reference_offset_ms": 25,
+    "slot_ms": 100,
+    "exposure_ms": 20,
+    "interval_ms": [
+      80,
+      120
+    ],
+    "mean_fps": 10.0,
+    "exposure_tolerance_ms": 0.1,
+    "timestamp_tolerance_ms": 0.1,
+    "fps_tolerance": 0.05,
+    "max_start_error_ms": 1,
+    "min_lead_ms": 5,
+    "max_sample_age_ms": 6,
+    "interval_guard_ms": 2.2
+  },
+  "matches": [
+    {
+      "block": "B001",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "contacts",
+        "imu_command",
+        "full",
+        "periodic",
+        "gyro_command",
+        "joints"
+      ],
+      "runs": {
+        "contacts": "B001-R1",
+        "imu_command": "B001-R2",
+        "full": "B001-R3",
+        "periodic": "B001-R4",
+        "gyro_command": "B001-R5",
+        "joints": "B001-R6"
+      }
+    },
+    {
+      "block": "B002",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "joints",
+        "gyro_command",
+        "periodic",
+        "full",
+        "imu_command",
+        "contacts"
+      ],
+      "runs": {
+        "joints": "B002-R1",
+        "gyro_command": "B002-R2",
+        "periodic": "B002-R3",
+        "full": "B002-R4",
+        "imu_command": "B002-R5",
+        "contacts": "B002-R6"
+      }
+    },
+    {
+      "block": "B003",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "periodic",
+        "joints",
+        "imu_command",
+        "gyro_command",
+        "contacts",
+        "full"
+      ],
+      "runs": {
+        "periodic": "B003-R1",
+        "joints": "B003-R2",
+        "imu_command": "B003-R3",
+        "gyro_command": "B003-R4",
+        "contacts": "B003-R5",
+        "full": "B003-R6"
+      }
+    },
+    {
+      "block": "B004",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "imu_command",
+        "periodic",
+        "contacts",
+        "joints",
+        "full",
+        "gyro_command"
+      ],
+      "runs": {
+        "imu_command": "B004-R1",
+        "periodic": "B004-R2",
+        "contacts": "B004-R3",
+        "joints": "B004-R4",
+        "full": "B004-R5",
+        "gyro_command": "B004-R6"
+      }
+    },
+    {
+      "block": "B005",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "full",
+        "contacts",
+        "gyro_command",
+        "imu_command",
+        "joints",
+        "periodic"
+      ],
+      "runs": {
+        "full": "B005-R1",
+        "contacts": "B005-R2",
+        "gyro_command": "B005-R3",
+        "imu_command": "B005-R4",
+        "joints": "B005-R5",
+        "periodic": "B005-R6"
+      }
+    },
+    {
+      "block": "B006",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "gyro_command",
+        "full",
+        "joints",
+        "contacts",
+        "periodic",
+        "imu_command"
+      ],
+      "runs": {
+        "gyro_command": "B006-R1",
+        "full": "B006-R2",
+        "joints": "B006-R3",
+        "contacts": "B006-R4",
+        "periodic": "B006-R5",
+        "imu_command": "B006-R6"
+      }
+    }
+  ],
+  "sha256": {
+    "frozen_manifest": "356cf38dca49e2557677cbecfe305e7d3dfc5b83a510c39d0d000cb18db71bcd",
+    "model": "c4c5b13c9ce6ebf4caf61b7f3e92e5e4b5120aeb179a05b424d50fc0691efa16",
+    "sensor_layout": "3ff4f511c4278678371b9b780e7fdb201de5eb3dfa01c6551ed8b0d2477f74be",
+    "sources": {
+      "physical_capture_plan.py": "4c564da0429e42a1be99febf5098a864cfe48eb9d93024da3257e08a48d67a1b",
+      "physical_capture_protocol.json": "cd8d53fa37b09328a4b32e695c41d6cff98c0ba021321140f5b55050ff595e23",
+      "stream_exposure.py": "8f81b29150ca2d86f9411431334ce866f9dfa504517aa5d666965328ccc93f41",
+      "compare_physical_captures.py": "a1c9947e1315440ba85552642a1bcc8260aa861709ae74601241581e2160daeb",
+      "score_capture_tracks.py": "d8282009469415ab279fc179322d87bbb71e589c58af78e745180d0227f6a50d",
+      "measure_capture_timing.py": "698b85d2301f33a7f50dac380b61f9c670139ba96c3d085932f1a043a2e0b632"
+    }
+  }
+}

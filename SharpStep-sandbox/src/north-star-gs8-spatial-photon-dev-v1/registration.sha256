@@ -1,0 +1,6 @@
+b6cc910acd9f51f4b3d46052209d9fc271bed7cc7f4f0c0df4716c3cc5946b8c  REGISTRATION.md
+19d2d246512831a8f47fc58dcba28ba8317caaf42098c8d0b264465a02abdc2c  registered-utc.txt
+059e7fe94ed0fc8e46d9076764079e023e535837a18c932880790afce66a7260  ../north-star-variable-light-command-optics-v1/completed.sha256
+a867638717f8f234e6475842bf01f399ed107c7e84a062d595455067af1522dc  ../north-star-light-switch-temporal-post-v1/completed.sha256
+a78d4ac329b2e70dd772e5e8363e70213934c3f46615d45656622b441716c1d5  ../../control_gs/photon_restore.py
+db6513314c8555dc452a01731d667602d497adde6c3f3bd602753c1e53228d57  ../../control_gs/spatial_gate_gs.py

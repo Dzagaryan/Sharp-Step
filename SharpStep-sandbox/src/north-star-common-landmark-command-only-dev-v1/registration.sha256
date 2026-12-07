@@ -1,0 +1,13 @@
+45ad7a48d22dc80afbe6f14f7336c1d792e7c28cbf33e23a9de4ca70e8ee4bb0  REGISTRATION.md
+0a78ee36f76aeb41a94037a144c15102b790c7810508f5604125a5bd949be9a0  registered-utc.txt
+3ea112e0f8a25cbda26f2105cfe1f6ef6a56f2a1809e840e3e9f57ba8dfcd831  ../north-star-common-landmark-preview-map-dev-v1/completed.sha256
+63b04d0ee200c6d4538e6fe9bfad4db8288e675eb1cf84aa91f660b737b705a1  ../north-star-sustained-command-only-v1/model-audit.json
+ddd07266f05009de20f1715a0819732697463626a87010eed2ad3d47982f41ea  ../north-star-sustained-command-only-v1/forty-A.npz
+cec27392c9e96cfecf8502fd57a87e08aaebd192b41990fffb2479d7ba9b4b9f  ../north-star-sustained-command-only-v1/forty-B.npz
+57afe143e83d3b6363210acea76cacbfc186886dc0da03286191371df05eb736  ../north-star-preview-mechanism-v1/head-preview60.npz
+78ad035fcea53971b43707fd36fbef43b9b50969c290c4a7418b81eb1b508717  ../north-star-preview-mechanism-v1/preview_api.py
+4ae114aa4228e32ffd2448eef92442ac5d50d5649d7e78041fcd0f15217ef2cb  ../north-star-fast-turn-preview-map-transfer-dev-v1/operator_map.py
+fec331777d88e69b7f0abf2398ab5c25bb33c8e1bcb06c03a1d2589cc77e3173  ../north-star-fast-turn-preview-map-transfer-dev-v1/measure.py
+6921d15996ae9ed5eefb6b075cde016e528f3a6f2dc424e0511f1585e4d445d6  ../north-star-command-live-dev-v1/heads.py
+1f4bfe975b2a0c46d75c6abf0ac76934ed623a3f766a5bc408933d9f1397bdd5  ../north-star-window-command-live-v1/input_features.py
+266d6537a45f8aee0efafe764d4013c8888ab2e3e8bac278cc620c7ad7ab2e13  ../north-star-common-landmark-optics-dev-v1/results.json

@@ -1,0 +1,45 @@
+{
+  "title": "SharpStep: command-conditioned camera motion for causal video restoration",
+  "status": "Development protocol. Freeze models, metrics and test conditions before generating the independent confirmation set.",
+  "question": "At what sensor rates and delays do controller commands improve rolling-shutter correction and deblurring, or preserve quality while reducing latency?",
+  "candidate": "Predict short-window camera motion from commands known at decision time, correct the prediction with available IMU and robot state, then turn the estimated trajectory into row warps and a motion field for a residual deblurring network. Condition fusion on sensor age, availability and estimated reliability. Keep all output deadlines and inputs explicit.",
+  "development_pilot": {
+    "scope": "Camera trajectory and projected-motion error only. The previously published Go2 restoration test clips are development data for this study.",
+    "sample_rates_hz": [200, 50, 10],
+    "delivery_delay_ms": [0, 20, 50],
+    "imu_history_ms": [200, 150, 100, 75, 50, 25, 0],
+    "command_history_ms": [100, 50, 25, 0],
+    "pose_grid_ms_after_exposure_start": [0, 5, 10, 15, 20, 25, 30],
+    "decision_time_ms_after_exposure_start": 30,
+    "reference_time_ms_after_exposure_start": 15,
+    "development_exposure_ms": 20,
+    "development_readout_ms": 10,
+    "development_depth_planes_m": [1.0, 3.0, 10.0],
+    "notes": "Sample arrival and sample timestamp are separate. Commands use their controller emission timestamps. No motion truth, future command or future IMU may enter the predictor. Ground-truth depth planes in the pilot measure motion error only."
+  },
+  "command_timing_audit": {
+    "question": "Does timely command information improve restored frames around a change in intended motion or move the quality-latency frontier beyond the best sensor-only policy?",
+    "clock": "Log issuance, first application, and observer availability separately for velocity commands and applied joint targets. Use only information delivered by each decision time. Existing applied-target logs establish a conservative observation time and provide development data.",
+    "transition_design": "Before generating confirmation data, document independently randomized turn, braking, and acceleration onsets, any ordering bounds, and the same onset windows for every method. Report steady motion separately.",
+    "controls": "Compare observed on-time commands with no command, a fixed past shift, and a command stream from a same-terrain, same-maneuver rollout with a different onset. Pair clips and keep the donor selection independent of restoration results. Use identical causal information and training budget across compared methods.",
+    "latency": "Apply the same waiting budgets and stopping policy family to all eligible methods, including IMU without commands. Select policy settings on development seeds, then compare on paired independent rollouts. Report quality at equal latency and latency at equivalent quality.",
+    "headroom_and_measurement": "Score known-pose and known-depth oracle variants through the candidate correction path. Keep full-frame results and prespecify near-depth and transition results. For image-space landmark scoring, verify subpixel calibration against rendered correspondences and report genuine multi-frame track survival separately from single-frame alignment.",
+    "external_baselines": "Use gyro integration and a contact-kinematic baseline as the main causal controls. Account explicitly for any future frames, sensor lookahead and processing cost when using published video deblurring methods as references."
+  },
+  "stages": [
+    "Export all paired frames, parent motion recordings, weights and baselines, and check replay outside the working tree.",
+    "Compare constant motion, IMU-only and IMU plus commands using the same history model and split. Add a shifted-command control, then assess joint and contact data and a contact-aided kinematic baseline. Inspect speed transitions, turns, steady gait, near and far scenes.",
+    "Use the measured pose as an oracle to verify row-time geometry and the attainable image gain. Render blur only, rolling shutter only and both effects with matched trajectory, reference timestamp and depth. Use real scene depth only for labels and the explicitly marked oracle. Test practical fixed-depth or estimated-depth inputs separately.",
+    "Compare the same causal restoration network on video only, video with IMU motion, and video with IMU plus command-conditioned motion. Compare direct RGB residual restoration with row-wise geometric warping followed by residual deblurring. Train with sensor dropout and age if they improve validation results.",
+    "Run wait and no-wait modes with identical frame inputs. Report per-frame extra sensor wait, processing time, p50 and p95 end-to-end latency, throughput and deadline misses under the same 30 FPS budget. Compare against gyro-only geometry plus a deblur baseline, and a matched causal video-only baseline.",
+    "Freeze the protocol and checkpoints before evaluating newly recorded motion seeds, surfaces and scene textures. Include fixed and variable command profiles, depth strata, sensor rates, fixed delay, timestamp offsets, bias, noise and outages. Use rollout-level paired confidence intervals grouped by independent seed. Add exposure and gain control only after the fixed-exposure comparison.",
+    "Release code, lossless data, model weights, per-rollout metrics, uncertainty plots and a reproducible report. If a robot and camera are available later, repeat with hardware timestamps and document which robot signals are actually exposed."
+  ],
+  "confirmation": {
+    "planned_primary_condition": "50 Hz IMU, 20 ms delivery delay, on-time commands, fixed exposure, previously unseen rollouts and scenes.",
+    "quality_route": "At the same output deadline, at least 10% and 0.10 pixel reduction in median per-frame rolling-shutter reprojection error against the strongest eligible sensors-only baseline, with a paired 95% interval excluding zero. Check that image PSNR does not fall by more than 0.10 dB.",
+    "latency_route": "At least 5 ms less p95 frame-ready-to-output latency, with paired upper confidence bounds on quality losses within 0.10 pixel geometric error and 0.10 dB PSNR. Include time spent waiting for IMU.",
+    "secondary_metrics": ["motion-field RMS pixel error", "reference-aligned edge or MTF sharpness", "PSNR", "SSIM", "temporal consistency", "feature track survival", "p95 processing and deadline misses"],
+    "if_gain_is_unclear": "Use the development data to compare timestamp-aware fusion, a nominal command-motion prior plus learned residual, and richer controller outputs when available. Select before opening the confirmation set. Publish error bounds and conditions where the simpler method suffices if a defensible win remains absent."
+  }
+}

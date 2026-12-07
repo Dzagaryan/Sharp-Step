@@ -1,0 +1,193 @@
+{
+ "jobs": {
+  "01": {
+   "from_count": 12,
+   "seed": 1263026,
+   "selected": [
+    12,
+    48,
+    60
+   ],
+   "split": "train"
+  },
+  "02": {
+   "from_count": 12,
+   "seed": 1263047,
+   "selected": [
+    36,
+    48,
+    84
+   ],
+   "split": "train"
+  },
+  "03": {
+   "from_count": 12,
+   "seed": 1263004,
+   "selected": [
+    0,
+    24,
+    36,
+    60,
+    72,
+    84,
+    96,
+    108
+   ],
+   "split": "train"
+  },
+  "04": {
+   "from_count": 12,
+   "seed": 1263050,
+   "selected": [],
+   "split": "train"
+  },
+  "05": {
+   "from_count": 12,
+   "seed": 1263049,
+   "selected": [
+    36,
+    84
+   ],
+   "split": "train"
+  },
+  "06": {
+   "from_count": 12,
+   "seed": 1263005,
+   "selected": [],
+   "split": "train"
+  },
+  "07": {
+   "from_count": 12,
+   "seed": 1263035,
+   "selected": [
+    36,
+    48,
+    108
+   ],
+   "split": "train"
+  },
+  "08": {
+   "from_count": 12,
+   "seed": 1263006,
+   "selected": [],
+   "split": "train"
+  },
+  "41": {
+   "from_count": 12,
+   "seed": 1263037,
+   "selected": [
+    36,
+    48,
+    60
+   ],
+   "split": "validation"
+  },
+  "42": {
+   "from_count": 12,
+   "seed": 1263007,
+   "selected": [
+    12,
+    24,
+    36,
+    72,
+    84,
+    120,
+    132
+   ],
+   "split": "validation"
+  },
+  "43": {
+   "from_count": 12,
+   "seed": 1263016,
+   "selected": [
+    24,
+    36,
+    96
+   ],
+   "split": "validation"
+  },
+  "44": {
+   "from_count": 12,
+   "seed": 1263036,
+   "selected": [
+    36,
+    48,
+    60,
+    72,
+    84,
+    96,
+    108
+   ],
+   "split": "validation"
+  },
+  "45": {
+   "from_count": 12,
+   "seed": 1263046,
+   "selected": [
+    36,
+    48,
+    84
+   ],
+   "split": "validation"
+  },
+  "46": {
+   "from_count": 12,
+   "seed": 1263030,
+   "selected": [
+    48,
+    60,
+    72,
+    84,
+    96,
+    108,
+    132
+   ],
+   "split": "validation"
+  },
+  "47": {
+   "from_count": 12,
+   "seed": 1263002,
+   "selected": [
+    36,
+    48,
+    84
+   ],
+   "split": "validation"
+  },
+  "48": {
+   "from_count": 12,
+   "seed": 1263059,
+   "selected": [],
+   "split": "validation"
+  },
+  "49": {
+   "from_count": 12,
+   "seed": 1263057,
+   "selected": [],
+   "split": "validation"
+  },
+  "50": {
+   "from_count": 12,
+   "seed": 1263043,
+   "selected": [
+    24,
+    36,
+    48,
+    60,
+    72,
+    84
+   ],
+   "split": "validation"
+  }
+ },
+ "lights": [
+  1000,
+  200
+ ],
+ "ms": [
+  8,
+  20
+ ],
+ "source_ids": "TRAIN 01\u201308 sanity, all VAL 41\u201350; TRAIN 01\u201340 for frozen S regression and Q75 only",
+ "train_q75": 1.9910740651307515
+}

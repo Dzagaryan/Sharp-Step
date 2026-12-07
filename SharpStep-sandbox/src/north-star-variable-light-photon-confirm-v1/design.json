@@ -1,0 +1,1945 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "R8",
+    "F8",
+    "L"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "photon-switch-confirm-01",
+      "seed": 844547705,
+      "scene_seed": 14283642,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-01",
+      "speed": 0.5,
+      "signal_s": 1.7375,
+      "nominal_cue_frame": 52,
+      "cue_offset_from_zero_phase_ms": -12.5,
+      "phase_bin": 1,
+      "initial_pose": {
+        "x": -1.6820958563279604,
+        "y": 0.01804445826104171,
+        "yaw": -0.01858943671924871
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 1.2790333333333335,
+      "light_switch_frame": 38,
+      "offset_from_optical_center_s": 0.0017
+    },
+    {
+      "clip_id": "photon-switch-confirm-02",
+      "seed": 686960998,
+      "scene_seed": 197088442,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-02",
+      "speed": 0.34,
+      "signal_s": 1.8902777777777777,
+      "nominal_cue_frame": 56,
+      "cue_offset_from_zero_phase_ms": 6.944444444444446,
+      "phase_bin": 8,
+      "initial_pose": {
+        "x": -1.6896127760255069,
+        "y": -0.0019161383812172014,
+        "yaw": 0.009657877406445844
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 2.208966666666667,
+      "light_switch_frame": 66,
+      "offset_from_optical_center_s": -0.0017
+    },
+    {
+      "clip_id": "photon-switch-confirm-03",
+      "seed": 417088734,
+      "scene_seed": 455143753,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-03",
+      "speed": 0.42,
+      "signal_s": 1.8125,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": -4.166666666666667,
+      "phase_bin": 4,
+      "initial_pose": {
+        "x": -1.6562233704454923,
+        "y": 0.0017593759330149436,
+        "yaw": 0.04077331624237944
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 1.4119666666666668,
+      "light_switch_frame": 42,
+      "offset_from_optical_center_s": 0.0013
+    },
+    {
+      "clip_id": "photon-switch-confirm-04",
+      "seed": 1045742169,
+      "scene_seed": 885590573,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-04",
+      "speed": 0.5,
+      "signal_s": 1.7736111111111112,
+      "nominal_cue_frame": 53,
+      "cue_offset_from_zero_phase_ms": -9.722222222222221,
+      "phase_bin": 2,
+      "initial_pose": {
+        "x": -1.6701441664633905,
+        "y": -0.027364696801228768,
+        "yaw": -0.03479017312926028
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 1.1436,
+      "light_switch_frame": 34,
+      "offset_from_optical_center_s": -0.0004
+    },
+    {
+      "clip_id": "photon-switch-confirm-05",
+      "seed": 343370587,
+      "scene_seed": 280517716,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-05",
+      "speed": 0.42,
+      "signal_s": 1.7958333333333334,
+      "nominal_cue_frame": 53,
+      "cue_offset_from_zero_phase_ms": 12.5,
+      "phase_bin": 10,
+      "initial_pose": {
+        "x": -1.6251742704390766,
+        "y": -0.021856196693762958,
+        "yaw": 0.03157525684462335
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 2.0760333333333336,
+      "light_switch_frame": 62,
+      "offset_from_optical_center_s": -0.0013
+    },
+    {
+      "clip_id": "photon-switch-confirm-06",
+      "seed": 446792058,
+      "scene_seed": 696236482,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-06",
+      "speed": 0.34,
+      "signal_s": 1.8680555555555556,
+      "nominal_cue_frame": 56,
+      "cue_offset_from_zero_phase_ms": -15.277777777777779,
+      "phase_bin": 0,
+      "initial_pose": {
+        "x": -1.631191993953119,
+        "y": 0.007307955592136962,
+        "yaw": 0.023977850650632654
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 1.5432000000000001,
+      "light_switch_frame": 46,
+      "offset_from_optical_center_s": -0.0008
+    },
+    {
+      "clip_id": "photon-switch-confirm-07",
+      "seed": 188950772,
+      "scene_seed": 124790701,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-07",
+      "speed": 0.5,
+      "signal_s": 1.851388888888889,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": 1.3888888888888877,
+      "phase_bin": 6,
+      "initial_pose": {
+        "x": -1.6778163319602102,
+        "y": 0.026350427761839747,
+        "yaw": -0.003129643096653832
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 1.0134666666666665,
+      "light_switch_frame": 30,
+      "offset_from_optical_center_s": 0.0028
+    },
+    {
+      "clip_id": "photon-switch-confirm-08",
+      "seed": 716756150,
+      "scene_seed": 616822289,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-08",
+      "speed": 0.58,
+      "signal_s": 1.9208333333333334,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": 4.166666666666667,
+      "phase_bin": 7,
+      "initial_pose": {
+        "x": -1.6717372736653902,
+        "y": -0.007415760571510395,
+        "yaw": 0.016351441986862544
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 1.6084666666666667,
+      "light_switch_frame": 48,
+      "offset_from_optical_center_s": -0.0022
+    },
+    {
+      "clip_id": "photon-switch-confirm-09",
+      "seed": 918231423,
+      "scene_seed": 439008518,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-09",
+      "speed": 0.58,
+      "signal_s": 1.8097222222222222,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": -6.944444444444445,
+      "phase_bin": 3,
+      "initial_pose": {
+        "x": -1.6399621133859394,
+        "y": -0.029222510699548766,
+        "yaw": -0.045391737789755096
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 2.4777333333333336,
+      "light_switch_frame": 74,
+      "offset_from_optical_center_s": 0.0004
+    },
+    {
+      "clip_id": "photon-switch-confirm-10",
+      "seed": 1003068584,
+      "scene_seed": 351079951,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-10",
+      "speed": 0.58,
+      "signal_s": 1.7652777777777777,
+      "nominal_cue_frame": 52,
+      "cue_offset_from_zero_phase_ms": 15.27777777777778,
+      "phase_bin": 11,
+      "initial_pose": {
+        "x": -1.6279197044529305,
+        "y": 0.02828666379655758,
+        "yaw": -0.0016828670241305285
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 2.2795333333333336,
+      "light_switch_frame": 68,
+      "offset_from_optical_center_s": 0.0022
+    },
+    {
+      "clip_id": "photon-switch-confirm-11",
+      "seed": 660349297,
+      "scene_seed": 411346766,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-11",
+      "speed": 0.42,
+      "signal_s": 1.9152777777777779,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": -1.3888888888888895,
+      "phase_bin": 5,
+      "initial_pose": {
+        "x": -1.6624308775149925,
+        "y": 0.028647458122552184,
+        "yaw": 0.012328482167172472
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 2.1448,
+      "light_switch_frame": 64,
+      "offset_from_optical_center_s": 0.0008
+    },
+    {
+      "clip_id": "photon-switch-confirm-12",
+      "seed": 801818716,
+      "scene_seed": 145576090,
+      "surface": "flat",
+      "split": "prospective-photon-switch-confirmation",
+      "trajectory_group_id": "photon-switch-confirm-12",
+      "speed": 0.34,
+      "signal_s": 1.8597222222222223,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": 9.722222222222221,
+      "phase_bin": 9,
+      "initial_pose": {
+        "x": -1.6970026189108163,
+        "y": -0.020466860912208028,
+        "yaw": -0.005433925423039568
+      },
+      "profile": "Commanded turn with independent external STOP and a separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 2.4078666666666666,
+      "light_switch_frame": 72,
+      "offset_from_optical_center_s": -0.0028
+    }
+  ],
+  "order": [
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "R8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "R8",
+      "stop"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "R8",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "photon-switch-confirm-08",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      0
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      60
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      140
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      140
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      160
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      80
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      0
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      100
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      0
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      0
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      20
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      20
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      40
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left",
+      180
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left",
+      80
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      100
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left",
+      200
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left",
+      120
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      "omit"
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      60
+    ],
+    [
+      "photon-switch-confirm-01",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      0
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right",
+      40
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      0
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right",
+      180
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right",
+      120
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left",
+      160
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right",
+      200
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right",
+      0
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "photon-switch-confirm-01",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-02",
+      "left"
+    ],
+    [
+      "photon-switch-confirm-03",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-04",
+      "left"
+    ],
+    [
+      "photon-switch-confirm-05",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-06",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-07",
+      "left"
+    ],
+    [
+      "photon-switch-confirm-08",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-09",
+      "left"
+    ],
+    [
+      "photon-switch-confirm-10",
+      "left"
+    ],
+    [
+      "photon-switch-confirm-11",
+      "right"
+    ],
+    [
+      "photon-switch-confirm-12",
+      "left"
+    ]
+  ],
+  "camera_phase_s": {
+    "R8": -0.006,
+    "F8": -0.006,
+    "L": -0.006
+  },
+  "development_anchor": null,
+  "calibration_source": "north-star-variable-light-photon-confirm-v1",
+  "quality_windows": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    84,
+    90
+  ],
+  "gate": {
+    "min_rtf": 0.98,
+    "min_fps": 29.4,
+    "max_terminal_debt_ms": 20,
+    "max_p95_native_debt_ms": 10,
+    "max_p95_period_ms": 45,
+    "min_acks": 102
+  },
+  "max_age_ms": 33.333333333333336,
+  "conditions": {
+    "R8": {
+      "exposure": 8,
+      "policy": "R8",
+      "post": "RAW"
+    },
+    "F8": {
+      "exposure": 8,
+      "policy": "F8",
+      "post": "adaptive-Photon"
+    },
+    "L": {
+      "exposure": null,
+      "policy": "L",
+      "post": "adaptive-Photon"
+    }
+  },
+  "model_source": "north-star-observed-light-pre-v1",
+  "noise_stream": 40175391,
+  "controls_without_observer": [
+    "R8",
+    "F8"
+  ],
+  "switch_primary": "actual on-policy acquisition",
+  "external_reference_actor": "F8",
+  "post": "adaptive-Photon",
+  "conditional_threshold": 1.9910740651307515,
+  "contrast": [
+    [
+      "R8",
+      "F8"
+    ],
+    [
+      "F8",
+      "L"
+    ]
+  ],
+  "paired_raw_arms": [],
+  "primary_contrast": [
+    "R8",
+    "F8"
+  ],
+  "alpha": 0.05,
+  "primary_gates": 12,
+  "bootstrap_n": 100000,
+  "bootstrap_seed": 88936123,
+  "margin_epe": 0.02,
+  "margin_retention": 0.03,
+  "margin_age_ms": 1.0,
+  "min_psnr_db": 0.0,
+  "practical_psnr_db": 0.5
+}

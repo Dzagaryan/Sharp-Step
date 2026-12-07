@@ -1,0 +1,421 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "fps": 30,
+  "exposure_ms": 8,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "clips": [
+    {
+      "clip_id": "mix-01",
+      "seed": 19354027,
+      "scene_seed": 19553951,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.713,
+        "y": 0.012,
+        "yaw": -0.005
+      },
+      "trajectory_group_id": "mix-01",
+      "signal_s": 1.5203333333333333,
+      "phase_frame": 45,
+      "assigned_red_subframes": 1,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-02",
+      "seed": 19354037,
+      "scene_seed": 19553963,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.687,
+        "y": -0.018,
+        "yaw": 0.009
+      },
+      "trajectory_group_id": "mix-02",
+      "signal_s": 1.4526666666666666,
+      "phase_frame": 43,
+      "assigned_red_subframes": 4,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-03",
+      "seed": 19354057,
+      "scene_seed": 19553987,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.726,
+        "y": 0.002,
+        "yaw": 0.006
+      },
+      "trajectory_group_id": "mix-03",
+      "signal_s": 1.5833333333333333,
+      "phase_frame": 47,
+      "assigned_red_subframes": 12,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-04",
+      "seed": 19354091,
+      "scene_seed": 19553999,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.695,
+        "y": 0.027,
+        "yaw": -0.011
+      },
+      "trajectory_group_id": "mix-04",
+      "signal_s": 1.3473333333333335,
+      "phase_frame": 40,
+      "assigned_red_subframes": 20,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-05",
+      "seed": 19354109,
+      "scene_seed": 19554007,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.705,
+        "y": -0.009,
+        "yaw": 0.003
+      },
+      "trajectory_group_id": "mix-05",
+      "signal_s": 1.4703333333333335,
+      "phase_frame": 44,
+      "assigned_red_subframes": 24,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    }
+  ],
+  "arms": [
+    "auditstop",
+    "eagerstop",
+    "auditgo",
+    "eagergo"
+  ],
+  "doses_ms": {
+    "auditstop": 0,
+    "eagerstop": 0,
+    "auditgo": 0,
+    "eagergo": 0
+  },
+  "order": [
+    [
+      "mix-04",
+      "eagerstop"
+    ],
+    [
+      "mix-01",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "auditstop"
+    ],
+    [
+      "mix-02",
+      "eagergo"
+    ],
+    [
+      "mix-01",
+      "eagerstop"
+    ],
+    [
+      "mix-03",
+      "auditstop"
+    ],
+    [
+      "mix-04",
+      "auditgo"
+    ],
+    [
+      "mix-01",
+      "auditstop"
+    ],
+    [
+      "mix-02",
+      "eagerstop"
+    ],
+    [
+      "mix-04",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "auditgo"
+    ],
+    [
+      "mix-03",
+      "auditgo"
+    ],
+    [
+      "mix-02",
+      "auditgo"
+    ],
+    [
+      "mix-02",
+      "auditstop"
+    ],
+    [
+      "mix-03",
+      "eagergo"
+    ],
+    [
+      "mix-03",
+      "eagerstop"
+    ],
+    [
+      "mix-05",
+      "eagerstop"
+    ],
+    [
+      "mix-04",
+      "auditstop"
+    ],
+    [
+      "mix-01",
+      "auditgo"
+    ]
+  ],
+  "live_order": [
+    [
+      "mix-04",
+      "eagerstop"
+    ],
+    [
+      "mix-01",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "auditstop"
+    ],
+    [
+      "mix-02",
+      "eagergo"
+    ],
+    [
+      "mix-01",
+      "eagerstop"
+    ],
+    [
+      "mix-03",
+      "auditstop"
+    ],
+    [
+      "mix-04",
+      "auditgo"
+    ],
+    [
+      "mix-01",
+      "auditstop"
+    ],
+    [
+      "mix-02",
+      "eagerstop"
+    ],
+    [
+      "mix-04",
+      "eagergo"
+    ],
+    [
+      "mix-05",
+      "auditgo"
+    ],
+    [
+      "mix-03",
+      "auditgo"
+    ],
+    [
+      "mix-02",
+      "auditgo"
+    ],
+    [
+      "mix-02",
+      "auditstop"
+    ],
+    [
+      "mix-03",
+      "eagergo"
+    ],
+    [
+      "mix-03",
+      "eagerstop"
+    ],
+    [
+      "mix-05",
+      "eagerstop"
+    ],
+    [
+      "mix-04",
+      "auditstop"
+    ],
+    [
+      "mix-01",
+      "auditgo"
+    ]
+  ],
+  "frames": 102,
+  "grace_ms": 3.0,
+  "capture": "fixed8",
+  "restoration": "original live Photon S with causal sensor-only geometry",
+  "native_source": "north-star-visual-stop-mixture-v1",
+  "assignment": "paced transfer on known native phase and starting conditions",
+  "ideal_reference": "previously closed native event-clock ideal for the same initial state",
+  "intervention": "same unoptimized MixtureDetector, same sensor-only S and GS8. Serialize audit once on P10 before or after publication."
+}

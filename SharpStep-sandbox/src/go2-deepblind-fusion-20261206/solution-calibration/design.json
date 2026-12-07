@@ -1,0 +1,15 @@
+{
+  "solution-calibration/protocol.txt": "1e0d78aecaaa4c8b282383d3867629dedb0a48e442ec1294f8f32cdd74ad48ed",
+  "solution_calibration.py": "d5e038a8d07c7d770924d557e4d1fb660a0f743e0142a84576dd50197fe677a2",
+  "solution_calibration_study.py": "903948dd5289b143a2230190c45524ce8faf4fa8d7fa89aef25cc8d4ecf21840",
+  "calibrated_exposure.py": "538c1cad0b49b226ac7d68efba7b4007ef1735c257507e4e05b017caccc1fbc6",
+  "local_shutter.py": "fe5035f948c637aef5a02edbd718411cdadb82c3f779e4529883aea34610ec65",
+  "calibrated-exposure/design.json": "2f13c82a2c56c31341ba8803603922c94fecb46bd5d194a8f2e8689e53d47f26",
+  "exposure-subspace/frames/exposure_aligned/full.csv": "ecbde910b3511e2400781c4bdb12b33c8b73d59560f36006ee3f62ae00ad9554",
+  "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+  "calibrated-exposure/fits/exposure_aligned-rgb-6261201/best.pt": "89ed44737d99cd3ac1adc40ec9a0a13de934f37d2ea2cd71d7461d577cf409ce",
+  "calibrated-exposure/fits/exposure_aligned-path-6261201/best.pt": "99fac17166f363336dc52937cc1f05612041f420fd5ff4ed723013042b915797",
+  "calibrated-exposure/fits/exposure_aligned-path_commands-6261201/best.pt": "74e09c6696575d6f8a7a6b595c6c920f499113223c51c422aeae87a726dc9fbb",
+  "calibrated-exposure/fits/exposure_aligned-path_sensors-6261201/best.pt": "49dd495a1545fba82a920153bc764e56c072d13338e3f06cf95ee63734e76280",
+  "calibrated-exposure/fits/exposure_aligned-full-6261201/best.pt": "46073af0dcb23add3143f3d9c8fd49e0f7ed43fe1cf17aa674bbf573b5eb7700"
+}

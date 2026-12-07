@@ -1,0 +1,557 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "S",
+    "P",
+    "B",
+    "BP",
+    "AP",
+    "FP"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "window-01",
+      "seed": 174503818,
+      "scene_seed": 175631282,
+      "surface": "flat",
+      "split": "prospective-window-system-development",
+      "initial_pose": {
+        "x": -1.672,
+        "y": -0.008,
+        "yaw": 0.007
+      },
+      "trajectory_group_id": "window-01",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.18,
+      "signal_s": 1.8526666666666667,
+      "phase_fraction_gs8": 0.16666666666666666,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.18,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.18,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "window-02",
+      "seed": 174503865,
+      "scene_seed": 175631353,
+      "surface": "flat",
+      "split": "prospective-window-system-development",
+      "initial_pose": {
+        "x": -1.66,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "trajectory_group_id": "window-02",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.42,
+      "signal_s": 1.85,
+      "phase_fraction_gs8": 0.5,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "window-03",
+      "seed": 174503912,
+      "scene_seed": 175631424,
+      "surface": "flat",
+      "split": "prospective-window-system-development",
+      "initial_pose": {
+        "x": -1.648,
+        "y": 0.008,
+        "yaw": -0.007
+      },
+      "trajectory_group_id": "window-03",
+      "profile": "Constant forward motion, announced yaw followed by an independent light",
+      "speed": 0.68,
+      "signal_s": 1.84,
+      "phase_fraction_gs8": 1.0,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "window-02",
+      "straight",
+      "FP",
+      "go"
+    ],
+    [
+      "window-02",
+      "left",
+      "S",
+      "stop"
+    ],
+    [
+      "window-02",
+      "left",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "left",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "right",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "B",
+      "go"
+    ],
+    [
+      "window-02",
+      "right",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "left",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "S",
+      "go"
+    ],
+    [
+      "window-01",
+      "right",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "P",
+      "stop"
+    ],
+    [
+      "window-02",
+      "left",
+      "B",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "P",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "left",
+      "P",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "BP",
+      "go"
+    ],
+    [
+      "window-02",
+      "straight",
+      "AP",
+      "go"
+    ],
+    [
+      "window-01",
+      "straight",
+      "S",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "B",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "B",
+      "stop"
+    ],
+    [
+      "window-01",
+      "straight",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "left",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "left",
+      "P",
+      "stop"
+    ],
+    [
+      "window-01",
+      "right",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "S",
+      "stop"
+    ],
+    [
+      "window-01",
+      "straight",
+      "P",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "P",
+      "stop"
+    ],
+    [
+      "window-01",
+      "right",
+      "P",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "straight",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "left",
+      "S",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "AP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "P",
+      "go"
+    ],
+    [
+      "window-03",
+      "left",
+      "B",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "straight",
+      "B",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "B",
+      "stop"
+    ],
+    [
+      "window-01",
+      "straight",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "right",
+      "B",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "straight",
+      "S",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "S",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "B",
+      "stop"
+    ],
+    [
+      "window-03",
+      "right",
+      "P",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-03",
+      "left",
+      "FP",
+      "stop"
+    ],
+    [
+      "window-01",
+      "straight",
+      "B",
+      "stop"
+    ],
+    [
+      "window-03",
+      "left",
+      "BP",
+      "stop"
+    ],
+    [
+      "window-02",
+      "right",
+      "S",
+      "stop"
+    ],
+    [
+      "window-01",
+      "left",
+      "P",
+      "stop"
+    ]
+  ],
+  "calibration": [],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "calibration_source": "north-star-window-live-v1"
+}

@@ -1,0 +1,10 @@
+{
+  "nested_edge_model.py": "b56698e37c66445bcf366a94e09e28fab85619612b8af7afb3028d3f673fb47c",
+  "nested_edge_study.py": "8fb54625f40598c66a3b2c437cfdf29c0ea159e7536a2a700aa1e4ce1574daeb",
+  "edge_profile_study.py": "333345e697353dfb1a1789c93ebc78e9f37860282b17e8d1a55b8aa68bfe03e3",
+  "nested-edge/protocol.txt": "0889acff7d661571cd98c7649fcc50a91c5283bc0d4a2c3b2aca40e0eea46656",
+  "edge-profile/training-design.json": "56e780b18ba92b35963242e23c1e4fdcef9415a2011db8080e6125ea7dfe55da",
+  "edge-profile/combined/design.json": "9033f2ebb68575c88c42c55f4f1f62545c71a15b98effdef62bf77e8ed628990",
+  "edge-profile/fits/edge_central-rgb-6261201/best.pt": "a2a8d71bb0b889067dbf79fee6227bc8dff2971aaee898b46c595ac14f9b8f01",
+  "edge-profile/fits/edge_central-rgb-6261201/validation.csv": "1769d6ca031ad749c939d76b58fa71b57cf63e9955d2b2b36c81c714b8bb0ced"
+}

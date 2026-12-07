@@ -1,0 +1,12 @@
+bc4641d37ee84096932d476124cac0e2c9924fc5df410b324c5921d255dfbbd4  REGISTRATION.md
+7f22975280ff12e7822b77d70e8f765fdabc50969abba79139a6bd102eb4591b  design.py
+4439adc7eb22281f6454553d58c16f21d283beb59c050af9d702b395104b0d73  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+043d29102463d76b5b050c3af54bc7b396e55774d988b9db4b90f7aaafbb58ad  registered-utc.txt
+c7cf7024a67e84666b41dfd49423d8195171f5faa25997da1605a78459ba4da0  ../north-star-acquisition-live-dev-v1/completed.sha256
+79cf59d3d2246015ff09dc438f950719973bbbf31f6ac520788e19571cb77e90  ../north-star-window-command-live-v1/completed.sha256
+d12335f959c591bd5f26b8890841cb7d5b1d79c99ae6efcde1cf82c0b3651330  ../north-star-window-command-live-v1/input-audit-sources.sha256
+476d4775894eab8a6e87664937baa1e7eacf031b38e5f8cdaef1adb97b752f4b  ../north-star-window-command-live-v1/thresholds.json
+fe612a86cf071f0c788163073ce92478553ca4f63b05bfeaa4b59ec960b21c51  ../north-star-sustained-command-only-v1/forty-S.npz
+cec27392c9e96cfecf8502fd57a87e08aaebd192b41990fffb2479d7ba9b4b9f  ../north-star-sustained-command-only-v1/forty-B.npz
+76eb9962fc4afd3a2e726f0e193b2c1f0b827cc97e31b3c9f13366bd62871ada  ../north-star-sustained-command-only-v1/forty-C.npz

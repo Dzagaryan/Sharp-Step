@@ -1,0 +1,69 @@
+{
+  "format_version": 3,
+  "seed": 59,
+  "settings": {
+    "frames_per_run": 16,
+    "reference_offset_ms": 25,
+    "slot_ms": 100,
+    "exposure_ms": 20,
+    "interval_ms": [
+      80,
+      120
+    ],
+    "mean_fps": 10.0,
+    "exposure_tolerance_ms": 0.1,
+    "timestamp_tolerance_ms": 0.1,
+    "fps_tolerance": 0.05,
+    "max_start_error_ms": 1,
+    "min_lead_ms": 5,
+    "max_sample_age_ms": 6,
+    "interval_guard_ms": 2.2
+  },
+  "matches": [
+    {
+      "block": "B001",
+      "surface": "flat",
+      "profile": "steady",
+      "order": [
+        "gyro_command",
+        "periodic",
+        "imu_command",
+        "late_gyro",
+        "contacts",
+        "full",
+        "joints"
+      ],
+      "runs": {
+        "gyro_command": "B001-R1",
+        "periodic": "B001-R2",
+        "imu_command": "B001-R3",
+        "late_gyro": "B001-R4",
+        "contacts": "B001-R5",
+        "full": "B001-R6",
+        "joints": "B001-R7"
+      }
+    }
+  ],
+  "sha256": {
+    "frozen_manifest": "356cf38dca49e2557677cbecfe305e7d3dfc5b83a510c39d0d000cb18db71bcd",
+    "model": "c4c5b13c9ce6ebf4caf61b7f3e92e5e4b5120aeb179a05b424d50fc0691efa16",
+    "sensor_layout": "3ff4f511c4278678371b9b780e7fdb201de5eb3dfa01c6551ed8b0d2477f74be",
+    "sources": {
+      "physical_capture_plan.py": "4c564da0429e42a1be99febf5098a864cfe48eb9d93024da3257e08a48d67a1b",
+      "physical_capture_protocol.json": "cd8d53fa37b09328a4b32e695c41d6cff98c0ba021321140f5b55050ff595e23",
+      "stream_exposure.py": "8f81b29150ca2d86f9411431334ce866f9dfa504517aa5d666965328ccc93f41",
+      "compare_physical_captures.py": "a1c9947e1315440ba85552642a1bcc8260aa861709ae74601241581e2160daeb",
+      "score_capture_tracks.py": "d8282009469415ab279fc179322d87bbb71e589c58af78e745180d0227f6a50d",
+      "measure_capture_timing.py": "698b85d2301f33a7f50dac380b61f9c670139ba96c3d085932f1a043a2e0b632",
+      "late_gyro_capture.py": "6bf3b42f8f6d9e5a7680649b5cb10eea7a542a002611eabed2cdaaf7332b37c4",
+      "physical_capture_gyro_protocol.json": "26e1c7f7f5faf5da22f46463fac137a6082b4c20ae722dd945ead98bafb5cf69",
+      "import_camera_trace.py": "fe761de8a90c89f86f6a6ec52ccc2cdc15c210cebb60d91f5afc1f450da7a9a5"
+    }
+  },
+  "study_role": "pilot",
+  "late_gyro": {
+    "threshold_rad_s": 0.4726763038083824,
+    "poll_margin_ms": 0.5,
+    "calibration_sha256": "19bc908f768a2b3d94937e6db34de5579a98bd69d0cbdb94c0fa83914000060e"
+  }
+}

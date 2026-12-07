@@ -1,0 +1,11 @@
+4496cc8ddbcb8e2759a212e2e3a32260c2714726520a12973db4837e66f4c446  register.py
+6f7cd959e819830d900fc72e2dbadb9e6698bf5b14e3d10b3c7dd0b06e353d6b  REGISTRATION.md
+9cab3251c8a9ee070ca92cb37ee654dbf398412db4a5d384d4b3551cf35c65dc  design.json
+74765619cfefb068ca18af5425540db50c5385fd8a38cc50fb26ced1726dde57  ../north-star-moving-target-anticipation-dev-v1/completed.sha256
+2897ea030c723694ce38133e2c0371d36c3ccd167562682c8affac7a17546add  ../north-star-moving-target-anticipation-dev-v1/weights-S.npz
+6f9ab9ce21f5430d7ec9d97df3e0a24ee6c25831612fe419afd48262998a3e1a  ../north-star-moving-target-anticipation-dev-v1/weights-C.npz
+57744e5c6f04db1b02050d2b818d30223e98331c12a08124e1a64b70ab47874a  ../north-star-moving-target-anticipation-dev-v1/policy.py
+d54c85eecca707d3980ef7f913a500b44e151c337ee45eb8a42aea57af7216a1  ../north-star-moving-target-wide-dev-v1/completed.sha256
+3cdf30ffa6ddaecc29b869d0763d7c72465a9042da7f68d0e85be8088e046f3d  ../north-star-adc14-native-dev-v1/completed.sha256
+37a7bcc718aada254d486041b2a954869544cd056134b4f308f9adabda88f1d6  ../north-star-adc14-native-dev-v1/adc.py
+7a045fc2a0def3c8a475ecf552c9afe317efc1830ac1124f7f6b4bbf5645a77a  ../north-star-adc14-native-dev-v1/adc_shot.so

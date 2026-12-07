@@ -1,0 +1,12 @@
+30a0a79d8487e7e159c0a8703bc0a420d5242873dc181dd17c2ba51f355e74df  REGISTRATION.md
+7ae6864a4af5250b9fd5ee65a6d23a2fbc095bca9ce56b1401e366f24fe0fc8d  registered-utc.txt
+fa140c0004bccee44652d142d00c96b313e066e2367784f81958ce9ba2aa7a74  register.py
+7efaaa75f5980a7f1fa2aeb80d6346190656c0630e8765ce22ff85415950b426  design.json
+1ad083b07b7368e884771620b893561a1944b903a423d82a3611660db65cb46b  native.py
+0676154302a6f992d4fcdc01ef2cf6bea5e03a057790cafd7b8c08a4717d718f  collect.py
+efe7d397602bc49331ada7cf6071494370042b7abae062b749678854567169c0  ../north-star-moving-target-deadline-dev-v1/design.json
+3a529541549ad680f20af01014bdeea438f51935f3f09fbeaa2a91c2bd8c5b55  ../north-star-moving-target-deadline-dev-v1/native.py
+0b77d0746f3919b25af055d65cb9d0071dac226a6ece90edb0b5a2ea4524b94e  ../north-star-moving-target-deadline-dev-v1/world.py
+d7f1c58a18d75edf43287f9529cf66b869839754100d41539e8153828436cc41  ../../control_gs/photon_servo.py
+94a0b8c64052f2ed783a498dc0e6c8542369cc4cb6a1002cebbd7f1d1735b225  ../../control_gs/visual_servo.py
+e4c3464759a7aeae7ebbc8449067b6ef86c2de2a0c7270a9577633d69c120665  ../../control_gs/stream_restore_gs.py

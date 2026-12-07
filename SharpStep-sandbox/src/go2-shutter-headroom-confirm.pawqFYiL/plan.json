@@ -1,0 +1,234 @@
+{
+  "scope": "Supplementary optical stress test. Lock this before independent RGB data are rendered or scored. The original 20/10 ms primary experiment, claim, and error control are preserved. This supplementary optical test shares the same newly enrolled independent trajectory clusters and does not supply a second independent replication of them.",
+  "locked_utc": "2026-11-23T19:12:31.580955+00:00",
+  "new_rgb_results_present_at_lock": false,
+  "recordings_complete_at_lock": 44,
+  "original_manifest_sha256": "eea08c6632e18c5512dfef35df792cede057cba300ee44b841e10ce3e7db5096",
+  "development_probe_sha256": "52bc87502d7be172e0d1e4f2c3886f8dbb2e5892e987220fd777b2de6021beb6",
+  "shutter_ms": {
+    "exposure": 25,
+    "readout": 18
+  },
+  "image_model": "Use the unchanged shared 384\u00d7216 checkpoint. The pose estimator uses the exposure/readout-specific fit already developed exclusively on earlier training trajectories.",
+  "design": {
+    "seed_unit": "Use all 48 independently enrolled previously unused Go2 seeds, balanced by terrain. The optical condition and rendered scenes have separate data. Scenes share trajectory seed clusters with the nominal primary test.",
+    "arms": [
+      "same restored RGB and delivered IMU+stance",
+      "same pipeline with the fresh joint targets",
+      "same pipeline with exact simulated pose and per-pixel depth"
+    ],
+    "timing": "Both causal arms emit immediately on decoded frame availability. No tuned waiting, no alternative model choice and no changes to the frozen nominal study. Record per-seed p95 and score against the same +1 ms guard.",
+    "primary_supplementary_metrics": "At onset, capped endpoint error on the same reference-visible 12-frame features within 1 m. Error in pixels normalized to width 192. Retention of those tracks, full-clip PSNR and mean per-seed p95 are guardrails.",
+    "eligibility": "Compute track-specific intervals conditional on eligible primary reference tracks. Require at least 12 eligible seeds per terrain for an inferential optical-headroom or tracking result. Publish all seed coverage, selected profile attrition, and both unconditional image/latency outcomes. A seed with no eligible reference tracks may not be replaced.",
+    "inference": "Stratified paired whole-seed bootstrap, 4,999 resamples. Simultaneous 95% intervals across fresh tracking gain, oracle tracking gain, retention loss, fresh PSNR loss and fresh p95 loss. Resample all 48 for unconditional metrics and use the coupled resamples for eligible tracking metrics, discarding empty-stratum draws only if needed.",
+    "thresholds": {
+      "tracking_gain_px_at_192": 0.02,
+      "oracle_headroom_px_at_192": 0.02,
+      "retention_loss_fraction": 0.03,
+      "psnr_loss_db": 0.1,
+      "per_seed_p95_loss_ms": 1
+    },
+    "decision": "A practical tracking gain requires the lower interval endpoint to exceed the tracking minimum and all guardrail upper endpoints to meet their margins. A useful gain can be excluded when the tracking upper endpoint is below the minimum or a guardrail lower endpoint exceeds its loss limit. Interpret the resulting limit as a high-headroom stress case only if oracle improvement is at least the headroom minimum at its lower interval endpoint.",
+    "stopping_rule": "Score every one of the listed already-enrolled seeds once. No data-dependent augmentation, alternate delay selection, or threshold changes. Keep this separate from the frozen nominal policy family."
+  },
+  "development_point_estimates": {
+    "oracle_endpoint_gain_px_at_192": 0.03890440625188175,
+    "joint_endpoint_gain_px_at_192": 0.016759625967664376,
+    "psnr_endpoint_db": -0.26077408721481543
+  },
+  "recordings": [
+    {
+      "seed": 7601,
+      "surface": "flat"
+    },
+    {
+      "seed": 7621,
+      "surface": "wave"
+    },
+    {
+      "seed": 7641,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7602,
+      "surface": "flat"
+    },
+    {
+      "seed": 7622,
+      "surface": "wave"
+    },
+    {
+      "seed": 7642,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7603,
+      "surface": "flat"
+    },
+    {
+      "seed": 7623,
+      "surface": "wave"
+    },
+    {
+      "seed": 7643,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7604,
+      "surface": "flat"
+    },
+    {
+      "seed": 7624,
+      "surface": "wave"
+    },
+    {
+      "seed": 7644,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7605,
+      "surface": "flat"
+    },
+    {
+      "seed": 7625,
+      "surface": "wave"
+    },
+    {
+      "seed": 7645,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7606,
+      "surface": "flat"
+    },
+    {
+      "seed": 7626,
+      "surface": "wave"
+    },
+    {
+      "seed": 7646,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7607,
+      "surface": "flat"
+    },
+    {
+      "seed": 7627,
+      "surface": "wave"
+    },
+    {
+      "seed": 7647,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7608,
+      "surface": "flat"
+    },
+    {
+      "seed": 7628,
+      "surface": "wave"
+    },
+    {
+      "seed": 7648,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7609,
+      "surface": "flat"
+    },
+    {
+      "seed": 7629,
+      "surface": "wave"
+    },
+    {
+      "seed": 7649,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7610,
+      "surface": "flat"
+    },
+    {
+      "seed": 7630,
+      "surface": "wave"
+    },
+    {
+      "seed": 7650,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7611,
+      "surface": "flat"
+    },
+    {
+      "seed": 7631,
+      "surface": "wave"
+    },
+    {
+      "seed": 7651,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7612,
+      "surface": "flat"
+    },
+    {
+      "seed": 7632,
+      "surface": "wave"
+    },
+    {
+      "seed": 7652,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7613,
+      "surface": "flat"
+    },
+    {
+      "seed": 7633,
+      "surface": "wave"
+    },
+    {
+      "seed": 7653,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7614,
+      "surface": "flat"
+    },
+    {
+      "seed": 7634,
+      "surface": "wave"
+    },
+    {
+      "seed": 7654,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7615,
+      "surface": "flat"
+    },
+    {
+      "seed": 7635,
+      "surface": "wave"
+    },
+    {
+      "seed": 7655,
+      "surface": "uneven"
+    },
+    {
+      "seed": 7616,
+      "surface": "flat"
+    },
+    {
+      "seed": 7636,
+      "surface": "wave"
+    },
+    {
+      "seed": 7656,
+      "surface": "uneven"
+    }
+  ],
+  "nominal_case": "10Hz_20ms-wait0"
+}

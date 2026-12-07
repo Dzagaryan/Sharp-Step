@@ -1,0 +1,22 @@
+{
+  "status": "development only",
+  "width": 192,
+  "height": 108,
+  "fps": 30,
+  "clip_reference_start_s": 1.5,
+  "clip_reference_stop_s": 7.5,
+  "exposure_ms": 20,
+  "readout_ms": 10,
+  "quadrature_samples": 7,
+  "profiles": ["steady", "speed_change", "turn", "combined"],
+  "scenes": ["open", "obstacles"],
+  "seed_split": {
+    "6301": "train",
+    "6311": "train",
+    "6321": "train",
+    "6302": "validation",
+    "6312": "validation",
+    "6322": "validation"
+  },
+  "notes": "Use old exposure-study recordings only for development. All degradation variants share the same sharp midpoint and output availability. Analysis-only depth and row mappings are never deployed inputs. Preserve separate fresh seeds and scene textures for confirmation."
+}

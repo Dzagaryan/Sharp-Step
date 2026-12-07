@@ -1,0 +1,1668 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "S0",
+    "E6"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "package-transfer-01",
+      "seed": 219605171,
+      "scene_seed": 224311153,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-01",
+      "initial_pose": {
+        "x": -1.6657521580778942,
+        "y": -0.004368881460310073,
+        "yaw": -0.007265466531226283
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.58,
+      "signal_s": 1.8458333333333334,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": -4.166666666666667,
+      "phase_bin": 4,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-02",
+      "seed": 219605410,
+      "scene_seed": 224311490,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-02",
+      "initial_pose": {
+        "x": -1.6216689180815127,
+        "y": 0.006737440482732539,
+        "yaw": 0.0308045615281399
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.42,
+      "signal_s": 1.8763888888888889,
+      "nominal_cue_frame": 56,
+      "cue_offset_from_zero_phase_ms": -6.944444444444445,
+      "phase_bin": 3,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-03",
+      "seed": 219605649,
+      "scene_seed": 224311827,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-03",
+      "initial_pose": {
+        "x": -1.6521554415151134,
+        "y": -0.020272729216952997,
+        "yaw": 0.011664779721452134
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.5,
+      "signal_s": 1.840277777777778,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": -9.722222222222221,
+      "phase_bin": 2,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-04",
+      "seed": 219605888,
+      "scene_seed": 224312164,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-04",
+      "initial_pose": {
+        "x": -1.6200499502512697,
+        "y": -0.011360442014567856,
+        "yaw": 0.012348373761670715
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.34,
+      "signal_s": 1.8041666666666667,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": -12.5,
+      "phase_bin": 1,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-05",
+      "seed": 219606127,
+      "scene_seed": 224312501,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-05",
+      "initial_pose": {
+        "x": -1.6596042332342198,
+        "y": 0.0235678820490458,
+        "yaw": 0.02286677673972233
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.5,
+      "signal_s": 1.7986111111111112,
+      "nominal_cue_frame": 53,
+      "cue_offset_from_zero_phase_ms": 15.27777777777778,
+      "phase_bin": 11,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-06",
+      "seed": 219606366,
+      "scene_seed": 224312838,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-06",
+      "initial_pose": {
+        "x": -1.6485669010016173,
+        "y": -0.036730053466200056,
+        "yaw": -0.009469985729531213
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.34,
+      "signal_s": 1.7347222222222223,
+      "nominal_cue_frame": 52,
+      "cue_offset_from_zero_phase_ms": -15.277777777777779,
+      "phase_bin": 0,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-07",
+      "seed": 219606605,
+      "scene_seed": 224313175,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-07",
+      "initial_pose": {
+        "x": -1.689504842740869,
+        "y": 0.03238301342032406,
+        "yaw": 0.037331588187273876
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.5,
+      "signal_s": 1.7625,
+      "nominal_cue_frame": 52,
+      "cue_offset_from_zero_phase_ms": 12.5,
+      "phase_bin": 10,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-08",
+      "seed": 219606844,
+      "scene_seed": 224313512,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-08",
+      "initial_pose": {
+        "x": -1.6555173548423403,
+        "y": 0.025422586030532136,
+        "yaw": 0.03443955942026526
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.58,
+      "signal_s": 1.7902777777777779,
+      "nominal_cue_frame": 53,
+      "cue_offset_from_zero_phase_ms": 6.944444444444446,
+      "phase_bin": 8,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-09",
+      "seed": 219607083,
+      "scene_seed": 224313849,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-09",
+      "initial_pose": {
+        "x": -1.6555561790430346,
+        "y": -0.0033415946453515324,
+        "yaw": 0.012152676918070135
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.58,
+      "signal_s": 1.8263888888888888,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": 9.722222222222221,
+      "phase_bin": 9,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-10",
+      "seed": 219607322,
+      "scene_seed": 224314186,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-10",
+      "initial_pose": {
+        "x": -1.6471526569828492,
+        "y": 0.029641170069762156,
+        "yaw": 0.017132679368561818
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.34,
+      "signal_s": 1.9208333333333334,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": 4.166666666666667,
+      "phase_bin": 7,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-11",
+      "seed": 219607561,
+      "scene_seed": 224314523,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-11",
+      "initial_pose": {
+        "x": -1.6876555759489777,
+        "y": 0.01957536370923075,
+        "yaw": -0.009440252785404078
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.42,
+      "signal_s": 1.9152777777777779,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": -1.3888888888888895,
+      "phase_bin": 5,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "package-transfer-12",
+      "seed": 219607800,
+      "scene_seed": 224314860,
+      "surface": "flat",
+      "split": "prospective-package-transfer",
+      "trajectory_group_id": "package-transfer-12",
+      "initial_pose": {
+        "x": -1.6560324470701673,
+        "y": -0.028795759022643808,
+        "yaw": -0.03755687225819013
+      },
+      "profile": "Stable forward request with preannounced turn, exogenous signal phase",
+      "speed": 0.42,
+      "signal_s": 1.8847222222222222,
+      "nominal_cue_frame": 56,
+      "cue_offset_from_zero_phase_ms": 1.3888888888888877,
+      "phase_bin": 6,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "package-transfer-09",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      "S0",
+      "stop"
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      "E6",
+      "go"
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      "S0",
+      "go"
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      "E6",
+      "stop"
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      "S0",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "package-transfer-12",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      40
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      180
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      60
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      140
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      200
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      180
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      0
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      "omit"
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      100
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      100
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      120
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      "omit"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      80
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      80
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      0
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      200
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      60
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      40
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      100
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      180
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      20
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      160
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      140
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      200
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      20
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      "omit"
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      120
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      160
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      120
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      180
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      140
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      160
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      20
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      60
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      0
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      "omit"
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      0
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      60
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      40
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      40
+    ],
+    [
+      "package-transfer-04",
+      "right",
+      0
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      120
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      80
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      20
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      200
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-03",
+      "right",
+      100
+    ],
+    [
+      "package-transfer-01",
+      "left",
+      100
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-10",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      140
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      180
+    ],
+    [
+      "package-transfer-06",
+      "left",
+      60
+    ],
+    [
+      "package-transfer-02",
+      "left",
+      80
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      200
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      "omit"
+    ],
+    [
+      "package-transfer-07",
+      "left",
+      160
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      140
+    ],
+    [
+      "package-transfer-09",
+      "right",
+      120
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      40
+    ],
+    [
+      "package-transfer-11",
+      "right",
+      160
+    ],
+    [
+      "package-transfer-12",
+      "right",
+      20
+    ],
+    [
+      "package-transfer-08",
+      "right",
+      80
+    ],
+    [
+      "package-transfer-05",
+      "right",
+      180
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "package-transfer-01",
+      "left"
+    ],
+    [
+      "package-transfer-02",
+      "left"
+    ],
+    [
+      "package-transfer-03",
+      "right"
+    ],
+    [
+      "package-transfer-04",
+      "right"
+    ],
+    [
+      "package-transfer-05",
+      "right"
+    ],
+    [
+      "package-transfer-06",
+      "left"
+    ],
+    [
+      "package-transfer-07",
+      "left"
+    ],
+    [
+      "package-transfer-08",
+      "right"
+    ],
+    [
+      "package-transfer-09",
+      "right"
+    ],
+    [
+      "package-transfer-10",
+      "right"
+    ],
+    [
+      "package-transfer-11",
+      "right"
+    ],
+    [
+      "package-transfer-12",
+      "right"
+    ]
+  ],
+  "camera_phase_s": {
+    "S0": 0.0,
+    "E6": 0.006
+  },
+  "development_anchor": null,
+  "calibration_source": "self"
+}

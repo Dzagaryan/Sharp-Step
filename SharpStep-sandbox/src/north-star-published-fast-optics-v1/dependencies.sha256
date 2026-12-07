@@ -1,0 +1,12 @@
+e062352b8b5e0befafac6bbb004f8e4e77c008915d2eb1a0dc9d1fcda4cafea5  ../north-star-acquisition-confirm-v1/design.json
+59e26a290da3b2a283763a442a627a4ad05c3659160df2493638ee69446e04f7  ../north-star-acquisition-confirm-audit-v1/records.py
+fa5bbb1af772d4e05237fd831cdf645a0dcc4e2f193a2610c0c7f42a2b46b390  ../north-star-window-command-live-v1/input_audit.py
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py
+d97ebf7e93b1aa6c3cb22e694a7c9ca1703d621dd187eddd38350521a481b5bc  ../north-star-visual-stop-dev-v1/optical.py
+bd8a1d6d23f3ff1409cfa1e548b5a36c1970f0b3df86a7616b84a0ead8b4401e  ../north-star-collider-scene-dev-v1/scene_v2.py
+efdb892d583a17d195037d94f41d2440f807c2e13f940380c5aea34e744abca2  ../north-star-wall-clock-v1/gather_launcher.py
+91fe4b19f74c305c5ff88ca1efc8bc41f3d2fd404a0c05e2af1b5e7d3a30a8e7  ../north-star-wall-clock-v1/scene_avx2_gather.cpp
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+c8f832b46d1e3c3261fb59de4825da6874220c8bd8f0b44f0e475a8b10e64c56  ../go2-published-baselines.uqFOEQkd/DeepGyro/README.md
+7ddf439286c63ad803a399fd8433b5eea2471ac9cf73dfcc57f02ace1c3b37cb  ../go2-published-baselines.uqFOEQkd/DeepGyro/models.py
+05d1d1d1248728b18dc68ee1ad130cd417e3bdc78c54937e2f11059ddb61a22c  ../north-star-acquisition-confirm-v1/completed.sha256

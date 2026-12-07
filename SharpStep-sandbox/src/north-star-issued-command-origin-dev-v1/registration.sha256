@@ -1,0 +1,9 @@
+6f96bb519e7803040fdaaab7ae7738d583edb4bedcec333b7157130ed74368cc  REGISTRATION.md
+e49bad0c123152d426a2757e082796e9665ac6d842682cbad73083fbb0549dde  registered-utc.txt
+f845fb6ca876f043a83ab4f609219deae7bc3c5d4f78968ebc60804361da1d87  ../north-star-wide-modality-forecast-dev-v1/completed.sha256
+01f920008a2d81bfc2b79739130b7dce8306e52864a73375741c35f148d01c99  ../north-star-wide-modality-forecast-dev-v1/features.py
+f13f4eba28820470aa2adeca94cd8453ad88028e90b74de487fec813d4f0a291  ../north-star-wide-modality-forecast-dev-v1/run.py
+83df49c0f27335d98df7d1fc1e9749f0fcdf3c0b20ed9e8cf2cee46747ff85d4  ../north-star-wide-modality-forecast-dev-v1/fitted.json
+8a3b232e7d1cddc7a5edb99d0317531f3ffd063818fb957f7623a231038b92c5  ../north-star-wide-modality-forecast-dev-v1/predictions.json
+8b62490a1b2befcb7b097d81235cf1f6ac472c3e8170c4c413ea654961fe66d7  ../north-star-moving-target-anticipation-dev-v1/train.py
+57744e5c6f04db1b02050d2b818d30223e98331c12a08124e1a64b70ab47874a  ../north-star-moving-target-anticipation-dev-v1/policy.py

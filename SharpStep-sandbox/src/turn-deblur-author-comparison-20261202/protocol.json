@@ -1,0 +1,16 @@
+{
+  "status": "exploratory retrospective head-to-head; the corpus had been seen. No new training or model selection. Secondary intensity-normalization sensitivity added after seeing standardized-output scores.",
+  "design": "Fifty-four early simulated RGB images, nine equally weighted Go2 maneuver families, each with 3 counterfactual branches and 2 early exposure windows. Global shutter 20 ms. Sharp target at midpoint.",
+  "weights": {
+    "go2-published-baselines.uqFOEQkd/DeepBlind.hdf5": "3220a3f2a7eb253aa1834c1ddc26bbe5b7f8e4bdf4b63e25514108f9f48b2194",
+    "go2-published-baselines.uqFOEQkd/DeepGyro.hdf5": "292321e8e4c717098df2c31781eb8911ebf27ea3f7465b181c28560af129a7c8",
+    "go2-published-baselines.uqFOEQkd/DeepGyro-Go2.pt": "ff1a927a84703e45088e29bbe6ef07feab213502c854ca38acfdb11318739466",
+    "go2-published-baselines.uqFOEQkd/published.py": "e07635f580c20174e5f43133992412937307f5f6ddcd49f3c672cb543c7e26d8",
+    "trajectory-wiener-cnn-v1/noisy-calibrated.json": "e39bde7f1ad1ab5bb1862203823fbd55dfc6de2867d1601533560bf6f5ff649f"
+  },
+  "source_paper": "https://github.com/jannemus/DeepGyro",
+  "comparison": "Author HDF5 weights loaded by archived PyTorch port. DeepBlind inputs RGB. DeepGyro adds two image-plane gyro fields. Go2-adapted DeepGyro uses local fine-tuned weights. Uses the locally established camera convention and rotation-field adapter. These values evaluate a benchmark implementation, not a replication of the publication\u2019s native dataset.",
+  "timing": "Gyro fields use the 10 Hz IMU sequence subsampled from 200 Hz, with 20 ms delivery lag; includes samples delivered no later than end of the exposure, in the camera axes. The SharpStep motion guidance is the archived early forecast. This an image quality comparison, not equal compute time.",
+  "metric": "Full-image RGB PSNR against the original 8-bit sharp frame. Standard output clipped in [0,1] and rounded to 8 bits. Suffix _png denotes the archived sensitivity adapter for the authors\u2019 image-export normalization. Arithmetic mean per-frame within family then mean over families. Descriptive paired 95% Student intervals over 9 family differences with 8 degrees of freedom, no multiplicity correction.",
+  "original_comparisons": "SharpStep, Photon and input values come from the original per-frame results. The script rechecks every raw input PSNR and records its SHA-256. Three external networks forward-scored anew on all 54 frames."
+}

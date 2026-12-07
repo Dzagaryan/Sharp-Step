@@ -1,0 +1,14 @@
+3220a3f2a7eb253aa1834c1ddc26bbe5b7f8e4bdf4b63e25514108f9f48b2194  ../go2-gs-confirmation-v1/frozen/runs/go2-published-baselines.uqFOEQkd/DeepBlind.hdf5
+e07635f580c20174e5f43133992412937307f5f6ddcd49f3c672cb543c7e26d8  ../go2-gs-confirmation-v1/frozen/runs/go2-published-baselines.uqFOEQkd/published.py
+528dc9aa930ffcddbebb3e538ea0a7461ebe6ec4bbeb0022313fe640bed37d6c  ../north-star-fast-turn-preview-physics-dev-v1/design.json
+fc756da4c2cc19f076bc8535d61b7f3cc0ce5308b6da8595c3d63296f48633fe  ../north-star-fast-turn-preview-physics-dev-v1/completed.sha256
+e83363582688be1cb936aff6d3acce4140639be2b19473a912640d82a83044ee  ../north-star-fast-turn-preview-optics-dev-v1/completed.sha256
+7f3df0bb5ea7382c5f6a6fd6f10a67d7adc59a9aa518bf74139a4a7a1b98c6b9  ../north-star-fast-turn-preview-optics-dev-v1/images.sha256
+34501202d69e6ee8950b9fb7e1c95163b35bce9e89631d87fc8e9ed746121985  ../north-star-common-landmark-optics-dev-v1/completed.sha256
+20c979edb91423405fa210c1ea57b47673354873b915f7e55a807bc849b58f9c  ../north-star-common-landmark-optics-dev-v1/images.sha256
+3ea112e0f8a25cbda26f2105cfe1f6ef6a56f2a1809e840e3e9f57ba8dfcd831  ../north-star-common-landmark-preview-map-dev-v1/completed.sha256
+b73b20c33a1629b34211320cf50a84b1c05d3225ecfa7550aaf7fd8339fea33e  ../north-star-original-gs20-restorers-v1/README.md
+97e685e06c60b4e789f5daee97155feb0f1229a1a73ae11a952a24b74c78ae41  ../north-star-original-gs20-track-training-dev-v1/weights/common_geom.npz
+6eb3e9121474d50f47846740a3e9b0bff332b54a8a830aa52c4b525fb66e982c  ../north-star-original-gs20-track-training-dev-v1/trained.sha256
+3f53700beb6ddc409b053d94f42fda54ef1cee9530aa39833f2076c0e997a914  ../north-star-original-gs20-track-training-dev-v1/fit.py
+1cfbdedba1d46382cf3a7080809d0fdb4f873c048a477402b0506b7fb2c03fb8  ../north-star-published-fast-optics-v1/parity.json

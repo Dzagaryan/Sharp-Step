@@ -1,0 +1,10 @@
+ccc66cb076e36d2d5bd5d0ce14354a7c9d3148fcfc95b810ccf21daffbb567f8  design.py
+fba39aca208e9d6283c0872f0a49ab64dddf18213e7fd4f142b27cc55c7883ae  design.json
+a98d74c8cbffc9580363a0c56dc348dac415a4d67754548ced2101eee33b97e2  REGISTRATION.md
+0ab4fc94575412189e8c68b2b5141b2844c0385701ca4de5b1139633a0fc6c4d  registered-utc.txt
+a8c5c2c010b7736bbc4269b3900ecbbe830f9d50b440dee0f0aaff0a049c8263  ../north-star-readout-live-dev-v1/completed.sha256
+f34f4f6252b9c138e93b6ab0da327292706fa4cf41ca7c4f0e24acc683a1ecda  ../north-star-readout-bench-v1/filter.so
+a0c907b24560fcd91fba505f7bdade973c9e58d33d9783f93cad5b4fa29ed33c  ../north-star-readout-bench-v1/optimized.py
+ad25546a1200c5801e69eb0a20a839b2ff2308c3cd53cae5ec29aade31a92b51  ../north-star-readout-live-dev-v1/score.py
+d31063936da90d257752fd28e7a52fbc8a1292877e8d64ea73cdc02d6d0d6b2b  ../north-star-readout-live-dev-v1/system.py
+14be61df4a7456c3274ad21a7401f2f9db4a6c9a9a06f5ce230c1bc35fa3fad7  ../north-star-window-live-v1/run.py

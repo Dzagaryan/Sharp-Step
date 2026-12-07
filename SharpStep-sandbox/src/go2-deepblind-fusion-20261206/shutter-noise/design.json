@@ -1,0 +1,14 @@
+{
+  "shutter_noise.py": "c49e348daa0ddbfaa2bea2a4d598371980c2e7ca31f426e8e2f58910dbaf135e",
+  "shutter-noise/protocol.txt": "d701117011ad2b6646ea30a5b6b9ea85b2a896fd91f77d21a93bfbc60e00830c",
+  "crossed_exposures.py": "cb8c3376ac737454e153a4a5fa2f63e5a94fb2e687c179041496a5b921d91ffd",
+  "exposure_sampling.py": "62cf462b576190ef5fd6f888794210217a1355a7a18f7fc839d68719990aac0a",
+  "local-shutter/observation/gains.csv": "a34e98ca38f521dec16bfc32deb1a11f4104203cc62999fb0ac5b1b0a3584890",
+  "local_shutter.py": "fe5035f948c637aef5a02edbd718411cdadb82c3f779e4529883aea34610ec65",
+  "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+  "maneuvers/routes.json": "7d05257f32b715030cfa36d8ad80c3c34aa2048fbbdb7e78782b757312ec900e",
+  "frame-adaptation/fits/fit_observation-rgb-6261201/best.pt": "72e0e085ee6362fb516d229dbd405dcce69cf1ff64eea2c831159f41135324e7",
+  "frame-adaptation/fits/fit_observation-full-6261201/best.pt": "1e6b1163a8cab4262806b68a1e60fa6a5d22bf0935c4c9aaf3634d0e2579925f",
+  "local-shutter/fits/local_independent-rgb-6261201/best.pt": "0573c06ea6a1916e08acd025e3838ec2527945e050da836163c55f3014a60099",
+  "local-shutter/fits/local_independent-full-6261201/best.pt": "ead68eb056f705372301bc47ffe6461a2048b3e8a07a9f87ae292b8511b2ed03"
+}

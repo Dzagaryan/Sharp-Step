@@ -1,0 +1,11 @@
+{
+  "gate_calibration.py": "662bbf5a1bbec24e03e28b63c03fcfe4d7b7459c3f12dea41e3a21474e46ff4f",
+  "gate-calibration/protocol.txt": "7df2d450f9016a10fee76871b56b875ff7585eafc036457d07fe2a580488d17a",
+  "single-rounding/registration.json": "fd791cb6004a4a4aafc840a9d3db9c8c32181a84b1a9e3e7010248b6ef97ac4d",
+  "single-rounding/validation-gains.csv": "405c950b5512f089375e5edd6dd11315f2cd02ec91496ac755c4cbe26f5190c0",
+  "single-rounding/fits/single_rounding-rgb-6261201/best.pt": "cc76f9f6b4432f8489a805f406e0cf92e18f644f83ffb11387d6a5c2510d3764",
+  "single-rounding/fits/single_rounding-path-6261201/best.pt": "a27aa810816b363af47f5758d9161ccd09deabe3911999523a23fa79ad1195ae",
+  "single-rounding/fits/single_rounding-path_commands-6261201/best.pt": "04378ccf75f6fcf692d0406fab9bbfac8efafb6a9c4bae13db77aaa7fb1a9693",
+  "single-rounding/fits/single_rounding-path_sensors-6261201/best.pt": "5c5ddfb90d9454b97c55bdd9b870c0e68344428c07236a0d9546ad87ae7ae9cb",
+  "single-rounding/fits/single_rounding-full-6261201/best.pt": "ef9574d9417e3c4754e3c06483fa072664c7baa74582fc5054abbff8288b4a46"
+}

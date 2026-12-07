@@ -1,0 +1,217 @@
+{
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 265111,
+      "scene_seed": 1265111,
+      "split": "development",
+      "trajectory_group_id": "integrated-265111",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 265112,
+      "scene_seed": 1265112,
+      "split": "development",
+      "trajectory_group_id": "integrated-265112",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 265113,
+      "scene_seed": 1265113,
+      "split": "development",
+      "trajectory_group_id": "integrated-265113",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "format": "sharpstep-issued-command-live-dev-v1",
+  "subframes": 24,
+  "light": 1000,
+  "arms": [
+    "B",
+    "A",
+    "S",
+    "C"
+  ],
+  "order": [
+    [
+      "01",
+      "B"
+    ],
+    [
+      "01",
+      "A"
+    ],
+    [
+      "01",
+      "S"
+    ],
+    [
+      "01",
+      "C"
+    ],
+    [
+      "02",
+      "A"
+    ],
+    [
+      "02",
+      "S"
+    ],
+    [
+      "02",
+      "C"
+    ],
+    [
+      "02",
+      "B"
+    ],
+    [
+      "03",
+      "S"
+    ],
+    [
+      "03",
+      "C"
+    ],
+    [
+      "03",
+      "B"
+    ],
+    [
+      "03",
+      "A"
+    ]
+  ],
+  "cold_start": true,
+  "nominal_trigger_phase_ms": 0.0,
+  "controller_grace_ms": 3,
+  "limits_ms": [
+    23.333333333,
+    150.0,
+    210.0
+  ],
+  "deadline_bins": [
+    [
+      0,
+      5
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      18,
+      35
+    ]
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "global_exposure_ms": 20,
+  "subframes": 48,
+  "clips": [
+    {
+      "clip_id": "04",
+      "seed": 264313,
+      "scene_seed": 1264313,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264313",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "05",
+      "seed": 264314,
+      "scene_seed": 1264314,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264314",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "06",
+      "seed": 264315,
+      "scene_seed": 1264315,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264315",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "rates_hz": [
+    10,
+    50,
+    200
+  ],
+  "transport_ms": [
+    0,
+    20
+  ],
+  "question": "At 30 camera FPS and real 50Hz motor ticks, what does waiting for slow/fast telemetry cost in actual steering actions when the camera and controller are otherwise identical?",
+  "modalities": [
+    "sensor",
+    "sensor_wait25"
+  ],
+  "controls": [
+    "commands",
+    "raw"
+  ],
+  "condition": "Same closed-loop development/challenge seeds already used in the action-clock study. Route count is three, not number of frames. GS20 does not change across rates. Actual native 200Hz gyro downsampled without synthesis. Use archived true 1kHz telemetry as a separate high-rate study, no extrapolation of the 200Hz control loop.",
+  "quality": "Cell by cell p95 center to applied action all intended; action-deadline coverage, tracking EPE/retention and crop8 PSNR on the full rendered image. Compare commands only against both immediate and bounded waiting sensors. Differences in paths are part of total closed-loop effect. This is a mechanism study, not an additional independent acceptance test."
+}

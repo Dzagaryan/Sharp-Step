@@ -1,0 +1,459 @@
+{
+  "train": [
+    {
+      "clip": "01",
+      "seed": 263026,
+      "windows": [
+        12,
+        36,
+        60,
+        96
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "02",
+      "seed": 263047,
+      "windows": [
+        24,
+        48,
+        84,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "03",
+      "seed": 263004,
+      "windows": [
+        24,
+        60,
+        72,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "04",
+      "seed": 263050,
+      "windows": [
+        0,
+        48,
+        84,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "05",
+      "seed": 263049,
+      "windows": [
+        36,
+        84,
+        108,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "06",
+      "seed": 263005,
+      "windows": [
+        12,
+        48,
+        84,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "07",
+      "seed": 263035,
+      "windows": [
+        0,
+        12,
+        36,
+        48
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "08",
+      "seed": 263006,
+      "windows": [
+        0,
+        12,
+        108,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "09",
+      "seed": 263053,
+      "windows": [
+        12,
+        24,
+        72,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "10",
+      "seed": 263024,
+      "windows": [
+        0,
+        12,
+        36,
+        48
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "11",
+      "seed": 263018,
+      "windows": [
+        12,
+        72,
+        96,
+        108
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "12",
+      "seed": 263055,
+      "windows": [
+        24,
+        36,
+        48,
+        72
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "13",
+      "seed": 263048,
+      "windows": [
+        72,
+        84,
+        120,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "14",
+      "seed": 263056,
+      "windows": [
+        36,
+        48,
+        72,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "15",
+      "seed": 263015,
+      "windows": [
+        12,
+        48,
+        60,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "16",
+      "seed": 263034,
+      "windows": [
+        0,
+        84,
+        108,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "17",
+      "seed": 263044,
+      "windows": [
+        12,
+        48,
+        108,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "18",
+      "seed": 263010,
+      "windows": [
+        0,
+        36,
+        108,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "19",
+      "seed": 263017,
+      "windows": [
+        0,
+        12,
+        48,
+        60
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "20",
+      "seed": 263029,
+      "windows": [
+        0,
+        36,
+        72,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "21",
+      "seed": 263040,
+      "windows": [
+        48,
+        84,
+        96,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "22",
+      "seed": 263051,
+      "windows": [
+        72,
+        84,
+        96,
+        108
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "23",
+      "seed": 263028,
+      "windows": [
+        36,
+        60,
+        84,
+        108
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "24",
+      "seed": 263039,
+      "windows": [
+        0,
+        60,
+        96,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "25",
+      "seed": 263019,
+      "windows": [
+        36,
+        60,
+        72,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "26",
+      "seed": 263001,
+      "windows": [
+        12,
+        24,
+        60,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "27",
+      "seed": 263008,
+      "windows": [
+        24,
+        48,
+        96,
+        108
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "28",
+      "seed": 263052,
+      "windows": [
+        48,
+        96,
+        108,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "29",
+      "seed": 263021,
+      "windows": [
+        48,
+        60,
+        84,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "30",
+      "seed": 263009,
+      "windows": [
+        24,
+        48,
+        60,
+        72
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "31",
+      "seed": 263023,
+      "windows": [
+        12,
+        36,
+        72,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "32",
+      "seed": 263031,
+      "windows": [
+        24,
+        60,
+        72,
+        96
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "33",
+      "seed": 263041,
+      "windows": [
+        48,
+        60,
+        72,
+        96
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "34",
+      "seed": 263042,
+      "windows": [
+        36,
+        84,
+        96,
+        108
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "35",
+      "seed": 263014,
+      "windows": [
+        12,
+        24,
+        48,
+        96
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "36",
+      "seed": 263011,
+      "windows": [
+        24,
+        48,
+        72,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "37",
+      "seed": 263012,
+      "windows": [
+        36,
+        48,
+        84,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "38",
+      "seed": 263013,
+      "windows": [
+        36,
+        48,
+        84,
+        96
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "39",
+      "seed": 263022,
+      "windows": [
+        12,
+        36,
+        48,
+        120
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    },
+    {
+      "clip": "40",
+      "seed": 263038,
+      "windows": [
+        24,
+        48,
+        60,
+        132
+      ],
+      "shape": "2 highest TRAIN ray, 2 random remaining"
+    }
+  ],
+  "validation": [
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "threshold": 1.9910740651307515,
+  "steps": 320,
+  "batch_pairs": 16
+}

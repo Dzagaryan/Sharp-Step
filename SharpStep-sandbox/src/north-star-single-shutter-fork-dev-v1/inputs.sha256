@@ -1,0 +1,16 @@
+185c7ae30132eaf8f6cb88fbf880dbadb210fae84b01077969b47976babe98e7  ../north-star-dense-commands-dev-v1/design.json
+a16d28b2c08ba5068c3da6d1b84e29d77b5aec2ae7574df35b7a1a1d4651c966  ../north-star-dense-commands-dev-v1/cases/dense-02-A/physics/trajectory.npz
+ed3cc96f8b5c8d31faa12b7f8fc7bb422cb09f388de0f97e01998af6726f1c06  ../north-star-dense-commands-dev-v1/cases/dense-02-A/choices.json
+4fdb6d9c39e6766a5af78463a33e70febdef42dfc6ff452670368695be09892f  ../north-star-dense-commands-dev-v1/cases/dense-02-A/bus.json
+b6a5ae6a40d8a96d502d7d40d7ad0e27a978ddc3dc67e414d43ac8b100ee3838  ../north-star-dense-commands-dev-v1/cases/dense-02-Z/physics/trajectory.npz
+5211309a35ba9c1fd67ef9340664c19de4b8e7ca297741d0bc3eb33b148ddffb  ../north-star-dense-commands-dev-v1/cases/dense-02-Z/choices.json
+c36c8e7a5b07802b2f6f4fccaf1dde50baf8f0c5c1c5a96978b35bfed12d34c6  ../north-star-dense-commands-dev-v1/cases/dense-02-Z/bus.json
+04dd9e1faa259743e0cc9e5dededead1fe4d7e2b8843102fc065bff5bb9b8e4c  ../north-star-dense-commands-optics-v1/optics.py
+5d0cff59571ee59b8ce933b712b1978d6b4a0b0d6feb0fa6e3da5fe60ff38bc2  ../north-star-dense-commands-optics-v1/sources.sha256
+98076db2dae886690c9fc9a2aba638d4d0eb6163c1f413d9659f9a1d973ccb37  ../north-star-dense-commands-optics-v1/scores/dense-02-A.json
+859032fbfe5e51f93a2bad3980311582b27eb52eaef09890f10b5530c1863caf  ../north-star-dense-commands-optics-v1/scores/dense-02-Z.json
+253f4d6ba528d1b4181042b6d3c2b6bf473c3704fd4a202fb9971df29ee24d4b  ../north-star-requested-exposure-dev-v1/exposure.py
+1b80ef73a881217e21a630a114322e884b960909d5f6fb22abcf10c5643a529b  ../north-star-requested-exposure-dev-v1/optical-implementation.sha256
+ad42752bfdc8b4553fdf2c8814f994b62ca41436cb8d24e46ab548371cf4b55d  ../north-star-requested-exposure-dev-v1/scores/dense-02-A.json
+e0a60c9eebdd49068e3836fe2f6bf617850e20f7afd4cf307bb795359d5c52f5  ../north-star-requested-exposure-dev-v1/scores/dense-02-Z.json
+7dac53e6c6ade182c46834048be24798d2187ccbd28bb7555ff3681a28702216  ../north-star-issued-plan-data-overlap-v1/sibling-selection.json

@@ -1,0 +1,2217 @@
+{
+  "width": 384,
+  "height": 216,
+  "fps": 30,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "warmup_s": 2,
+  "duration_s": 5,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "observer_transport_ms": 0,
+  "subframes": 48,
+  "light_electrons_per_white_8ms": 1000,
+  "frames": 150,
+  "master_seed": 641204,
+  "clips": [
+    {
+      "clip_id": "new-01-walk",
+      "family": "new-01",
+      "split": "validation",
+      "seed": 630112141,
+      "scene_seed": 631112141,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.2367498134307237,
+        "y": 0.23483279732879264,
+        "yaw": -0.0669730310049384
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4710988398140094,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4710988398140094,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-01-turn",
+      "family": "new-01",
+      "split": "validation",
+      "seed": 630112141,
+      "scene_seed": 631112141,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.2367498134307237,
+        "y": 0.23483279732879264,
+        "yaw": -0.0669730310049384
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4710988398140094,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4710988398140094,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.8515392100756976
+      }
+    },
+    {
+      "clip_id": "new-02-walk",
+      "family": "new-02",
+      "split": "validation",
+      "seed": 630140081,
+      "scene_seed": 631140081,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.0318479719648474,
+        "y": -0.02464486165622437,
+        "yaw": 0.06410266062709408
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.36637954402562906,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.36637954402562906,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-02-turn",
+      "family": "new-02",
+      "split": "validation",
+      "seed": 630140081,
+      "scene_seed": 631140081,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.0318479719648474,
+        "y": -0.02464486165622437,
+        "yaw": 0.06410266062709408
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.36637954402562906,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.36637954402562906,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": -0.9299415187877967
+      }
+    },
+    {
+      "clip_id": "new-03-walk",
+      "family": "new-03",
+      "split": "validation",
+      "seed": 630182055,
+      "scene_seed": 631182055,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.2843172935968403,
+        "y": -0.18289875858006494,
+        "yaw": -0.12018936854437504
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4161789658429668,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4161789658429668,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-03-turn",
+      "family": "new-03",
+      "split": "validation",
+      "seed": 630182055,
+      "scene_seed": 631182055,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.2843172935968403,
+        "y": -0.18289875858006494,
+        "yaw": -0.12018936854437504
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4161789658429668,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4161789658429668,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.7837780645118543
+      }
+    },
+    {
+      "clip_id": "new-04-walk",
+      "family": "new-04",
+      "split": "validation",
+      "seed": 630147267,
+      "scene_seed": 631147267,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.0301967725320737,
+        "y": -0.2228564392680772,
+        "yaw": -0.09988627410506767
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.5021815389802184,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.5021815389802184,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-04-turn",
+      "family": "new-04",
+      "split": "validation",
+      "seed": 630147267,
+      "scene_seed": 631147267,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.0301967725320737,
+        "y": -0.2228564392680772,
+        "yaw": -0.09988627410506767
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.5021815389802184,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.5021815389802184,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": -0.8819217644469513
+      }
+    },
+    {
+      "clip_id": "new-05-walk",
+      "family": "new-05",
+      "split": "validation",
+      "seed": 630131444,
+      "scene_seed": 631131444,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.1121937355122894,
+        "y": -0.20319519854612156,
+        "yaw": 0.16989930093964095
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.38544748784538285,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.38544748784538285,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-05-turn",
+      "family": "new-05",
+      "split": "validation",
+      "seed": 630131444,
+      "scene_seed": 631131444,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.1121937355122894,
+        "y": -0.20319519854612156,
+        "yaw": 0.16989930093964095
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.38544748784538285,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.38544748784538285,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.8715750205528275
+      }
+    },
+    {
+      "clip_id": "new-06-walk",
+      "family": "new-06",
+      "split": "validation",
+      "seed": 630181698,
+      "scene_seed": 631181698,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.054477961298299016,
+        "y": -0.20980030304480551,
+        "yaw": -0.009613737183708754
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4354338172961217,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4354338172961217,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-06-turn",
+      "family": "new-06",
+      "split": "validation",
+      "seed": 630181698,
+      "scene_seed": 631181698,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.054477961298299016,
+        "y": -0.20980030304480551,
+        "yaw": -0.009613737183708754
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4354338172961217,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4354338172961217,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": -0.8430242331506448
+      }
+    },
+    {
+      "clip_id": "new-07-walk",
+      "family": "new-07",
+      "split": "test",
+      "seed": 630145749,
+      "scene_seed": 631145749,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.035930657075168126,
+        "y": -0.25770255639068934,
+        "yaw": 0.0635488620237642
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4246267192481155,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4246267192481155,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-07-turn",
+      "family": "new-07",
+      "split": "test",
+      "seed": 630145749,
+      "scene_seed": 631145749,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.035930657075168126,
+        "y": -0.25770255639068934,
+        "yaw": 0.0635488620237642
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4246267192481155,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4246267192481155,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.731884996707312
+      }
+    },
+    {
+      "clip_id": "new-08-walk",
+      "family": "new-08",
+      "split": "test",
+      "seed": 630127513,
+      "scene_seed": 631127513,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.060728208307877396,
+        "y": 0.23480035409213101,
+        "yaw": 0.11666037652800215
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.518415587511929,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.518415587511929,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-08-turn",
+      "family": "new-08",
+      "split": "test",
+      "seed": 630127513,
+      "scene_seed": 631127513,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.060728208307877396,
+        "y": 0.23480035409213101,
+        "yaw": 0.11666037652800215
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.518415587511929,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.518415587511929,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": -0.7234202820893082
+      }
+    },
+    {
+      "clip_id": "new-09-walk",
+      "family": "new-09",
+      "split": "test",
+      "seed": 630117288,
+      "scene_seed": 631117288,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.25158864616334653,
+        "y": 0.2176205714203046,
+        "yaw": -0.10568217240140579
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.48525924131919684,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.48525924131919684,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-09-turn",
+      "family": "new-09",
+      "split": "test",
+      "seed": 630117288,
+      "scene_seed": 631117288,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.25158864616334653,
+        "y": 0.2176205714203046,
+        "yaw": -0.10568217240140579
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.48525924131919684,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.48525924131919684,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.874977343845283
+      }
+    },
+    {
+      "clip_id": "new-10-walk",
+      "family": "new-10",
+      "split": "test",
+      "seed": 630162063,
+      "scene_seed": 631162063,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.005432917528871706,
+        "y": -0.15892031276671795,
+        "yaw": 0.15443687449813753
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.3640402891845383,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.3640402891845383,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-10-turn",
+      "family": "new-10",
+      "split": "test",
+      "seed": 630162063,
+      "scene_seed": 631162063,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.005432917528871706,
+        "y": -0.15892031276671795,
+        "yaw": 0.15443687449813753
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.3640402891845383,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.3640402891845383,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": -0.9163570731095624
+      }
+    },
+    {
+      "clip_id": "new-11-walk",
+      "family": "new-11",
+      "split": "test",
+      "seed": 630172524,
+      "scene_seed": 631172524,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.21972264555568494,
+        "y": 0.26483653406488966,
+        "yaw": -0.0625999537903244
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.5020861629979289,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.5020861629979289,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-11-turn",
+      "family": "new-11",
+      "split": "test",
+      "seed": 630172524,
+      "scene_seed": 631172524,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.21972264555568494,
+        "y": 0.26483653406488966,
+        "yaw": -0.0625999537903244
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.5020861629979289,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.5020861629979289,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.7296180245548136
+      }
+    },
+    {
+      "clip_id": "new-12-walk",
+      "family": "new-12",
+      "split": "test",
+      "seed": 630177798,
+      "scene_seed": 631177798,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.002975535677285146,
+        "y": -0.02274040808861455,
+        "yaw": 0.11836769020714588
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.47401049961497144,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.47401049961497144,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-12-turn",
+      "family": "new-12",
+      "split": "test",
+      "seed": 630177798,
+      "scene_seed": 631177798,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.002975535677285146,
+        "y": -0.02274040808861455,
+        "yaw": 0.11836769020714588
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.47401049961497144,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.47401049961497144,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": -0.8124946436391586
+      }
+    },
+    {
+      "clip_id": "new-13-walk",
+      "family": "new-13",
+      "split": "test",
+      "seed": 630156839,
+      "scene_seed": 631156839,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.1480064209235878,
+        "y": -0.22824657663376974,
+        "yaw": 0.1888529406095461
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.42502933785124636,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.42502933785124636,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-13-turn",
+      "family": "new-13",
+      "split": "test",
+      "seed": 630156839,
+      "scene_seed": 631156839,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.1480064209235878,
+        "y": -0.22824657663376974,
+        "yaw": 0.1888529406095461
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.42502933785124636,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.42502933785124636,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.7279236091042135
+      }
+    },
+    {
+      "clip_id": "new-14-walk",
+      "family": "new-14",
+      "split": "test",
+      "seed": 630137472,
+      "scene_seed": 631137472,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.14289098897135488,
+        "y": -0.031951781273036606,
+        "yaw": -0.11487683067122463
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.428432662984788,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.428432662984788,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-14-turn",
+      "family": "new-14",
+      "split": "test",
+      "seed": 630137472,
+      "scene_seed": 631137472,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.14289098897135488,
+        "y": -0.031951781273036606,
+        "yaw": -0.11487683067122463
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.428432662984788,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.428432662984788,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": -0.7732467970383914
+      }
+    },
+    {
+      "clip_id": "new-15-walk",
+      "family": "new-15",
+      "split": "test",
+      "seed": 630101716,
+      "scene_seed": 631101716,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.11725777555876937,
+        "y": -0.010761836825906146,
+        "yaw": -0.16853384042557376
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4441710431177479,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4441710431177479,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-15-turn",
+      "family": "new-15",
+      "split": "test",
+      "seed": 630101716,
+      "scene_seed": 631101716,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.11725777555876937,
+        "y": -0.010761836825906146,
+        "yaw": -0.16853384042557376
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4441710431177479,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4441710431177479,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.7660371713535261
+      }
+    },
+    {
+      "clip_id": "new-16-walk",
+      "family": "new-16",
+      "split": "test",
+      "seed": 630144516,
+      "scene_seed": 631144516,
+      "surface": "flat",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.1624985208632181,
+        "y": -0.10985064142178697,
+        "yaw": -0.05788631701655142
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4820179603980358,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4820179603980358,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-16-turn",
+      "family": "new-16",
+      "split": "test",
+      "seed": 630144516,
+      "scene_seed": 631144516,
+      "surface": "flat",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.1624985208632181,
+        "y": -0.10985064142178697,
+        "yaw": -0.05788631701655142
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.4820179603980358,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.4820179603980358,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.58,
+        "apply_sim_s": 1.64,
+        "end_sim_s": 2.44,
+        "yaw_rad_s": -0.8859427667099454
+      }
+    },
+    {
+      "clip_id": "new-17-walk",
+      "family": "new-17",
+      "split": "test",
+      "seed": 630165121,
+      "scene_seed": 631165121,
+      "surface": "wave",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.011083404226581828,
+        "y": 0.23764307538897828,
+        "yaw": 0.050087765668643924
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.42980275989038647,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.42980275989038647,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-17-turn",
+      "family": "new-17",
+      "split": "test",
+      "seed": 630165121,
+      "scene_seed": 631165121,
+      "surface": "wave",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": -0.011083404226581828,
+        "y": 0.23764307538897828,
+        "yaw": 0.050087765668643924
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.42980275989038647,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.42980275989038647,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.62,
+        "apply_sim_s": 1.68,
+        "end_sim_s": 2.48,
+        "yaw_rad_s": 0.8795593262185678
+      }
+    },
+    {
+      "clip_id": "new-18-walk",
+      "family": "new-18",
+      "split": "test",
+      "seed": 630118599,
+      "scene_seed": 631118599,
+      "surface": "uneven",
+      "profile": "walk",
+      "branch": "walk",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.14048098053415486,
+        "y": 0.19042827246258492,
+        "yaw": -0.14371379385014757
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.38565061917644666,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.38565061917644666,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": 0.0
+      }
+    },
+    {
+      "clip_id": "new-18-turn",
+      "family": "new-18",
+      "split": "test",
+      "seed": 630118599,
+      "scene_seed": 631118599,
+      "surface": "uneven",
+      "profile": "turn",
+      "branch": "turn",
+      "heading_target": null,
+      "initial_pose": {
+        "x": 0.14048098053415486,
+        "y": 0.19042827246258492,
+        "yaw": -0.14371379385014757
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.74,
+          0.38565061917644666,
+          0,
+          0
+        ],
+        [
+          3.3,
+          0.38565061917644666,
+          0,
+          0
+        ],
+        [
+          4.3,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ]
+      ],
+      "packet": {
+        "plan_id": 0,
+        "issued_sim_s": 1.66,
+        "apply_sim_s": 1.72,
+        "end_sim_s": 2.52,
+        "yaw_rad_s": -0.7494336323814326
+      }
+    }
+  ]
+}

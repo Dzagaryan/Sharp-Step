@@ -1,0 +1,49 @@
+diff --git a/network/RsDepthNet.py b/network/RsDepthNet.py
+index f796d07..fbbd20a 100644
+--- a/network/RsDepthNet.py
++++ b/network/RsDepthNet.py
+@@ -19,7 +19,8 @@ from __future__ import absolute_import, division, print_function
+ import os
+ os.environ['TF_CPP_MIN_LOG_LEVEL'] = '1'
+ import tensorflow as tf
+-from keras.models import Input, Model
++from keras.layers import Input
++from keras.models import Model
+ from keras.layers import Conv2D, Conv2DTranspose, Activation
+ from keras.layers import BatchNormalization, UpSampling2D, Concatenate
+ 
+diff --git a/network/RsPoseNet.py b/network/RsPoseNet.py
+index 0a3061d..cac039d 100644
+--- a/network/RsPoseNet.py
++++ b/network/RsPoseNet.py
+@@ -19,7 +19,8 @@ from __future__ import absolute_import, division, print_function
+ import os
+ os.environ['TF_CPP_MIN_LOG_LEVEL'] = '1'
+ import tensorflow as tf
+-from keras.models import Input, Model
++from keras.layers import Input
++from keras.models import Model
+ from keras.layers import Conv2D, Conv2DTranspose, Activation, LSTM
+ from keras.layers import BatchNormalization, Concatenate, Reshape
+ import numpy as np
+diff --git a/network/helpers.py b/network/helpers.py
+index c0fcb2c..2191951 100644
+--- a/network/helpers.py
++++ b/network/helpers.py
+@@ -64,13 +64,13 @@ def baseNet(img_input, base='ResNet34'):
+     if base == 'ResNet34':
+         ResNet34, _ = Classifiers.get('resnet34')
+         features = ResNet34(input_shape=(rows, cols, 3),
+-                            weights='imagenet', include_top=False)(img_input)
++                            weights=None, include_top=False)(img_input)
+     elif base == 'ResNet50':
+         ResNet50, _ = Classifiers.get('resnet50')
+         features = ResNet50(input_shape=(rows, cols, 3),
+-                            weights='imagenet', include_top=False)(img_input)
++                            weights=None, include_top=False)(img_input)
+     elif base == 'VGG16':
+         vgg = VGG16(input_shape=(rows, cols, 3),
+-                    weights='imagenet', include_top=False)(img_input)
++                    weights=None, include_top=False)(img_input)
+         features = vgg.get_layer('block5_pool')
+     return features

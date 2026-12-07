@@ -1,0 +1,11 @@
+e3b0eb78b8074d6f9033e9104979be856c9cc642bf725243aed4a01247eacf5a  REGISTRATION.md
+fefdc5e23162484a008e383d3269aa1d8a00139cc20b58c920e0b4579a70104d  registered-utc.txt
+93e1ab44c7fc0494fa4e26d88a53d757758fd371bddfd23d289702e9234f9d2a  register.py
+f25e3b6c01a18bec764a5099eb8ada54dfc9f0558300ae5f29216910f164d7d1  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+a9589c05bea219bc16222ec02f5f47df603db237ee663953c14bd453287481b1  ../north-star-current-adc-dev-v1/tone.cpp
+ec45eddd2f858fd711fca43498f19b1116a5c2dcd8423c5602caa389270d9a67  ../north-star-current-adc-dev-v1/tone.so
+209c58a28c22339e940d0b2f18ecd4e5443b79d49ac5eee1060ffac057bef912  ../north-star-current-adc-dev-v1/EQUAL_ACCESS.md
+5a1943389888e5cbda838a7c1537bef7c7d2a13ca92b97003652f2a7f9eedc7b  ../north-star-current-adc-dev-v1/equal-registration.sha256
+2d56feb6509014ff2666a99031f4ff97fe370d73f97e62d22f11405e9532e42e  ../north-star-agc-native-dev-v1/registration.sha256
+1568e4f13f1f5c7ec01a9c572d5efa65a372c6cc25c7d85282b6cfc1b3ac86a3  ../north-star-photometric-gain-dev-v1/calibration.json

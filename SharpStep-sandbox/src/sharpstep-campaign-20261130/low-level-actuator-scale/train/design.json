@@ -1,0 +1,9856 @@
+{
+  "sample_hz": 200,
+  "control_hz": 50,
+  "warmup_s": 2,
+  "duration_s": 1.8,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "observer_transport_ms": 0,
+  "clips": [
+    {
+      "family": "train-001",
+      "clip_id": "train-001-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083001,
+      "initial_pose": {
+        "x": -0.08776,
+        "y": -0.04716,
+        "yaw": -0.21813
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46081,
+          0.02798,
+          -0.47175
+        ],
+        [
+          1.8,
+          0.46081,
+          0.02798,
+          -0.47175
+        ]
+      ]
+    },
+    {
+      "family": "train-001",
+      "clip_id": "train-001-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083001,
+      "initial_pose": {
+        "x": -0.08776,
+        "y": -0.04716,
+        "yaw": -0.21813
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46081,
+          0.02798,
+          -0.47175
+        ],
+        [
+          1.8,
+          0.46081,
+          0.02798,
+          -0.47175
+        ]
+      ]
+    },
+    {
+      "family": "train-002",
+      "clip_id": "train-002-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083002,
+      "initial_pose": {
+        "x": 0.06799,
+        "y": 0.05611,
+        "yaw": 0.10373
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45886,
+          -0.00482,
+          0.24074
+        ],
+        [
+          1.8,
+          0.45886,
+          -0.00482,
+          0.24074
+        ]
+      ]
+    },
+    {
+      "family": "train-002",
+      "clip_id": "train-002-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083002,
+      "initial_pose": {
+        "x": 0.06799,
+        "y": 0.05611,
+        "yaw": 0.10373
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45886,
+          -0.00482,
+          0.24074
+        ],
+        [
+          1.8,
+          0.45886,
+          -0.00482,
+          0.24074
+        ]
+      ]
+    },
+    {
+      "family": "train-003",
+      "clip_id": "train-003-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083003,
+      "initial_pose": {
+        "x": -0.12279,
+        "y": 0.05225,
+        "yaw": -0.02709
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47541,
+          -0.03418,
+          -0.16559
+        ],
+        [
+          1.8,
+          0.47541,
+          -0.03418,
+          -0.16559
+        ]
+      ]
+    },
+    {
+      "family": "train-003",
+      "clip_id": "train-003-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083003,
+      "initial_pose": {
+        "x": -0.12279,
+        "y": 0.05225,
+        "yaw": -0.02709
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47541,
+          -0.03418,
+          -0.16559
+        ],
+        [
+          1.8,
+          0.47541,
+          -0.03418,
+          -0.16559
+        ]
+      ]
+    },
+    {
+      "family": "train-004",
+      "clip_id": "train-004-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083004,
+      "initial_pose": {
+        "x": 0.09684,
+        "y": 0.12188,
+        "yaw": 0.06823
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3634,
+          -0.00679,
+          0.46892
+        ],
+        [
+          1.8,
+          0.3634,
+          -0.00679,
+          0.46892
+        ]
+      ]
+    },
+    {
+      "family": "train-004",
+      "clip_id": "train-004-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083004,
+      "initial_pose": {
+        "x": 0.09684,
+        "y": 0.12188,
+        "yaw": 0.06823
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3634,
+          -0.00679,
+          0.46892
+        ],
+        [
+          1.8,
+          0.3634,
+          -0.00679,
+          0.46892
+        ]
+      ]
+    },
+    {
+      "family": "train-005",
+      "clip_id": "train-005-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083005,
+      "initial_pose": {
+        "x": 0.06522,
+        "y": 0.07261,
+        "yaw": -0.12305
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51575,
+          0.04767,
+          0.20808
+        ],
+        [
+          1.8,
+          0.51575,
+          0.04767,
+          0.20808
+        ]
+      ]
+    },
+    {
+      "family": "train-005",
+      "clip_id": "train-005-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083005,
+      "initial_pose": {
+        "x": 0.06522,
+        "y": 0.07261,
+        "yaw": -0.12305
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51575,
+          0.04767,
+          0.20808
+        ],
+        [
+          1.8,
+          0.51575,
+          0.04767,
+          0.20808
+        ]
+      ]
+    },
+    {
+      "family": "train-006",
+      "clip_id": "train-006-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083006,
+      "initial_pose": {
+        "x": 0.13666,
+        "y": 0.06412,
+        "yaw": -0.09688
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46974,
+          -0.01354,
+          -0.01947
+        ],
+        [
+          1.8,
+          0.46974,
+          -0.01354,
+          -0.01947
+        ]
+      ]
+    },
+    {
+      "family": "train-006",
+      "clip_id": "train-006-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083006,
+      "initial_pose": {
+        "x": 0.13666,
+        "y": 0.06412,
+        "yaw": -0.09688
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46974,
+          -0.01354,
+          -0.01947
+        ],
+        [
+          1.8,
+          0.46974,
+          -0.01354,
+          -0.01947
+        ]
+      ]
+    },
+    {
+      "family": "train-007",
+      "clip_id": "train-007-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083007,
+      "initial_pose": {
+        "x": 0.0465,
+        "y": -0.14423,
+        "yaw": 0.08427
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24921,
+          0.05501,
+          0.1465
+        ],
+        [
+          1.8,
+          0.24921,
+          0.05501,
+          0.1465
+        ]
+      ]
+    },
+    {
+      "family": "train-007",
+      "clip_id": "train-007-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083007,
+      "initial_pose": {
+        "x": 0.0465,
+        "y": -0.14423,
+        "yaw": 0.08427
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24921,
+          0.05501,
+          0.1465
+        ],
+        [
+          1.8,
+          0.24921,
+          0.05501,
+          0.1465
+        ]
+      ]
+    },
+    {
+      "family": "train-008",
+      "clip_id": "train-008-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083008,
+      "initial_pose": {
+        "x": 0.06856,
+        "y": 0.03953,
+        "yaw": -0.01602
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32323,
+          0.03932,
+          -0.30468
+        ],
+        [
+          1.8,
+          0.32323,
+          0.03932,
+          -0.30468
+        ]
+      ]
+    },
+    {
+      "family": "train-008",
+      "clip_id": "train-008-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083008,
+      "initial_pose": {
+        "x": 0.06856,
+        "y": 0.03953,
+        "yaw": -0.01602
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32323,
+          0.03932,
+          -0.30468
+        ],
+        [
+          1.8,
+          0.32323,
+          0.03932,
+          -0.30468
+        ]
+      ]
+    },
+    {
+      "family": "train-009",
+      "clip_id": "train-009-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083009,
+      "initial_pose": {
+        "x": 0.07775,
+        "y": -0.01849,
+        "yaw": 0.20884
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29818,
+          -0.02491,
+          0.19535
+        ],
+        [
+          1.8,
+          0.29818,
+          -0.02491,
+          0.19535
+        ]
+      ]
+    },
+    {
+      "family": "train-009",
+      "clip_id": "train-009-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083009,
+      "initial_pose": {
+        "x": 0.07775,
+        "y": -0.01849,
+        "yaw": 0.20884
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29818,
+          -0.02491,
+          0.19535
+        ],
+        [
+          1.8,
+          0.29818,
+          -0.02491,
+          0.19535
+        ]
+      ]
+    },
+    {
+      "family": "train-010",
+      "clip_id": "train-010-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083010,
+      "initial_pose": {
+        "x": -0.12017,
+        "y": 0.04715,
+        "yaw": -0.15863
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48892,
+          -0.00433,
+          0.4502
+        ],
+        [
+          1.8,
+          0.48892,
+          -0.00433,
+          0.4502
+        ]
+      ]
+    },
+    {
+      "family": "train-010",
+      "clip_id": "train-010-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083010,
+      "initial_pose": {
+        "x": -0.12017,
+        "y": 0.04715,
+        "yaw": -0.15863
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48892,
+          -0.00433,
+          0.4502
+        ],
+        [
+          1.8,
+          0.48892,
+          -0.00433,
+          0.4502
+        ]
+      ]
+    },
+    {
+      "family": "train-011",
+      "clip_id": "train-011-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083011,
+      "initial_pose": {
+        "x": 0.02056,
+        "y": -0.02268,
+        "yaw": -0.2011
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29757,
+          -0.07604,
+          0.06955
+        ],
+        [
+          1.8,
+          0.29757,
+          -0.07604,
+          0.06955
+        ]
+      ]
+    },
+    {
+      "family": "train-011",
+      "clip_id": "train-011-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083011,
+      "initial_pose": {
+        "x": 0.02056,
+        "y": -0.02268,
+        "yaw": -0.2011
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29757,
+          -0.07604,
+          0.06955
+        ],
+        [
+          1.8,
+          0.29757,
+          -0.07604,
+          0.06955
+        ]
+      ]
+    },
+    {
+      "family": "train-012",
+      "clip_id": "train-012-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083012,
+      "initial_pose": {
+        "x": 0.11661,
+        "y": 0.07214,
+        "yaw": -0.19905
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50202,
+          0.00212,
+          0.16982
+        ],
+        [
+          1.8,
+          0.50202,
+          0.00212,
+          0.16982
+        ]
+      ]
+    },
+    {
+      "family": "train-012",
+      "clip_id": "train-012-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083012,
+      "initial_pose": {
+        "x": 0.11661,
+        "y": 0.07214,
+        "yaw": -0.19905
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50202,
+          0.00212,
+          0.16982
+        ],
+        [
+          1.8,
+          0.50202,
+          0.00212,
+          0.16982
+        ]
+      ]
+    },
+    {
+      "family": "train-013",
+      "clip_id": "train-013-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083013,
+      "initial_pose": {
+        "x": 0.12509,
+        "y": -0.08042,
+        "yaw": -0.09445
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2656,
+          0.0034,
+          -0.35666
+        ],
+        [
+          1.8,
+          0.2656,
+          0.0034,
+          -0.35666
+        ]
+      ]
+    },
+    {
+      "family": "train-013",
+      "clip_id": "train-013-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083013,
+      "initial_pose": {
+        "x": 0.12509,
+        "y": -0.08042,
+        "yaw": -0.09445
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2656,
+          0.0034,
+          -0.35666
+        ],
+        [
+          1.8,
+          0.2656,
+          0.0034,
+          -0.35666
+        ]
+      ]
+    },
+    {
+      "family": "train-014",
+      "clip_id": "train-014-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083014,
+      "initial_pose": {
+        "x": -0.12437,
+        "y": 0.06401,
+        "yaw": -0.04757
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53531,
+          0.06235,
+          0.27899
+        ],
+        [
+          1.8,
+          0.53531,
+          0.06235,
+          0.27899
+        ]
+      ]
+    },
+    {
+      "family": "train-014",
+      "clip_id": "train-014-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083014,
+      "initial_pose": {
+        "x": -0.12437,
+        "y": 0.06401,
+        "yaw": -0.04757
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53531,
+          0.06235,
+          0.27899
+        ],
+        [
+          1.8,
+          0.53531,
+          0.06235,
+          0.27899
+        ]
+      ]
+    },
+    {
+      "family": "train-015",
+      "clip_id": "train-015-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083015,
+      "initial_pose": {
+        "x": -0.02256,
+        "y": 0.13838,
+        "yaw": -0.13898
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3933,
+          0.07521,
+          -0.07945
+        ],
+        [
+          1.8,
+          0.3933,
+          0.07521,
+          -0.07945
+        ]
+      ]
+    },
+    {
+      "family": "train-015",
+      "clip_id": "train-015-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083015,
+      "initial_pose": {
+        "x": -0.02256,
+        "y": 0.13838,
+        "yaw": -0.13898
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3933,
+          0.07521,
+          -0.07945
+        ],
+        [
+          1.8,
+          0.3933,
+          0.07521,
+          -0.07945
+        ]
+      ]
+    },
+    {
+      "family": "train-016",
+      "clip_id": "train-016-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083016,
+      "initial_pose": {
+        "x": -0.07396,
+        "y": -0.06281,
+        "yaw": -0.05354
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36514,
+          -0.06241,
+          -0.33531
+        ],
+        [
+          1.8,
+          0.36514,
+          -0.06241,
+          -0.33531
+        ]
+      ]
+    },
+    {
+      "family": "train-016",
+      "clip_id": "train-016-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083016,
+      "initial_pose": {
+        "x": -0.07396,
+        "y": -0.06281,
+        "yaw": -0.05354
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36514,
+          -0.06241,
+          -0.33531
+        ],
+        [
+          1.8,
+          0.36514,
+          -0.06241,
+          -0.33531
+        ]
+      ]
+    },
+    {
+      "family": "train-017",
+      "clip_id": "train-017-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083017,
+      "initial_pose": {
+        "x": 0.11888,
+        "y": -0.03389,
+        "yaw": -0.12248
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24106,
+          0.0525,
+          0.0563
+        ],
+        [
+          1.8,
+          0.24106,
+          0.0525,
+          0.0563
+        ]
+      ]
+    },
+    {
+      "family": "train-017",
+      "clip_id": "train-017-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083017,
+      "initial_pose": {
+        "x": 0.11888,
+        "y": -0.03389,
+        "yaw": -0.12248
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24106,
+          0.0525,
+          0.0563
+        ],
+        [
+          1.8,
+          0.24106,
+          0.0525,
+          0.0563
+        ]
+      ]
+    },
+    {
+      "family": "train-018",
+      "clip_id": "train-018-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083018,
+      "initial_pose": {
+        "x": -0.14891,
+        "y": 0.03573,
+        "yaw": 0.17616
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39973,
+          0.01007,
+          -0.42306
+        ],
+        [
+          1.8,
+          0.39973,
+          0.01007,
+          -0.42306
+        ]
+      ]
+    },
+    {
+      "family": "train-018",
+      "clip_id": "train-018-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083018,
+      "initial_pose": {
+        "x": -0.14891,
+        "y": 0.03573,
+        "yaw": 0.17616
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39973,
+          0.01007,
+          -0.42306
+        ],
+        [
+          1.8,
+          0.39973,
+          0.01007,
+          -0.42306
+        ]
+      ]
+    },
+    {
+      "family": "train-019",
+      "clip_id": "train-019-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083019,
+      "initial_pose": {
+        "x": 0.14775,
+        "y": 0.0068,
+        "yaw": 0.04165
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24576,
+          0.00188,
+          0.18136
+        ],
+        [
+          1.8,
+          0.24576,
+          0.00188,
+          0.18136
+        ]
+      ]
+    },
+    {
+      "family": "train-019",
+      "clip_id": "train-019-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083019,
+      "initial_pose": {
+        "x": 0.14775,
+        "y": 0.0068,
+        "yaw": 0.04165
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24576,
+          0.00188,
+          0.18136
+        ],
+        [
+          1.8,
+          0.24576,
+          0.00188,
+          0.18136
+        ]
+      ]
+    },
+    {
+      "family": "train-020",
+      "clip_id": "train-020-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083020,
+      "initial_pose": {
+        "x": 0.07869,
+        "y": 0.03204,
+        "yaw": 0.04116
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46617,
+          -0.01165,
+          -0.23672
+        ],
+        [
+          1.8,
+          0.46617,
+          -0.01165,
+          -0.23672
+        ]
+      ]
+    },
+    {
+      "family": "train-020",
+      "clip_id": "train-020-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083020,
+      "initial_pose": {
+        "x": 0.07869,
+        "y": 0.03204,
+        "yaw": 0.04116
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46617,
+          -0.01165,
+          -0.23672
+        ],
+        [
+          1.8,
+          0.46617,
+          -0.01165,
+          -0.23672
+        ]
+      ]
+    },
+    {
+      "family": "train-021",
+      "clip_id": "train-021-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083021,
+      "initial_pose": {
+        "x": 0.00072,
+        "y": -0.00613,
+        "yaw": 0.20628
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38806,
+          -0.09925,
+          0.23544
+        ],
+        [
+          1.8,
+          0.38806,
+          -0.09925,
+          0.23544
+        ]
+      ]
+    },
+    {
+      "family": "train-021",
+      "clip_id": "train-021-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083021,
+      "initial_pose": {
+        "x": 0.00072,
+        "y": -0.00613,
+        "yaw": 0.20628
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38806,
+          -0.09925,
+          0.23544
+        ],
+        [
+          1.8,
+          0.38806,
+          -0.09925,
+          0.23544
+        ]
+      ]
+    },
+    {
+      "family": "train-022",
+      "clip_id": "train-022-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083022,
+      "initial_pose": {
+        "x": -0.03211,
+        "y": 0.02017,
+        "yaw": -0.06696
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46958,
+          0.02507,
+          0.35128
+        ],
+        [
+          1.8,
+          0.46958,
+          0.02507,
+          0.35128
+        ]
+      ]
+    },
+    {
+      "family": "train-022",
+      "clip_id": "train-022-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083022,
+      "initial_pose": {
+        "x": -0.03211,
+        "y": 0.02017,
+        "yaw": -0.06696
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46958,
+          0.02507,
+          0.35128
+        ],
+        [
+          1.8,
+          0.46958,
+          0.02507,
+          0.35128
+        ]
+      ]
+    },
+    {
+      "family": "train-023",
+      "clip_id": "train-023-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083023,
+      "initial_pose": {
+        "x": -0.11825,
+        "y": 0.14581,
+        "yaw": 0.14268
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40941,
+          -0.00833,
+          -0.37385
+        ],
+        [
+          1.8,
+          0.40941,
+          -0.00833,
+          -0.37385
+        ]
+      ]
+    },
+    {
+      "family": "train-023",
+      "clip_id": "train-023-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083023,
+      "initial_pose": {
+        "x": -0.11825,
+        "y": 0.14581,
+        "yaw": 0.14268
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40941,
+          -0.00833,
+          -0.37385
+        ],
+        [
+          1.8,
+          0.40941,
+          -0.00833,
+          -0.37385
+        ]
+      ]
+    },
+    {
+      "family": "train-024",
+      "clip_id": "train-024-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083024,
+      "initial_pose": {
+        "x": -0.05134,
+        "y": 0.06692,
+        "yaw": -0.10661
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22294,
+          -0.06223,
+          -0.07069
+        ],
+        [
+          1.8,
+          0.22294,
+          -0.06223,
+          -0.07069
+        ]
+      ]
+    },
+    {
+      "family": "train-024",
+      "clip_id": "train-024-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083024,
+      "initial_pose": {
+        "x": -0.05134,
+        "y": 0.06692,
+        "yaw": -0.10661
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22294,
+          -0.06223,
+          -0.07069
+        ],
+        [
+          1.8,
+          0.22294,
+          -0.06223,
+          -0.07069
+        ]
+      ]
+    },
+    {
+      "family": "train-025",
+      "clip_id": "train-025-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083025,
+      "initial_pose": {
+        "x": 0.02088,
+        "y": 0.14994,
+        "yaw": 0.14664
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34546,
+          0.09278,
+          -0.43288
+        ],
+        [
+          1.8,
+          0.34546,
+          0.09278,
+          -0.43288
+        ]
+      ]
+    },
+    {
+      "family": "train-025",
+      "clip_id": "train-025-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083025,
+      "initial_pose": {
+        "x": 0.02088,
+        "y": 0.14994,
+        "yaw": 0.14664
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34546,
+          0.09278,
+          -0.43288
+        ],
+        [
+          1.8,
+          0.34546,
+          0.09278,
+          -0.43288
+        ]
+      ]
+    },
+    {
+      "family": "train-026",
+      "clip_id": "train-026-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083026,
+      "initial_pose": {
+        "x": 0.07629,
+        "y": 0.02483,
+        "yaw": 0.04594
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42515,
+          -0.05211,
+          -0.28256
+        ],
+        [
+          1.8,
+          0.42515,
+          -0.05211,
+          -0.28256
+        ]
+      ]
+    },
+    {
+      "family": "train-026",
+      "clip_id": "train-026-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083026,
+      "initial_pose": {
+        "x": 0.07629,
+        "y": 0.02483,
+        "yaw": 0.04594
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42515,
+          -0.05211,
+          -0.28256
+        ],
+        [
+          1.8,
+          0.42515,
+          -0.05211,
+          -0.28256
+        ]
+      ]
+    },
+    {
+      "family": "train-027",
+      "clip_id": "train-027-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083027,
+      "initial_pose": {
+        "x": -0.10366,
+        "y": -0.08785,
+        "yaw": -0.20105
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25671,
+          -0.0418,
+          0.46424
+        ],
+        [
+          1.8,
+          0.25671,
+          -0.0418,
+          0.46424
+        ]
+      ]
+    },
+    {
+      "family": "train-027",
+      "clip_id": "train-027-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083027,
+      "initial_pose": {
+        "x": -0.10366,
+        "y": -0.08785,
+        "yaw": -0.20105
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25671,
+          -0.0418,
+          0.46424
+        ],
+        [
+          1.8,
+          0.25671,
+          -0.0418,
+          0.46424
+        ]
+      ]
+    },
+    {
+      "family": "train-028",
+      "clip_id": "train-028-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083028,
+      "initial_pose": {
+        "x": -0.09261,
+        "y": -0.02334,
+        "yaw": 0.03313
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51654,
+          0.07737,
+          -0.22142
+        ],
+        [
+          1.8,
+          0.51654,
+          0.07737,
+          -0.22142
+        ]
+      ]
+    },
+    {
+      "family": "train-028",
+      "clip_id": "train-028-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083028,
+      "initial_pose": {
+        "x": -0.09261,
+        "y": -0.02334,
+        "yaw": 0.03313
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51654,
+          0.07737,
+          -0.22142
+        ],
+        [
+          1.8,
+          0.51654,
+          0.07737,
+          -0.22142
+        ]
+      ]
+    },
+    {
+      "family": "train-029",
+      "clip_id": "train-029-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083029,
+      "initial_pose": {
+        "x": -0.02936,
+        "y": -0.11786,
+        "yaw": -0.17831
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32834,
+          -0.04542,
+          0.12873
+        ],
+        [
+          1.8,
+          0.32834,
+          -0.04542,
+          0.12873
+        ]
+      ]
+    },
+    {
+      "family": "train-029",
+      "clip_id": "train-029-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083029,
+      "initial_pose": {
+        "x": -0.02936,
+        "y": -0.11786,
+        "yaw": -0.17831
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32834,
+          -0.04542,
+          0.12873
+        ],
+        [
+          1.8,
+          0.32834,
+          -0.04542,
+          0.12873
+        ]
+      ]
+    },
+    {
+      "family": "train-030",
+      "clip_id": "train-030-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083030,
+      "initial_pose": {
+        "x": 0.00849,
+        "y": -0.1443,
+        "yaw": -0.21819
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49519,
+          -0.00616,
+          0.41079
+        ],
+        [
+          1.8,
+          0.49519,
+          -0.00616,
+          0.41079
+        ]
+      ]
+    },
+    {
+      "family": "train-030",
+      "clip_id": "train-030-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083030,
+      "initial_pose": {
+        "x": 0.00849,
+        "y": -0.1443,
+        "yaw": -0.21819
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49519,
+          -0.00616,
+          0.41079
+        ],
+        [
+          1.8,
+          0.49519,
+          -0.00616,
+          0.41079
+        ]
+      ]
+    },
+    {
+      "family": "train-031",
+      "clip_id": "train-031-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083031,
+      "initial_pose": {
+        "x": 0.09547,
+        "y": 0.05735,
+        "yaw": 0.21595
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4937,
+          -0.02445,
+          -0.15556
+        ],
+        [
+          1.8,
+          0.4937,
+          -0.02445,
+          -0.15556
+        ]
+      ]
+    },
+    {
+      "family": "train-031",
+      "clip_id": "train-031-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083031,
+      "initial_pose": {
+        "x": 0.09547,
+        "y": 0.05735,
+        "yaw": 0.21595
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4937,
+          -0.02445,
+          -0.15556
+        ],
+        [
+          1.8,
+          0.4937,
+          -0.02445,
+          -0.15556
+        ]
+      ]
+    },
+    {
+      "family": "train-032",
+      "clip_id": "train-032-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083032,
+      "initial_pose": {
+        "x": -0.01994,
+        "y": -0.03351,
+        "yaw": 0.17652
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47774,
+          0.03489,
+          -0.32081
+        ],
+        [
+          1.8,
+          0.47774,
+          0.03489,
+          -0.32081
+        ]
+      ]
+    },
+    {
+      "family": "train-032",
+      "clip_id": "train-032-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083032,
+      "initial_pose": {
+        "x": -0.01994,
+        "y": -0.03351,
+        "yaw": 0.17652
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47774,
+          0.03489,
+          -0.32081
+        ],
+        [
+          1.8,
+          0.47774,
+          0.03489,
+          -0.32081
+        ]
+      ]
+    },
+    {
+      "family": "train-033",
+      "clip_id": "train-033-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083033,
+      "initial_pose": {
+        "x": -0.11628,
+        "y": -0.02332,
+        "yaw": 0.14018
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26973,
+          -0.06269,
+          -0.14721
+        ],
+        [
+          1.8,
+          0.26973,
+          -0.06269,
+          -0.14721
+        ]
+      ]
+    },
+    {
+      "family": "train-033",
+      "clip_id": "train-033-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083033,
+      "initial_pose": {
+        "x": -0.11628,
+        "y": -0.02332,
+        "yaw": 0.14018
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26973,
+          -0.06269,
+          -0.14721
+        ],
+        [
+          1.8,
+          0.26973,
+          -0.06269,
+          -0.14721
+        ]
+      ]
+    },
+    {
+      "family": "train-034",
+      "clip_id": "train-034-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083034,
+      "initial_pose": {
+        "x": 0.12364,
+        "y": 0.13171,
+        "yaw": -0.09497
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54716,
+          0.08483,
+          -0.14994
+        ],
+        [
+          1.8,
+          0.54716,
+          0.08483,
+          -0.14994
+        ]
+      ]
+    },
+    {
+      "family": "train-034",
+      "clip_id": "train-034-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083034,
+      "initial_pose": {
+        "x": 0.12364,
+        "y": 0.13171,
+        "yaw": -0.09497
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54716,
+          0.08483,
+          -0.14994
+        ],
+        [
+          1.8,
+          0.54716,
+          0.08483,
+          -0.14994
+        ]
+      ]
+    },
+    {
+      "family": "train-035",
+      "clip_id": "train-035-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083035,
+      "initial_pose": {
+        "x": 0.10157,
+        "y": -0.0022,
+        "yaw": 0.04544
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2705,
+          0.04102,
+          -0.27348
+        ],
+        [
+          1.8,
+          0.2705,
+          0.04102,
+          -0.27348
+        ]
+      ]
+    },
+    {
+      "family": "train-035",
+      "clip_id": "train-035-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083035,
+      "initial_pose": {
+        "x": 0.10157,
+        "y": -0.0022,
+        "yaw": 0.04544
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2705,
+          0.04102,
+          -0.27348
+        ],
+        [
+          1.8,
+          0.2705,
+          0.04102,
+          -0.27348
+        ]
+      ]
+    },
+    {
+      "family": "train-036",
+      "clip_id": "train-036-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083036,
+      "initial_pose": {
+        "x": -0.11394,
+        "y": -0.09934,
+        "yaw": -0.02965
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34908,
+          -0.08536,
+          -0.20409
+        ],
+        [
+          1.8,
+          0.34908,
+          -0.08536,
+          -0.20409
+        ]
+      ]
+    },
+    {
+      "family": "train-036",
+      "clip_id": "train-036-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083036,
+      "initial_pose": {
+        "x": -0.11394,
+        "y": -0.09934,
+        "yaw": -0.02965
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34908,
+          -0.08536,
+          -0.20409
+        ],
+        [
+          1.8,
+          0.34908,
+          -0.08536,
+          -0.20409
+        ]
+      ]
+    },
+    {
+      "family": "train-037",
+      "clip_id": "train-037-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083037,
+      "initial_pose": {
+        "x": -0.1346,
+        "y": -0.00146,
+        "yaw": -0.16862
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34173,
+          0.03471,
+          -0.31124
+        ],
+        [
+          1.8,
+          0.34173,
+          0.03471,
+          -0.31124
+        ]
+      ]
+    },
+    {
+      "family": "train-037",
+      "clip_id": "train-037-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083037,
+      "initial_pose": {
+        "x": -0.1346,
+        "y": -0.00146,
+        "yaw": -0.16862
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34173,
+          0.03471,
+          -0.31124
+        ],
+        [
+          1.8,
+          0.34173,
+          0.03471,
+          -0.31124
+        ]
+      ]
+    },
+    {
+      "family": "train-038",
+      "clip_id": "train-038-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083038,
+      "initial_pose": {
+        "x": 0.08404,
+        "y": 0.03084,
+        "yaw": 0.1589
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27773,
+          -0.07396,
+          0.22999
+        ],
+        [
+          1.8,
+          0.27773,
+          -0.07396,
+          0.22999
+        ]
+      ]
+    },
+    {
+      "family": "train-038",
+      "clip_id": "train-038-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083038,
+      "initial_pose": {
+        "x": 0.08404,
+        "y": 0.03084,
+        "yaw": 0.1589
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27773,
+          -0.07396,
+          0.22999
+        ],
+        [
+          1.8,
+          0.27773,
+          -0.07396,
+          0.22999
+        ]
+      ]
+    },
+    {
+      "family": "train-039",
+      "clip_id": "train-039-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083039,
+      "initial_pose": {
+        "x": 0.09511,
+        "y": -0.13198,
+        "yaw": -0.17085
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32413,
+          0.03487,
+          -0.38684
+        ],
+        [
+          1.8,
+          0.32413,
+          0.03487,
+          -0.38684
+        ]
+      ]
+    },
+    {
+      "family": "train-039",
+      "clip_id": "train-039-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083039,
+      "initial_pose": {
+        "x": 0.09511,
+        "y": -0.13198,
+        "yaw": -0.17085
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32413,
+          0.03487,
+          -0.38684
+        ],
+        [
+          1.8,
+          0.32413,
+          0.03487,
+          -0.38684
+        ]
+      ]
+    },
+    {
+      "family": "train-040",
+      "clip_id": "train-040-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083040,
+      "initial_pose": {
+        "x": 0.07556,
+        "y": 0.02669,
+        "yaw": 0.02985
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4683,
+          0.02908,
+          0.07879
+        ],
+        [
+          1.8,
+          0.4683,
+          0.02908,
+          0.07879
+        ]
+      ]
+    },
+    {
+      "family": "train-040",
+      "clip_id": "train-040-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083040,
+      "initial_pose": {
+        "x": 0.07556,
+        "y": 0.02669,
+        "yaw": 0.02985
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4683,
+          0.02908,
+          0.07879
+        ],
+        [
+          1.8,
+          0.4683,
+          0.02908,
+          0.07879
+        ]
+      ]
+    },
+    {
+      "family": "train-041",
+      "clip_id": "train-041-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083041,
+      "initial_pose": {
+        "x": 0.10375,
+        "y": 0.10285,
+        "yaw": -0.14658
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42354,
+          -0.05462,
+          0.24083
+        ],
+        [
+          1.8,
+          0.42354,
+          -0.05462,
+          0.24083
+        ]
+      ]
+    },
+    {
+      "family": "train-041",
+      "clip_id": "train-041-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083041,
+      "initial_pose": {
+        "x": 0.10375,
+        "y": 0.10285,
+        "yaw": -0.14658
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42354,
+          -0.05462,
+          0.24083
+        ],
+        [
+          1.8,
+          0.42354,
+          -0.05462,
+          0.24083
+        ]
+      ]
+    },
+    {
+      "family": "train-042",
+      "clip_id": "train-042-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083042,
+      "initial_pose": {
+        "x": -0.05278,
+        "y": -0.13263,
+        "yaw": -0.09738
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47945,
+          -0.10112,
+          -0.18537
+        ],
+        [
+          1.8,
+          0.47945,
+          -0.10112,
+          -0.18537
+        ]
+      ]
+    },
+    {
+      "family": "train-042",
+      "clip_id": "train-042-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083042,
+      "initial_pose": {
+        "x": -0.05278,
+        "y": -0.13263,
+        "yaw": -0.09738
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47945,
+          -0.10112,
+          -0.18537
+        ],
+        [
+          1.8,
+          0.47945,
+          -0.10112,
+          -0.18537
+        ]
+      ]
+    },
+    {
+      "family": "train-043",
+      "clip_id": "train-043-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083043,
+      "initial_pose": {
+        "x": -0.12066,
+        "y": -0.13185,
+        "yaw": 0.14007
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53025,
+          -0.04585,
+          -0.31412
+        ],
+        [
+          1.8,
+          0.53025,
+          -0.04585,
+          -0.31412
+        ]
+      ]
+    },
+    {
+      "family": "train-043",
+      "clip_id": "train-043-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083043,
+      "initial_pose": {
+        "x": -0.12066,
+        "y": -0.13185,
+        "yaw": 0.14007
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53025,
+          -0.04585,
+          -0.31412
+        ],
+        [
+          1.8,
+          0.53025,
+          -0.04585,
+          -0.31412
+        ]
+      ]
+    },
+    {
+      "family": "train-044",
+      "clip_id": "train-044-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083044,
+      "initial_pose": {
+        "x": 0.1316,
+        "y": -0.00298,
+        "yaw": -0.16601
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22879,
+          -0.07962,
+          -0.04698
+        ],
+        [
+          1.8,
+          0.22879,
+          -0.07962,
+          -0.04698
+        ]
+      ]
+    },
+    {
+      "family": "train-044",
+      "clip_id": "train-044-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083044,
+      "initial_pose": {
+        "x": 0.1316,
+        "y": -0.00298,
+        "yaw": -0.16601
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22879,
+          -0.07962,
+          -0.04698
+        ],
+        [
+          1.8,
+          0.22879,
+          -0.07962,
+          -0.04698
+        ]
+      ]
+    },
+    {
+      "family": "train-045",
+      "clip_id": "train-045-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083045,
+      "initial_pose": {
+        "x": 0.06117,
+        "y": -0.08862,
+        "yaw": -0.17068
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4238,
+          0.1094,
+          0.21376
+        ],
+        [
+          1.8,
+          0.4238,
+          0.1094,
+          0.21376
+        ]
+      ]
+    },
+    {
+      "family": "train-045",
+      "clip_id": "train-045-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083045,
+      "initial_pose": {
+        "x": 0.06117,
+        "y": -0.08862,
+        "yaw": -0.17068
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4238,
+          0.1094,
+          0.21376
+        ],
+        [
+          1.8,
+          0.4238,
+          0.1094,
+          0.21376
+        ]
+      ]
+    },
+    {
+      "family": "train-046",
+      "clip_id": "train-046-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083046,
+      "initial_pose": {
+        "x": 0.01731,
+        "y": -0.00063,
+        "yaw": -0.00065
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34266,
+          0.05184,
+          0.15681
+        ],
+        [
+          1.8,
+          0.34266,
+          0.05184,
+          0.15681
+        ]
+      ]
+    },
+    {
+      "family": "train-046",
+      "clip_id": "train-046-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083046,
+      "initial_pose": {
+        "x": 0.01731,
+        "y": -0.00063,
+        "yaw": -0.00065
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34266,
+          0.05184,
+          0.15681
+        ],
+        [
+          1.8,
+          0.34266,
+          0.05184,
+          0.15681
+        ]
+      ]
+    },
+    {
+      "family": "train-047",
+      "clip_id": "train-047-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083047,
+      "initial_pose": {
+        "x": 0.05142,
+        "y": -0.07796,
+        "yaw": 0.04884
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45888,
+          0.06261,
+          -0.3193
+        ],
+        [
+          1.8,
+          0.45888,
+          0.06261,
+          -0.3193
+        ]
+      ]
+    },
+    {
+      "family": "train-047",
+      "clip_id": "train-047-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083047,
+      "initial_pose": {
+        "x": 0.05142,
+        "y": -0.07796,
+        "yaw": 0.04884
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45888,
+          0.06261,
+          -0.3193
+        ],
+        [
+          1.8,
+          0.45888,
+          0.06261,
+          -0.3193
+        ]
+      ]
+    },
+    {
+      "family": "train-048",
+      "clip_id": "train-048-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083048,
+      "initial_pose": {
+        "x": -0.03477,
+        "y": -0.00582,
+        "yaw": -0.0727
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53031,
+          0.0809,
+          -0.17352
+        ],
+        [
+          1.8,
+          0.53031,
+          0.0809,
+          -0.17352
+        ]
+      ]
+    },
+    {
+      "family": "train-048",
+      "clip_id": "train-048-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083048,
+      "initial_pose": {
+        "x": -0.03477,
+        "y": -0.00582,
+        "yaw": -0.0727
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53031,
+          0.0809,
+          -0.17352
+        ],
+        [
+          1.8,
+          0.53031,
+          0.0809,
+          -0.17352
+        ]
+      ]
+    },
+    {
+      "family": "train-049",
+      "clip_id": "train-049-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083049,
+      "initial_pose": {
+        "x": 0.03363,
+        "y": 0.04103,
+        "yaw": -0.10061
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26771,
+          -0.08904,
+          0.18224
+        ],
+        [
+          1.8,
+          0.26771,
+          -0.08904,
+          0.18224
+        ]
+      ]
+    },
+    {
+      "family": "train-049",
+      "clip_id": "train-049-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083049,
+      "initial_pose": {
+        "x": 0.03363,
+        "y": 0.04103,
+        "yaw": -0.10061
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26771,
+          -0.08904,
+          0.18224
+        ],
+        [
+          1.8,
+          0.26771,
+          -0.08904,
+          0.18224
+        ]
+      ]
+    },
+    {
+      "family": "train-050",
+      "clip_id": "train-050-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083050,
+      "initial_pose": {
+        "x": 0.11104,
+        "y": 0.11357,
+        "yaw": 0.05338
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.43765,
+          -0.03523,
+          -0.08623
+        ],
+        [
+          1.8,
+          0.43765,
+          -0.03523,
+          -0.08623
+        ]
+      ]
+    },
+    {
+      "family": "train-050",
+      "clip_id": "train-050-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083050,
+      "initial_pose": {
+        "x": 0.11104,
+        "y": 0.11357,
+        "yaw": 0.05338
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.43765,
+          -0.03523,
+          -0.08623
+        ],
+        [
+          1.8,
+          0.43765,
+          -0.03523,
+          -0.08623
+        ]
+      ]
+    },
+    {
+      "family": "train-051",
+      "clip_id": "train-051-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083051,
+      "initial_pose": {
+        "x": 0.07061,
+        "y": 0.12618,
+        "yaw": -0.03145
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53714,
+          0.06594,
+          -0.42379
+        ],
+        [
+          1.8,
+          0.53714,
+          0.06594,
+          -0.42379
+        ]
+      ]
+    },
+    {
+      "family": "train-051",
+      "clip_id": "train-051-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083051,
+      "initial_pose": {
+        "x": 0.07061,
+        "y": 0.12618,
+        "yaw": -0.03145
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53714,
+          0.06594,
+          -0.42379
+        ],
+        [
+          1.8,
+          0.53714,
+          0.06594,
+          -0.42379
+        ]
+      ]
+    },
+    {
+      "family": "train-052",
+      "clip_id": "train-052-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083052,
+      "initial_pose": {
+        "x": 0.01508,
+        "y": -0.02533,
+        "yaw": 0.13388
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34298,
+          0.02094,
+          0.40961
+        ],
+        [
+          1.8,
+          0.34298,
+          0.02094,
+          0.40961
+        ]
+      ]
+    },
+    {
+      "family": "train-052",
+      "clip_id": "train-052-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083052,
+      "initial_pose": {
+        "x": 0.01508,
+        "y": -0.02533,
+        "yaw": 0.13388
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34298,
+          0.02094,
+          0.40961
+        ],
+        [
+          1.8,
+          0.34298,
+          0.02094,
+          0.40961
+        ]
+      ]
+    },
+    {
+      "family": "train-053",
+      "clip_id": "train-053-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083053,
+      "initial_pose": {
+        "x": 0.01509,
+        "y": -0.11499,
+        "yaw": -0.02512
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25892,
+          -0.06051,
+          0.26134
+        ],
+        [
+          1.8,
+          0.25892,
+          -0.06051,
+          0.26134
+        ]
+      ]
+    },
+    {
+      "family": "train-053",
+      "clip_id": "train-053-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083053,
+      "initial_pose": {
+        "x": 0.01509,
+        "y": -0.11499,
+        "yaw": -0.02512
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25892,
+          -0.06051,
+          0.26134
+        ],
+        [
+          1.8,
+          0.25892,
+          -0.06051,
+          0.26134
+        ]
+      ]
+    },
+    {
+      "family": "train-054",
+      "clip_id": "train-054-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083054,
+      "initial_pose": {
+        "x": 0.05262,
+        "y": -0.14399,
+        "yaw": 0.19046
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2591,
+          0.02406,
+          0.07701
+        ],
+        [
+          1.8,
+          0.2591,
+          0.02406,
+          0.07701
+        ]
+      ]
+    },
+    {
+      "family": "train-054",
+      "clip_id": "train-054-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083054,
+      "initial_pose": {
+        "x": 0.05262,
+        "y": -0.14399,
+        "yaw": 0.19046
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2591,
+          0.02406,
+          0.07701
+        ],
+        [
+          1.8,
+          0.2591,
+          0.02406,
+          0.07701
+        ]
+      ]
+    },
+    {
+      "family": "train-055",
+      "clip_id": "train-055-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083055,
+      "initial_pose": {
+        "x": 0.04844,
+        "y": -0.0947,
+        "yaw": -0.09171
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32275,
+          -0.06361,
+          -0.29879
+        ],
+        [
+          1.8,
+          0.32275,
+          -0.06361,
+          -0.29879
+        ]
+      ]
+    },
+    {
+      "family": "train-055",
+      "clip_id": "train-055-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083055,
+      "initial_pose": {
+        "x": 0.04844,
+        "y": -0.0947,
+        "yaw": -0.09171
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32275,
+          -0.06361,
+          -0.29879
+        ],
+        [
+          1.8,
+          0.32275,
+          -0.06361,
+          -0.29879
+        ]
+      ]
+    },
+    {
+      "family": "train-056",
+      "clip_id": "train-056-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083056,
+      "initial_pose": {
+        "x": -0.02454,
+        "y": -0.07433,
+        "yaw": -0.00377
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46328,
+          0.09945,
+          -0.11855
+        ],
+        [
+          1.8,
+          0.46328,
+          0.09945,
+          -0.11855
+        ]
+      ]
+    },
+    {
+      "family": "train-056",
+      "clip_id": "train-056-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083056,
+      "initial_pose": {
+        "x": -0.02454,
+        "y": -0.07433,
+        "yaw": -0.00377
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46328,
+          0.09945,
+          -0.11855
+        ],
+        [
+          1.8,
+          0.46328,
+          0.09945,
+          -0.11855
+        ]
+      ]
+    },
+    {
+      "family": "train-057",
+      "clip_id": "train-057-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083057,
+      "initial_pose": {
+        "x": 0.02491,
+        "y": 0.09056,
+        "yaw": 0.19543
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34775,
+          0.05047,
+          0.28439
+        ],
+        [
+          1.8,
+          0.34775,
+          0.05047,
+          0.28439
+        ]
+      ]
+    },
+    {
+      "family": "train-057",
+      "clip_id": "train-057-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083057,
+      "initial_pose": {
+        "x": 0.02491,
+        "y": 0.09056,
+        "yaw": 0.19543
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34775,
+          0.05047,
+          0.28439
+        ],
+        [
+          1.8,
+          0.34775,
+          0.05047,
+          0.28439
+        ]
+      ]
+    },
+    {
+      "family": "train-058",
+      "clip_id": "train-058-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083058,
+      "initial_pose": {
+        "x": -0.03203,
+        "y": -0.06185,
+        "yaw": 0.13396
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49793,
+          -0.0132,
+          0.10267
+        ],
+        [
+          1.8,
+          0.49793,
+          -0.0132,
+          0.10267
+        ]
+      ]
+    },
+    {
+      "family": "train-058",
+      "clip_id": "train-058-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083058,
+      "initial_pose": {
+        "x": -0.03203,
+        "y": -0.06185,
+        "yaw": 0.13396
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49793,
+          -0.0132,
+          0.10267
+        ],
+        [
+          1.8,
+          0.49793,
+          -0.0132,
+          0.10267
+        ]
+      ]
+    },
+    {
+      "family": "train-059",
+      "clip_id": "train-059-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083059,
+      "initial_pose": {
+        "x": -0.06486,
+        "y": 0.08553,
+        "yaw": -0.02504
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46163,
+          0.02822,
+          -0.28224
+        ],
+        [
+          1.8,
+          0.46163,
+          0.02822,
+          -0.28224
+        ]
+      ]
+    },
+    {
+      "family": "train-059",
+      "clip_id": "train-059-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083059,
+      "initial_pose": {
+        "x": -0.06486,
+        "y": 0.08553,
+        "yaw": -0.02504
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46163,
+          0.02822,
+          -0.28224
+        ],
+        [
+          1.8,
+          0.46163,
+          0.02822,
+          -0.28224
+        ]
+      ]
+    },
+    {
+      "family": "train-060",
+      "clip_id": "train-060-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083060,
+      "initial_pose": {
+        "x": -0.03576,
+        "y": 0.09801,
+        "yaw": 0.15364
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26987,
+          0.02411,
+          -0.27956
+        ],
+        [
+          1.8,
+          0.26987,
+          0.02411,
+          -0.27956
+        ]
+      ]
+    },
+    {
+      "family": "train-060",
+      "clip_id": "train-060-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083060,
+      "initial_pose": {
+        "x": -0.03576,
+        "y": 0.09801,
+        "yaw": 0.15364
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26987,
+          0.02411,
+          -0.27956
+        ],
+        [
+          1.8,
+          0.26987,
+          0.02411,
+          -0.27956
+        ]
+      ]
+    },
+    {
+      "family": "train-061",
+      "clip_id": "train-061-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083061,
+      "initial_pose": {
+        "x": 0.0945,
+        "y": -0.01494,
+        "yaw": -0.07197
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38277,
+          0.08289,
+          -0.45405
+        ],
+        [
+          1.8,
+          0.38277,
+          0.08289,
+          -0.45405
+        ]
+      ]
+    },
+    {
+      "family": "train-061",
+      "clip_id": "train-061-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083061,
+      "initial_pose": {
+        "x": 0.0945,
+        "y": -0.01494,
+        "yaw": -0.07197
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38277,
+          0.08289,
+          -0.45405
+        ],
+        [
+          1.8,
+          0.38277,
+          0.08289,
+          -0.45405
+        ]
+      ]
+    },
+    {
+      "family": "train-062",
+      "clip_id": "train-062-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083062,
+      "initial_pose": {
+        "x": -0.09056,
+        "y": 0.00518,
+        "yaw": 0.1112
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.43533,
+          -0.05861,
+          -0.43172
+        ],
+        [
+          1.8,
+          0.43533,
+          -0.05861,
+          -0.43172
+        ]
+      ]
+    },
+    {
+      "family": "train-062",
+      "clip_id": "train-062-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083062,
+      "initial_pose": {
+        "x": -0.09056,
+        "y": 0.00518,
+        "yaw": 0.1112
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.43533,
+          -0.05861,
+          -0.43172
+        ],
+        [
+          1.8,
+          0.43533,
+          -0.05861,
+          -0.43172
+        ]
+      ]
+    },
+    {
+      "family": "train-063",
+      "clip_id": "train-063-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083063,
+      "initial_pose": {
+        "x": 0.06707,
+        "y": -0.01908,
+        "yaw": -0.15971
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39668,
+          0.05558,
+          0.31568
+        ],
+        [
+          1.8,
+          0.39668,
+          0.05558,
+          0.31568
+        ]
+      ]
+    },
+    {
+      "family": "train-063",
+      "clip_id": "train-063-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083063,
+      "initial_pose": {
+        "x": 0.06707,
+        "y": -0.01908,
+        "yaw": -0.15971
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39668,
+          0.05558,
+          0.31568
+        ],
+        [
+          1.8,
+          0.39668,
+          0.05558,
+          0.31568
+        ]
+      ]
+    },
+    {
+      "family": "train-064",
+      "clip_id": "train-064-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083064,
+      "initial_pose": {
+        "x": 0.08636,
+        "y": -0.11606,
+        "yaw": -0.17444
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53114,
+          0.0212,
+          -0.22506
+        ],
+        [
+          1.8,
+          0.53114,
+          0.0212,
+          -0.22506
+        ]
+      ]
+    },
+    {
+      "family": "train-064",
+      "clip_id": "train-064-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083064,
+      "initial_pose": {
+        "x": 0.08636,
+        "y": -0.11606,
+        "yaw": -0.17444
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53114,
+          0.0212,
+          -0.22506
+        ],
+        [
+          1.8,
+          0.53114,
+          0.0212,
+          -0.22506
+        ]
+      ]
+    },
+    {
+      "family": "train-065",
+      "clip_id": "train-065-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083065,
+      "initial_pose": {
+        "x": 0.10483,
+        "y": -0.01773,
+        "yaw": -0.0867
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36525,
+          0.07685,
+          -0.26089
+        ],
+        [
+          1.8,
+          0.36525,
+          0.07685,
+          -0.26089
+        ]
+      ]
+    },
+    {
+      "family": "train-065",
+      "clip_id": "train-065-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083065,
+      "initial_pose": {
+        "x": 0.10483,
+        "y": -0.01773,
+        "yaw": -0.0867
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36525,
+          0.07685,
+          -0.26089
+        ],
+        [
+          1.8,
+          0.36525,
+          0.07685,
+          -0.26089
+        ]
+      ]
+    },
+    {
+      "family": "train-066",
+      "clip_id": "train-066-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083066,
+      "initial_pose": {
+        "x": -0.06947,
+        "y": 0.07582,
+        "yaw": -0.19956
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24435,
+          0.03539,
+          -0.42151
+        ],
+        [
+          1.8,
+          0.24435,
+          0.03539,
+          -0.42151
+        ]
+      ]
+    },
+    {
+      "family": "train-066",
+      "clip_id": "train-066-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083066,
+      "initial_pose": {
+        "x": -0.06947,
+        "y": 0.07582,
+        "yaw": -0.19956
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24435,
+          0.03539,
+          -0.42151
+        ],
+        [
+          1.8,
+          0.24435,
+          0.03539,
+          -0.42151
+        ]
+      ]
+    },
+    {
+      "family": "train-067",
+      "clip_id": "train-067-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083067,
+      "initial_pose": {
+        "x": -0.01122,
+        "y": -0.00174,
+        "yaw": -0.11849
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30688,
+          0.10098,
+          -0.31812
+        ],
+        [
+          1.8,
+          0.30688,
+          0.10098,
+          -0.31812
+        ]
+      ]
+    },
+    {
+      "family": "train-067",
+      "clip_id": "train-067-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083067,
+      "initial_pose": {
+        "x": -0.01122,
+        "y": -0.00174,
+        "yaw": -0.11849
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30688,
+          0.10098,
+          -0.31812
+        ],
+        [
+          1.8,
+          0.30688,
+          0.10098,
+          -0.31812
+        ]
+      ]
+    },
+    {
+      "family": "train-068",
+      "clip_id": "train-068-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083068,
+      "initial_pose": {
+        "x": 0.13482,
+        "y": 0.03208,
+        "yaw": -0.11845
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52205,
+          0.02179,
+          -0.33926
+        ],
+        [
+          1.8,
+          0.52205,
+          0.02179,
+          -0.33926
+        ]
+      ]
+    },
+    {
+      "family": "train-068",
+      "clip_id": "train-068-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083068,
+      "initial_pose": {
+        "x": 0.13482,
+        "y": 0.03208,
+        "yaw": -0.11845
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52205,
+          0.02179,
+          -0.33926
+        ],
+        [
+          1.8,
+          0.52205,
+          0.02179,
+          -0.33926
+        ]
+      ]
+    },
+    {
+      "family": "train-069",
+      "clip_id": "train-069-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083069,
+      "initial_pose": {
+        "x": 0.09461,
+        "y": 0.05283,
+        "yaw": 0.05717
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34562,
+          -0.06018,
+          0.33712
+        ],
+        [
+          1.8,
+          0.34562,
+          -0.06018,
+          0.33712
+        ]
+      ]
+    },
+    {
+      "family": "train-069",
+      "clip_id": "train-069-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083069,
+      "initial_pose": {
+        "x": 0.09461,
+        "y": 0.05283,
+        "yaw": 0.05717
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34562,
+          -0.06018,
+          0.33712
+        ],
+        [
+          1.8,
+          0.34562,
+          -0.06018,
+          0.33712
+        ]
+      ]
+    },
+    {
+      "family": "train-070",
+      "clip_id": "train-070-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083070,
+      "initial_pose": {
+        "x": 0.01389,
+        "y": -0.14892,
+        "yaw": -0.19891
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22038,
+          -0.05708,
+          0.44643
+        ],
+        [
+          1.8,
+          0.22038,
+          -0.05708,
+          0.44643
+        ]
+      ]
+    },
+    {
+      "family": "train-070",
+      "clip_id": "train-070-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083070,
+      "initial_pose": {
+        "x": 0.01389,
+        "y": -0.14892,
+        "yaw": -0.19891
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22038,
+          -0.05708,
+          0.44643
+        ],
+        [
+          1.8,
+          0.22038,
+          -0.05708,
+          0.44643
+        ]
+      ]
+    },
+    {
+      "family": "train-071",
+      "clip_id": "train-071-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083071,
+      "initial_pose": {
+        "x": -0.10115,
+        "y": -0.09859,
+        "yaw": -0.19563
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26807,
+          0.04331,
+          -0.45439
+        ],
+        [
+          1.8,
+          0.26807,
+          0.04331,
+          -0.45439
+        ]
+      ]
+    },
+    {
+      "family": "train-071",
+      "clip_id": "train-071-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083071,
+      "initial_pose": {
+        "x": -0.10115,
+        "y": -0.09859,
+        "yaw": -0.19563
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26807,
+          0.04331,
+          -0.45439
+        ],
+        [
+          1.8,
+          0.26807,
+          0.04331,
+          -0.45439
+        ]
+      ]
+    },
+    {
+      "family": "train-072",
+      "clip_id": "train-072-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083072,
+      "initial_pose": {
+        "x": -0.02219,
+        "y": -0.02806,
+        "yaw": 0.12834
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28722,
+          -0.05193,
+          -0.4091
+        ],
+        [
+          1.8,
+          0.28722,
+          -0.05193,
+          -0.4091
+        ]
+      ]
+    },
+    {
+      "family": "train-072",
+      "clip_id": "train-072-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083072,
+      "initial_pose": {
+        "x": -0.02219,
+        "y": -0.02806,
+        "yaw": 0.12834
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28722,
+          -0.05193,
+          -0.4091
+        ],
+        [
+          1.8,
+          0.28722,
+          -0.05193,
+          -0.4091
+        ]
+      ]
+    },
+    {
+      "family": "train-073",
+      "clip_id": "train-073-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083073,
+      "initial_pose": {
+        "x": 0.1347,
+        "y": -0.05578,
+        "yaw": -0.21673
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40254,
+          -0.02499,
+          -0.39957
+        ],
+        [
+          1.8,
+          0.40254,
+          -0.02499,
+          -0.39957
+        ]
+      ]
+    },
+    {
+      "family": "train-073",
+      "clip_id": "train-073-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083073,
+      "initial_pose": {
+        "x": 0.1347,
+        "y": -0.05578,
+        "yaw": -0.21673
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40254,
+          -0.02499,
+          -0.39957
+        ],
+        [
+          1.8,
+          0.40254,
+          -0.02499,
+          -0.39957
+        ]
+      ]
+    },
+    {
+      "family": "train-074",
+      "clip_id": "train-074-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083074,
+      "initial_pose": {
+        "x": -0.00311,
+        "y": 0.13375,
+        "yaw": 0.05165
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35573,
+          0.07984,
+          -0.32857
+        ],
+        [
+          1.8,
+          0.35573,
+          0.07984,
+          -0.32857
+        ]
+      ]
+    },
+    {
+      "family": "train-074",
+      "clip_id": "train-074-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083074,
+      "initial_pose": {
+        "x": -0.00311,
+        "y": 0.13375,
+        "yaw": 0.05165
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35573,
+          0.07984,
+          -0.32857
+        ],
+        [
+          1.8,
+          0.35573,
+          0.07984,
+          -0.32857
+        ]
+      ]
+    },
+    {
+      "family": "train-075",
+      "clip_id": "train-075-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083075,
+      "initial_pose": {
+        "x": -0.05187,
+        "y": -0.08903,
+        "yaw": 0.15352
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47678,
+          -0.05862,
+          0.35216
+        ],
+        [
+          1.8,
+          0.47678,
+          -0.05862,
+          0.35216
+        ]
+      ]
+    },
+    {
+      "family": "train-075",
+      "clip_id": "train-075-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083075,
+      "initial_pose": {
+        "x": -0.05187,
+        "y": -0.08903,
+        "yaw": 0.15352
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47678,
+          -0.05862,
+          0.35216
+        ],
+        [
+          1.8,
+          0.47678,
+          -0.05862,
+          0.35216
+        ]
+      ]
+    },
+    {
+      "family": "train-076",
+      "clip_id": "train-076-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083076,
+      "initial_pose": {
+        "x": -0.01419,
+        "y": -0.11223,
+        "yaw": -0.046
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42396,
+          0.08476,
+          0.13342
+        ],
+        [
+          1.8,
+          0.42396,
+          0.08476,
+          0.13342
+        ]
+      ]
+    },
+    {
+      "family": "train-076",
+      "clip_id": "train-076-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083076,
+      "initial_pose": {
+        "x": -0.01419,
+        "y": -0.11223,
+        "yaw": -0.046
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42396,
+          0.08476,
+          0.13342
+        ],
+        [
+          1.8,
+          0.42396,
+          0.08476,
+          0.13342
+        ]
+      ]
+    },
+    {
+      "family": "train-077",
+      "clip_id": "train-077-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083077,
+      "initial_pose": {
+        "x": -0.12685,
+        "y": 0.04752,
+        "yaw": 0.07678
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45729,
+          0.09793,
+          -0.33615
+        ],
+        [
+          1.8,
+          0.45729,
+          0.09793,
+          -0.33615
+        ]
+      ]
+    },
+    {
+      "family": "train-077",
+      "clip_id": "train-077-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083077,
+      "initial_pose": {
+        "x": -0.12685,
+        "y": 0.04752,
+        "yaw": 0.07678
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45729,
+          0.09793,
+          -0.33615
+        ],
+        [
+          1.8,
+          0.45729,
+          0.09793,
+          -0.33615
+        ]
+      ]
+    },
+    {
+      "family": "train-078",
+      "clip_id": "train-078-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083078,
+      "initial_pose": {
+        "x": -0.0307,
+        "y": 0.13133,
+        "yaw": 0.11244
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27492,
+          -0.05483,
+          0.09879
+        ],
+        [
+          1.8,
+          0.27492,
+          -0.05483,
+          0.09879
+        ]
+      ]
+    },
+    {
+      "family": "train-078",
+      "clip_id": "train-078-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083078,
+      "initial_pose": {
+        "x": -0.0307,
+        "y": 0.13133,
+        "yaw": 0.11244
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27492,
+          -0.05483,
+          0.09879
+        ],
+        [
+          1.8,
+          0.27492,
+          -0.05483,
+          0.09879
+        ]
+      ]
+    },
+    {
+      "family": "train-079",
+      "clip_id": "train-079-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083079,
+      "initial_pose": {
+        "x": 0.12674,
+        "y": 0.03953,
+        "yaw": 0.06762
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28736,
+          -0.04941,
+          0.05552
+        ],
+        [
+          1.8,
+          0.28736,
+          -0.04941,
+          0.05552
+        ]
+      ]
+    },
+    {
+      "family": "train-079",
+      "clip_id": "train-079-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083079,
+      "initial_pose": {
+        "x": 0.12674,
+        "y": 0.03953,
+        "yaw": 0.06762
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28736,
+          -0.04941,
+          0.05552
+        ],
+        [
+          1.8,
+          0.28736,
+          -0.04941,
+          0.05552
+        ]
+      ]
+    },
+    {
+      "family": "train-080",
+      "clip_id": "train-080-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083080,
+      "initial_pose": {
+        "x": 0.04295,
+        "y": 0.00346,
+        "yaw": 0.12008
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49392,
+          0.10932,
+          0.41528
+        ],
+        [
+          1.8,
+          0.49392,
+          0.10932,
+          0.41528
+        ]
+      ]
+    },
+    {
+      "family": "train-080",
+      "clip_id": "train-080-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083080,
+      "initial_pose": {
+        "x": 0.04295,
+        "y": 0.00346,
+        "yaw": 0.12008
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49392,
+          0.10932,
+          0.41528
+        ],
+        [
+          1.8,
+          0.49392,
+          0.10932,
+          0.41528
+        ]
+      ]
+    },
+    {
+      "family": "train-081",
+      "clip_id": "train-081-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083081,
+      "initial_pose": {
+        "x": 0.10354,
+        "y": -0.09696,
+        "yaw": 0.08612
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.37296,
+          0.02456,
+          0.28252
+        ],
+        [
+          1.8,
+          0.37296,
+          0.02456,
+          0.28252
+        ]
+      ]
+    },
+    {
+      "family": "train-081",
+      "clip_id": "train-081-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083081,
+      "initial_pose": {
+        "x": 0.10354,
+        "y": -0.09696,
+        "yaw": 0.08612
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.37296,
+          0.02456,
+          0.28252
+        ],
+        [
+          1.8,
+          0.37296,
+          0.02456,
+          0.28252
+        ]
+      ]
+    },
+    {
+      "family": "train-082",
+      "clip_id": "train-082-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083082,
+      "initial_pose": {
+        "x": 0.02741,
+        "y": -0.05781,
+        "yaw": 0.00824
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28912,
+          -0.01129,
+          -0.26925
+        ],
+        [
+          1.8,
+          0.28912,
+          -0.01129,
+          -0.26925
+        ]
+      ]
+    },
+    {
+      "family": "train-082",
+      "clip_id": "train-082-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083082,
+      "initial_pose": {
+        "x": 0.02741,
+        "y": -0.05781,
+        "yaw": 0.00824
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28912,
+          -0.01129,
+          -0.26925
+        ],
+        [
+          1.8,
+          0.28912,
+          -0.01129,
+          -0.26925
+        ]
+      ]
+    },
+    {
+      "family": "train-083",
+      "clip_id": "train-083-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083083,
+      "initial_pose": {
+        "x": 0.14525,
+        "y": 0.00015,
+        "yaw": -0.03711
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47578,
+          -0.10133,
+          -0.26424
+        ],
+        [
+          1.8,
+          0.47578,
+          -0.10133,
+          -0.26424
+        ]
+      ]
+    },
+    {
+      "family": "train-083",
+      "clip_id": "train-083-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083083,
+      "initial_pose": {
+        "x": 0.14525,
+        "y": 0.00015,
+        "yaw": -0.03711
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47578,
+          -0.10133,
+          -0.26424
+        ],
+        [
+          1.8,
+          0.47578,
+          -0.10133,
+          -0.26424
+        ]
+      ]
+    },
+    {
+      "family": "train-084",
+      "clip_id": "train-084-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083084,
+      "initial_pose": {
+        "x": -0.09223,
+        "y": 0.07868,
+        "yaw": -0.20589
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27561,
+          -0.08595,
+          0.03281
+        ],
+        [
+          1.8,
+          0.27561,
+          -0.08595,
+          0.03281
+        ]
+      ]
+    },
+    {
+      "family": "train-084",
+      "clip_id": "train-084-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083084,
+      "initial_pose": {
+        "x": -0.09223,
+        "y": 0.07868,
+        "yaw": -0.20589
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27561,
+          -0.08595,
+          0.03281
+        ],
+        [
+          1.8,
+          0.27561,
+          -0.08595,
+          0.03281
+        ]
+      ]
+    },
+    {
+      "family": "train-085",
+      "clip_id": "train-085-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083085,
+      "initial_pose": {
+        "x": -0.1095,
+        "y": -0.097,
+        "yaw": -0.04232
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35208,
+          -0.02065,
+          0.19235
+        ],
+        [
+          1.8,
+          0.35208,
+          -0.02065,
+          0.19235
+        ]
+      ]
+    },
+    {
+      "family": "train-085",
+      "clip_id": "train-085-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083085,
+      "initial_pose": {
+        "x": -0.1095,
+        "y": -0.097,
+        "yaw": -0.04232
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35208,
+          -0.02065,
+          0.19235
+        ],
+        [
+          1.8,
+          0.35208,
+          -0.02065,
+          0.19235
+        ]
+      ]
+    },
+    {
+      "family": "train-086",
+      "clip_id": "train-086-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083086,
+      "initial_pose": {
+        "x": 0.0656,
+        "y": -0.12967,
+        "yaw": -0.02953
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50212,
+          -0.10581,
+          0.04385
+        ],
+        [
+          1.8,
+          0.50212,
+          -0.10581,
+          0.04385
+        ]
+      ]
+    },
+    {
+      "family": "train-086",
+      "clip_id": "train-086-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083086,
+      "initial_pose": {
+        "x": 0.0656,
+        "y": -0.12967,
+        "yaw": -0.02953
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50212,
+          -0.10581,
+          0.04385
+        ],
+        [
+          1.8,
+          0.50212,
+          -0.10581,
+          0.04385
+        ]
+      ]
+    },
+    {
+      "family": "train-087",
+      "clip_id": "train-087-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083087,
+      "initial_pose": {
+        "x": 0.00952,
+        "y": 0.12829,
+        "yaw": 0.21472
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38678,
+          -0.01907,
+          -0.39834
+        ],
+        [
+          1.8,
+          0.38678,
+          -0.01907,
+          -0.39834
+        ]
+      ]
+    },
+    {
+      "family": "train-087",
+      "clip_id": "train-087-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083087,
+      "initial_pose": {
+        "x": 0.00952,
+        "y": 0.12829,
+        "yaw": 0.21472
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38678,
+          -0.01907,
+          -0.39834
+        ],
+        [
+          1.8,
+          0.38678,
+          -0.01907,
+          -0.39834
+        ]
+      ]
+    },
+    {
+      "family": "train-088",
+      "clip_id": "train-088-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083088,
+      "initial_pose": {
+        "x": 0.01021,
+        "y": -0.01303,
+        "yaw": 0.09555
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25101,
+          0.02474,
+          0.45315
+        ],
+        [
+          1.8,
+          0.25101,
+          0.02474,
+          0.45315
+        ]
+      ]
+    },
+    {
+      "family": "train-088",
+      "clip_id": "train-088-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083088,
+      "initial_pose": {
+        "x": 0.01021,
+        "y": -0.01303,
+        "yaw": 0.09555
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25101,
+          0.02474,
+          0.45315
+        ],
+        [
+          1.8,
+          0.25101,
+          0.02474,
+          0.45315
+        ]
+      ]
+    },
+    {
+      "family": "train-089",
+      "clip_id": "train-089-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083089,
+      "initial_pose": {
+        "x": -0.11141,
+        "y": 0.12543,
+        "yaw": 0.06281
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51774,
+          -0.00777,
+          -0.13474
+        ],
+        [
+          1.8,
+          0.51774,
+          -0.00777,
+          -0.13474
+        ]
+      ]
+    },
+    {
+      "family": "train-089",
+      "clip_id": "train-089-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083089,
+      "initial_pose": {
+        "x": -0.11141,
+        "y": 0.12543,
+        "yaw": 0.06281
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51774,
+          -0.00777,
+          -0.13474
+        ],
+        [
+          1.8,
+          0.51774,
+          -0.00777,
+          -0.13474
+        ]
+      ]
+    },
+    {
+      "family": "train-090",
+      "clip_id": "train-090-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083090,
+      "initial_pose": {
+        "x": 0.08283,
+        "y": 0.00311,
+        "yaw": -0.05481
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24993,
+          0.00551,
+          -0.23613
+        ],
+        [
+          1.8,
+          0.24993,
+          0.00551,
+          -0.23613
+        ]
+      ]
+    },
+    {
+      "family": "train-090",
+      "clip_id": "train-090-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083090,
+      "initial_pose": {
+        "x": 0.08283,
+        "y": 0.00311,
+        "yaw": -0.05481
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24993,
+          0.00551,
+          -0.23613
+        ],
+        [
+          1.8,
+          0.24993,
+          0.00551,
+          -0.23613
+        ]
+      ]
+    },
+    {
+      "family": "train-091",
+      "clip_id": "train-091-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083091,
+      "initial_pose": {
+        "x": -0.10058,
+        "y": 0.10956,
+        "yaw": -0.06799
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47652,
+          -0.05553,
+          0.07369
+        ],
+        [
+          1.8,
+          0.47652,
+          -0.05553,
+          0.07369
+        ]
+      ]
+    },
+    {
+      "family": "train-091",
+      "clip_id": "train-091-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083091,
+      "initial_pose": {
+        "x": -0.10058,
+        "y": 0.10956,
+        "yaw": -0.06799
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47652,
+          -0.05553,
+          0.07369
+        ],
+        [
+          1.8,
+          0.47652,
+          -0.05553,
+          0.07369
+        ]
+      ]
+    },
+    {
+      "family": "train-092",
+      "clip_id": "train-092-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083092,
+      "initial_pose": {
+        "x": 0.11019,
+        "y": 0.11526,
+        "yaw": -0.0313
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45521,
+          -0.02615,
+          0.33624
+        ],
+        [
+          1.8,
+          0.45521,
+          -0.02615,
+          0.33624
+        ]
+      ]
+    },
+    {
+      "family": "train-092",
+      "clip_id": "train-092-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083092,
+      "initial_pose": {
+        "x": 0.11019,
+        "y": 0.11526,
+        "yaw": -0.0313
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45521,
+          -0.02615,
+          0.33624
+        ],
+        [
+          1.8,
+          0.45521,
+          -0.02615,
+          0.33624
+        ]
+      ]
+    },
+    {
+      "family": "train-093",
+      "clip_id": "train-093-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083093,
+      "initial_pose": {
+        "x": -0.02381,
+        "y": 0.04394,
+        "yaw": 0.19055
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33058,
+          0.0888,
+          -0.47938
+        ],
+        [
+          1.8,
+          0.33058,
+          0.0888,
+          -0.47938
+        ]
+      ]
+    },
+    {
+      "family": "train-093",
+      "clip_id": "train-093-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083093,
+      "initial_pose": {
+        "x": -0.02381,
+        "y": 0.04394,
+        "yaw": 0.19055
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33058,
+          0.0888,
+          -0.47938
+        ],
+        [
+          1.8,
+          0.33058,
+          0.0888,
+          -0.47938
+        ]
+      ]
+    },
+    {
+      "family": "train-094",
+      "clip_id": "train-094-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083094,
+      "initial_pose": {
+        "x": 0.0145,
+        "y": -0.1199,
+        "yaw": 0.09652
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49131,
+          0.03157,
+          0.01248
+        ],
+        [
+          1.8,
+          0.49131,
+          0.03157,
+          0.01248
+        ]
+      ]
+    },
+    {
+      "family": "train-094",
+      "clip_id": "train-094-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083094,
+      "initial_pose": {
+        "x": 0.0145,
+        "y": -0.1199,
+        "yaw": 0.09652
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49131,
+          0.03157,
+          0.01248
+        ],
+        [
+          1.8,
+          0.49131,
+          0.03157,
+          0.01248
+        ]
+      ]
+    },
+    {
+      "family": "train-095",
+      "clip_id": "train-095-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083095,
+      "initial_pose": {
+        "x": 0.11376,
+        "y": -0.14018,
+        "yaw": 0.06776
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47759,
+          -0.09722,
+          0.02985
+        ],
+        [
+          1.8,
+          0.47759,
+          -0.09722,
+          0.02985
+        ]
+      ]
+    },
+    {
+      "family": "train-095",
+      "clip_id": "train-095-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083095,
+      "initial_pose": {
+        "x": 0.11376,
+        "y": -0.14018,
+        "yaw": 0.06776
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47759,
+          -0.09722,
+          0.02985
+        ],
+        [
+          1.8,
+          0.47759,
+          -0.09722,
+          0.02985
+        ]
+      ]
+    },
+    {
+      "family": "train-096",
+      "clip_id": "train-096-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083096,
+      "initial_pose": {
+        "x": -0.10698,
+        "y": -0.00494,
+        "yaw": 0.02346
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47161,
+          -0.08067,
+          -0.11783
+        ],
+        [
+          1.8,
+          0.47161,
+          -0.08067,
+          -0.11783
+        ]
+      ]
+    },
+    {
+      "family": "train-096",
+      "clip_id": "train-096-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083096,
+      "initial_pose": {
+        "x": -0.10698,
+        "y": -0.00494,
+        "yaw": 0.02346
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47161,
+          -0.08067,
+          -0.11783
+        ],
+        [
+          1.8,
+          0.47161,
+          -0.08067,
+          -0.11783
+        ]
+      ]
+    },
+    {
+      "family": "train-097",
+      "clip_id": "train-097-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083097,
+      "initial_pose": {
+        "x": -0.14287,
+        "y": 0.10896,
+        "yaw": -0.1297
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36251,
+          0.06803,
+          -0.42277
+        ],
+        [
+          1.8,
+          0.36251,
+          0.06803,
+          -0.42277
+        ]
+      ]
+    },
+    {
+      "family": "train-097",
+      "clip_id": "train-097-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083097,
+      "initial_pose": {
+        "x": -0.14287,
+        "y": 0.10896,
+        "yaw": -0.1297
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36251,
+          0.06803,
+          -0.42277
+        ],
+        [
+          1.8,
+          0.36251,
+          0.06803,
+          -0.42277
+        ]
+      ]
+    },
+    {
+      "family": "train-098",
+      "clip_id": "train-098-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083098,
+      "initial_pose": {
+        "x": -0.03486,
+        "y": 0.04306,
+        "yaw": 0.20961
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33923,
+          -0.0448,
+          -0.07345
+        ],
+        [
+          1.8,
+          0.33923,
+          -0.0448,
+          -0.07345
+        ]
+      ]
+    },
+    {
+      "family": "train-098",
+      "clip_id": "train-098-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083098,
+      "initial_pose": {
+        "x": -0.03486,
+        "y": 0.04306,
+        "yaw": 0.20961
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33923,
+          -0.0448,
+          -0.07345
+        ],
+        [
+          1.8,
+          0.33923,
+          -0.0448,
+          -0.07345
+        ]
+      ]
+    },
+    {
+      "family": "train-099",
+      "clip_id": "train-099-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083099,
+      "initial_pose": {
+        "x": -0.12819,
+        "y": 0.07339,
+        "yaw": -0.18874
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4687,
+          -0.06504,
+          0.1126
+        ],
+        [
+          1.8,
+          0.4687,
+          -0.06504,
+          0.1126
+        ]
+      ]
+    },
+    {
+      "family": "train-099",
+      "clip_id": "train-099-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083099,
+      "initial_pose": {
+        "x": -0.12819,
+        "y": 0.07339,
+        "yaw": -0.18874
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4687,
+          -0.06504,
+          0.1126
+        ],
+        [
+          1.8,
+          0.4687,
+          -0.06504,
+          0.1126
+        ]
+      ]
+    },
+    {
+      "family": "train-100",
+      "clip_id": "train-100-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083100,
+      "initial_pose": {
+        "x": 0.00631,
+        "y": 0.0944,
+        "yaw": 0.16872
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39678,
+          0.10832,
+          -0.33827
+        ],
+        [
+          1.8,
+          0.39678,
+          0.10832,
+          -0.33827
+        ]
+      ]
+    },
+    {
+      "family": "train-100",
+      "clip_id": "train-100-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083100,
+      "initial_pose": {
+        "x": 0.00631,
+        "y": 0.0944,
+        "yaw": 0.16872
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39678,
+          0.10832,
+          -0.33827
+        ],
+        [
+          1.8,
+          0.39678,
+          0.10832,
+          -0.33827
+        ]
+      ]
+    },
+    {
+      "family": "train-101",
+      "clip_id": "train-101-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083101,
+      "initial_pose": {
+        "x": -0.09455,
+        "y": 0.12248,
+        "yaw": -0.00956
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36304,
+          -0.03395,
+          -0.16841
+        ],
+        [
+          1.8,
+          0.36304,
+          -0.03395,
+          -0.16841
+        ]
+      ]
+    },
+    {
+      "family": "train-101",
+      "clip_id": "train-101-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083101,
+      "initial_pose": {
+        "x": -0.09455,
+        "y": 0.12248,
+        "yaw": -0.00956
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36304,
+          -0.03395,
+          -0.16841
+        ],
+        [
+          1.8,
+          0.36304,
+          -0.03395,
+          -0.16841
+        ]
+      ]
+    },
+    {
+      "family": "train-102",
+      "clip_id": "train-102-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083102,
+      "initial_pose": {
+        "x": -0.07545,
+        "y": -0.04339,
+        "yaw": 0.12064
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35866,
+          -0.09205,
+          -0.45447
+        ],
+        [
+          1.8,
+          0.35866,
+          -0.09205,
+          -0.45447
+        ]
+      ]
+    },
+    {
+      "family": "train-102",
+      "clip_id": "train-102-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083102,
+      "initial_pose": {
+        "x": -0.07545,
+        "y": -0.04339,
+        "yaw": 0.12064
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.35866,
+          -0.09205,
+          -0.45447
+        ],
+        [
+          1.8,
+          0.35866,
+          -0.09205,
+          -0.45447
+        ]
+      ]
+    },
+    {
+      "family": "train-103",
+      "clip_id": "train-103-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083103,
+      "initial_pose": {
+        "x": 0.10642,
+        "y": -0.01601,
+        "yaw": -0.11614
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4779,
+          0.10425,
+          0.38089
+        ],
+        [
+          1.8,
+          0.4779,
+          0.10425,
+          0.38089
+        ]
+      ]
+    },
+    {
+      "family": "train-103",
+      "clip_id": "train-103-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083103,
+      "initial_pose": {
+        "x": 0.10642,
+        "y": -0.01601,
+        "yaw": -0.11614
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4779,
+          0.10425,
+          0.38089
+        ],
+        [
+          1.8,
+          0.4779,
+          0.10425,
+          0.38089
+        ]
+      ]
+    },
+    {
+      "family": "train-104",
+      "clip_id": "train-104-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083104,
+      "initial_pose": {
+        "x": -0.09559,
+        "y": -0.1035,
+        "yaw": 0.12553
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40978,
+          -0.07183,
+          0.33085
+        ],
+        [
+          1.8,
+          0.40978,
+          -0.07183,
+          0.33085
+        ]
+      ]
+    },
+    {
+      "family": "train-104",
+      "clip_id": "train-104-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083104,
+      "initial_pose": {
+        "x": -0.09559,
+        "y": -0.1035,
+        "yaw": 0.12553
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40978,
+          -0.07183,
+          0.33085
+        ],
+        [
+          1.8,
+          0.40978,
+          -0.07183,
+          0.33085
+        ]
+      ]
+    },
+    {
+      "family": "train-105",
+      "clip_id": "train-105-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083105,
+      "initial_pose": {
+        "x": -0.08883,
+        "y": 0.00179,
+        "yaw": 0.12117
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27051,
+          -0.05884,
+          -0.29268
+        ],
+        [
+          1.8,
+          0.27051,
+          -0.05884,
+          -0.29268
+        ]
+      ]
+    },
+    {
+      "family": "train-105",
+      "clip_id": "train-105-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083105,
+      "initial_pose": {
+        "x": -0.08883,
+        "y": 0.00179,
+        "yaw": 0.12117
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27051,
+          -0.05884,
+          -0.29268
+        ],
+        [
+          1.8,
+          0.27051,
+          -0.05884,
+          -0.29268
+        ]
+      ]
+    },
+    {
+      "family": "train-106",
+      "clip_id": "train-106-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083106,
+      "initial_pose": {
+        "x": 0.00698,
+        "y": 0.09157,
+        "yaw": 0.15981
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34278,
+          -0.10373,
+          0.40702
+        ],
+        [
+          1.8,
+          0.34278,
+          -0.10373,
+          0.40702
+        ]
+      ]
+    },
+    {
+      "family": "train-106",
+      "clip_id": "train-106-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083106,
+      "initial_pose": {
+        "x": 0.00698,
+        "y": 0.09157,
+        "yaw": 0.15981
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34278,
+          -0.10373,
+          0.40702
+        ],
+        [
+          1.8,
+          0.34278,
+          -0.10373,
+          0.40702
+        ]
+      ]
+    },
+    {
+      "family": "train-107",
+      "clip_id": "train-107-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083107,
+      "initial_pose": {
+        "x": -0.00265,
+        "y": -0.118,
+        "yaw": -0.20723
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34755,
+          -0.06997,
+          -0.19938
+        ],
+        [
+          1.8,
+          0.34755,
+          -0.06997,
+          -0.19938
+        ]
+      ]
+    },
+    {
+      "family": "train-107",
+      "clip_id": "train-107-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083107,
+      "initial_pose": {
+        "x": -0.00265,
+        "y": -0.118,
+        "yaw": -0.20723
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34755,
+          -0.06997,
+          -0.19938
+        ],
+        [
+          1.8,
+          0.34755,
+          -0.06997,
+          -0.19938
+        ]
+      ]
+    },
+    {
+      "family": "train-108",
+      "clip_id": "train-108-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083108,
+      "initial_pose": {
+        "x": -0.1146,
+        "y": 0.14431,
+        "yaw": 0.069
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32752,
+          -0.05574,
+          0.44883
+        ],
+        [
+          1.8,
+          0.32752,
+          -0.05574,
+          0.44883
+        ]
+      ]
+    },
+    {
+      "family": "train-108",
+      "clip_id": "train-108-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083108,
+      "initial_pose": {
+        "x": -0.1146,
+        "y": 0.14431,
+        "yaw": 0.069
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32752,
+          -0.05574,
+          0.44883
+        ],
+        [
+          1.8,
+          0.32752,
+          -0.05574,
+          0.44883
+        ]
+      ]
+    },
+    {
+      "family": "train-109",
+      "clip_id": "train-109-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083109,
+      "initial_pose": {
+        "x": 0.12359,
+        "y": -0.02708,
+        "yaw": 0.18862
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33784,
+          0.07396,
+          0.41185
+        ],
+        [
+          1.8,
+          0.33784,
+          0.07396,
+          0.41185
+        ]
+      ]
+    },
+    {
+      "family": "train-109",
+      "clip_id": "train-109-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083109,
+      "initial_pose": {
+        "x": 0.12359,
+        "y": -0.02708,
+        "yaw": 0.18862
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33784,
+          0.07396,
+          0.41185
+        ],
+        [
+          1.8,
+          0.33784,
+          0.07396,
+          0.41185
+        ]
+      ]
+    },
+    {
+      "family": "train-110",
+      "clip_id": "train-110-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083110,
+      "initial_pose": {
+        "x": 0.13011,
+        "y": 0.01288,
+        "yaw": -0.12804
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.23268,
+          -0.10329,
+          0.42756
+        ],
+        [
+          1.8,
+          0.23268,
+          -0.10329,
+          0.42756
+        ]
+      ]
+    },
+    {
+      "family": "train-110",
+      "clip_id": "train-110-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083110,
+      "initial_pose": {
+        "x": 0.13011,
+        "y": 0.01288,
+        "yaw": -0.12804
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.23268,
+          -0.10329,
+          0.42756
+        ],
+        [
+          1.8,
+          0.23268,
+          -0.10329,
+          0.42756
+        ]
+      ]
+    },
+    {
+      "family": "train-111",
+      "clip_id": "train-111-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083111,
+      "initial_pose": {
+        "x": 0.03784,
+        "y": 0.12378,
+        "yaw": 0.12355
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52585,
+          0.0826,
+          0.2596
+        ],
+        [
+          1.8,
+          0.52585,
+          0.0826,
+          0.2596
+        ]
+      ]
+    },
+    {
+      "family": "train-111",
+      "clip_id": "train-111-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083111,
+      "initial_pose": {
+        "x": 0.03784,
+        "y": 0.12378,
+        "yaw": 0.12355
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52585,
+          0.0826,
+          0.2596
+        ],
+        [
+          1.8,
+          0.52585,
+          0.0826,
+          0.2596
+        ]
+      ]
+    },
+    {
+      "family": "train-112",
+      "clip_id": "train-112-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083112,
+      "initial_pose": {
+        "x": 0.08259,
+        "y": 0.10513,
+        "yaw": 0.13612
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34443,
+          -0.09629,
+          0.10524
+        ],
+        [
+          1.8,
+          0.34443,
+          -0.09629,
+          0.10524
+        ]
+      ]
+    },
+    {
+      "family": "train-112",
+      "clip_id": "train-112-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083112,
+      "initial_pose": {
+        "x": 0.08259,
+        "y": 0.10513,
+        "yaw": 0.13612
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34443,
+          -0.09629,
+          0.10524
+        ],
+        [
+          1.8,
+          0.34443,
+          -0.09629,
+          0.10524
+        ]
+      ]
+    },
+    {
+      "family": "train-113",
+      "clip_id": "train-113-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083113,
+      "initial_pose": {
+        "x": 0.08939,
+        "y": -0.13567,
+        "yaw": -0.12811
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25454,
+          -0.04959,
+          -0.2897
+        ],
+        [
+          1.8,
+          0.25454,
+          -0.04959,
+          -0.2897
+        ]
+      ]
+    },
+    {
+      "family": "train-113",
+      "clip_id": "train-113-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083113,
+      "initial_pose": {
+        "x": 0.08939,
+        "y": -0.13567,
+        "yaw": -0.12811
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25454,
+          -0.04959,
+          -0.2897
+        ],
+        [
+          1.8,
+          0.25454,
+          -0.04959,
+          -0.2897
+        ]
+      ]
+    },
+    {
+      "family": "train-114",
+      "clip_id": "train-114-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083114,
+      "initial_pose": {
+        "x": -0.03287,
+        "y": 0.11851,
+        "yaw": 0.10509
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25279,
+          0.04919,
+          0.10481
+        ],
+        [
+          1.8,
+          0.25279,
+          0.04919,
+          0.10481
+        ]
+      ]
+    },
+    {
+      "family": "train-114",
+      "clip_id": "train-114-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083114,
+      "initial_pose": {
+        "x": -0.03287,
+        "y": 0.11851,
+        "yaw": 0.10509
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.25279,
+          0.04919,
+          0.10481
+        ],
+        [
+          1.8,
+          0.25279,
+          0.04919,
+          0.10481
+        ]
+      ]
+    },
+    {
+      "family": "train-115",
+      "clip_id": "train-115-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083115,
+      "initial_pose": {
+        "x": 0.08462,
+        "y": 0.10793,
+        "yaw": 0.10333
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33504,
+          -0.01297,
+          -0.40811
+        ],
+        [
+          1.8,
+          0.33504,
+          -0.01297,
+          -0.40811
+        ]
+      ]
+    },
+    {
+      "family": "train-115",
+      "clip_id": "train-115-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083115,
+      "initial_pose": {
+        "x": 0.08462,
+        "y": 0.10793,
+        "yaw": 0.10333
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33504,
+          -0.01297,
+          -0.40811
+        ],
+        [
+          1.8,
+          0.33504,
+          -0.01297,
+          -0.40811
+        ]
+      ]
+    },
+    {
+      "family": "train-116",
+      "clip_id": "train-116-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083116,
+      "initial_pose": {
+        "x": -0.04585,
+        "y": 0.08001,
+        "yaw": 0.01306
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22555,
+          -0.02254,
+          -0.13484
+        ],
+        [
+          1.8,
+          0.22555,
+          -0.02254,
+          -0.13484
+        ]
+      ]
+    },
+    {
+      "family": "train-116",
+      "clip_id": "train-116-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083116,
+      "initial_pose": {
+        "x": -0.04585,
+        "y": 0.08001,
+        "yaw": 0.01306
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22555,
+          -0.02254,
+          -0.13484
+        ],
+        [
+          1.8,
+          0.22555,
+          -0.02254,
+          -0.13484
+        ]
+      ]
+    },
+    {
+      "family": "train-117",
+      "clip_id": "train-117-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083117,
+      "initial_pose": {
+        "x": 0.00582,
+        "y": -0.00767,
+        "yaw": 0.16547
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49059,
+          -0.03201,
+          -0.42885
+        ],
+        [
+          1.8,
+          0.49059,
+          -0.03201,
+          -0.42885
+        ]
+      ]
+    },
+    {
+      "family": "train-117",
+      "clip_id": "train-117-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083117,
+      "initial_pose": {
+        "x": 0.00582,
+        "y": -0.00767,
+        "yaw": 0.16547
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49059,
+          -0.03201,
+          -0.42885
+        ],
+        [
+          1.8,
+          0.49059,
+          -0.03201,
+          -0.42885
+        ]
+      ]
+    },
+    {
+      "family": "train-118",
+      "clip_id": "train-118-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110083118,
+      "initial_pose": {
+        "x": 0.0806,
+        "y": -0.07758,
+        "yaw": -0.00946
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.262,
+          -0.03303,
+          0.11114
+        ],
+        [
+          1.8,
+          0.262,
+          -0.03303,
+          0.11114
+        ]
+      ]
+    },
+    {
+      "family": "train-118",
+      "clip_id": "train-118-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110083118,
+      "initial_pose": {
+        "x": 0.0806,
+        "y": -0.07758,
+        "yaw": -0.00946
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.262,
+          -0.03303,
+          0.11114
+        ],
+        [
+          1.8,
+          0.262,
+          -0.03303,
+          0.11114
+        ]
+      ]
+    },
+    {
+      "family": "train-119",
+      "clip_id": "train-119-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110083119,
+      "initial_pose": {
+        "x": 0.00536,
+        "y": 0.0914,
+        "yaw": -0.06318
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33131,
+          -0.02877,
+          0.0345
+        ],
+        [
+          1.8,
+          0.33131,
+          -0.02877,
+          0.0345
+        ]
+      ]
+    },
+    {
+      "family": "train-119",
+      "clip_id": "train-119-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110083119,
+      "initial_pose": {
+        "x": 0.00536,
+        "y": 0.0914,
+        "yaw": -0.06318
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33131,
+          -0.02877,
+          0.0345
+        ],
+        [
+          1.8,
+          0.33131,
+          -0.02877,
+          0.0345
+        ]
+      ]
+    },
+    {
+      "family": "train-120",
+      "clip_id": "train-120-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110083120,
+      "initial_pose": {
+        "x": -0.03473,
+        "y": 0.02449,
+        "yaw": 0.21857
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29172,
+          0.09072,
+          -0.15068
+        ],
+        [
+          1.8,
+          0.29172,
+          0.09072,
+          -0.15068
+        ]
+      ]
+    },
+    {
+      "family": "train-120",
+      "clip_id": "train-120-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110083120,
+      "initial_pose": {
+        "x": -0.03473,
+        "y": 0.02449,
+        "yaw": 0.21857
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29172,
+          0.09072,
+          -0.15068
+        ],
+        [
+          1.8,
+          0.29172,
+          0.09072,
+          -0.15068
+        ]
+      ]
+    }
+  ],
+  "order": [
+    "train-060-hold",
+    "train-010-hold",
+    "train-017-policy",
+    "train-117-policy",
+    "train-115-policy",
+    "train-069-hold",
+    "train-014-hold",
+    "train-100-hold",
+    "train-081-policy",
+    "train-045-hold",
+    "train-087-policy",
+    "train-066-hold",
+    "train-030-hold",
+    "train-116-policy",
+    "train-009-policy",
+    "train-089-policy",
+    "train-004-hold",
+    "train-105-hold",
+    "train-042-hold",
+    "train-022-hold",
+    "train-085-hold",
+    "train-085-policy",
+    "train-043-policy",
+    "train-108-hold",
+    "train-099-hold",
+    "train-075-policy",
+    "train-054-policy",
+    "train-116-hold",
+    "train-070-hold",
+    "train-107-hold",
+    "train-050-policy",
+    "train-015-hold",
+    "train-106-policy",
+    "train-091-policy",
+    "train-079-policy",
+    "train-028-hold",
+    "train-005-hold",
+    "train-020-hold",
+    "train-048-policy",
+    "train-043-hold",
+    "train-066-policy",
+    "train-041-policy",
+    "train-064-hold",
+    "train-052-hold",
+    "train-091-hold",
+    "train-001-policy",
+    "train-029-hold",
+    "train-101-policy",
+    "train-003-policy",
+    "train-034-hold",
+    "train-047-hold",
+    "train-042-policy",
+    "train-077-hold",
+    "train-025-policy",
+    "train-088-policy",
+    "train-067-hold",
+    "train-032-hold",
+    "train-018-hold",
+    "train-049-hold",
+    "train-023-hold",
+    "train-120-hold",
+    "train-081-hold",
+    "train-040-hold",
+    "train-021-policy",
+    "train-070-policy",
+    "train-082-policy",
+    "train-014-policy",
+    "train-059-policy",
+    "train-039-hold",
+    "train-083-policy",
+    "train-037-hold",
+    "train-013-hold",
+    "train-104-policy",
+    "train-098-policy",
+    "train-025-hold",
+    "train-060-policy",
+    "train-087-hold",
+    "train-098-hold",
+    "train-056-policy",
+    "train-033-policy",
+    "train-093-policy",
+    "train-052-policy",
+    "train-003-hold",
+    "train-027-hold",
+    "train-035-policy",
+    "train-118-hold",
+    "train-055-hold",
+    "train-035-hold",
+    "train-036-policy",
+    "train-038-policy",
+    "train-007-policy",
+    "train-084-hold",
+    "train-083-hold",
+    "train-096-hold",
+    "train-026-hold",
+    "train-062-policy",
+    "train-094-policy",
+    "train-012-policy",
+    "train-079-hold",
+    "train-039-policy",
+    "train-040-policy",
+    "train-021-hold",
+    "train-073-policy",
+    "train-065-policy",
+    "train-078-policy",
+    "train-111-hold",
+    "train-056-hold",
+    "train-080-hold",
+    "train-069-policy",
+    "train-114-hold",
+    "train-088-hold",
+    "train-044-policy",
+    "train-041-hold",
+    "train-008-policy",
+    "train-104-hold",
+    "train-019-policy",
+    "train-006-hold",
+    "train-106-hold",
+    "train-107-policy",
+    "train-009-hold",
+    "train-007-hold",
+    "train-058-policy",
+    "train-032-policy",
+    "train-093-hold",
+    "train-109-hold",
+    "train-111-policy",
+    "train-053-policy",
+    "train-071-policy",
+    "train-024-policy",
+    "train-063-policy",
+    "train-022-policy",
+    "train-027-policy",
+    "train-076-hold",
+    "train-016-policy",
+    "train-055-policy",
+    "train-090-policy",
+    "train-094-hold",
+    "train-076-policy",
+    "train-105-policy",
+    "train-115-hold",
+    "train-002-policy",
+    "train-101-hold",
+    "train-074-policy",
+    "train-110-policy",
+    "train-008-hold",
+    "train-033-hold",
+    "train-051-policy",
+    "train-037-policy",
+    "train-031-hold",
+    "train-086-hold",
+    "train-057-policy",
+    "train-018-policy",
+    "train-045-policy",
+    "train-059-hold",
+    "train-004-policy",
+    "train-029-policy",
+    "train-058-hold",
+    "train-044-hold",
+    "train-086-policy",
+    "train-017-hold",
+    "train-062-hold",
+    "train-001-hold",
+    "train-071-hold",
+    "train-120-policy",
+    "train-082-hold",
+    "train-046-hold",
+    "train-103-policy",
+    "train-015-policy",
+    "train-002-hold",
+    "train-005-policy",
+    "train-072-policy",
+    "train-075-hold",
+    "train-067-policy",
+    "train-099-policy",
+    "train-065-hold",
+    "train-047-policy",
+    "train-074-hold",
+    "train-020-policy",
+    "train-109-policy",
+    "train-061-policy",
+    "train-096-policy",
+    "train-013-policy",
+    "train-038-hold",
+    "train-050-hold",
+    "train-084-policy",
+    "train-102-hold",
+    "train-102-policy",
+    "train-080-policy",
+    "train-034-policy",
+    "train-036-hold",
+    "train-114-policy",
+    "train-046-policy",
+    "train-024-hold",
+    "train-110-hold",
+    "train-019-hold",
+    "train-078-hold",
+    "train-117-hold",
+    "train-112-policy",
+    "train-113-policy",
+    "train-068-policy",
+    "train-103-hold",
+    "train-023-policy",
+    "train-061-hold",
+    "train-012-hold",
+    "train-051-hold",
+    "train-031-policy",
+    "train-112-hold",
+    "train-090-hold",
+    "train-113-hold",
+    "train-016-hold",
+    "train-026-policy",
+    "train-049-policy",
+    "train-011-policy",
+    "train-092-hold",
+    "train-095-policy",
+    "train-030-policy",
+    "train-119-hold",
+    "train-028-policy",
+    "train-108-policy",
+    "train-097-policy",
+    "train-011-hold",
+    "train-119-policy",
+    "train-048-hold",
+    "train-097-hold",
+    "train-095-hold",
+    "train-077-policy",
+    "train-010-policy",
+    "train-006-policy",
+    "train-100-policy",
+    "train-054-hold",
+    "train-089-hold",
+    "train-063-hold",
+    "train-073-hold",
+    "train-118-policy",
+    "train-064-policy",
+    "train-092-policy",
+    "train-072-hold",
+    "train-057-hold",
+    "train-053-hold",
+    "train-068-hold"
+  ]
+}

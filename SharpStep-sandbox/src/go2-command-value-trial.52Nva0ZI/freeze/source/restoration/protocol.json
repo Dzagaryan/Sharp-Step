@@ -1,0 +1,17 @@
+{
+  "width": 192,
+  "height": 108,
+  "video_fps": 30,
+  "exposure_s": 0.020,
+  "readout_s": 0.010,
+  "temporal_samples": 5,
+  "pose_sample_s": 0.005,
+  "clip_start_s": 0.5,
+  "clip_end_s": 11.5,
+  "sensor_history_s": [0.040, 0.020, 0.0],
+  "split_seeds": {
+    "train": [7101, 7102, 7103, 7104],
+    "validation": [7105],
+    "test": [7106]
+  }
+}

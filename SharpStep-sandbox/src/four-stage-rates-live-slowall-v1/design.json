@@ -1,0 +1,762 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "angular_reference_tangent": 0.21195652173913043,
+  "readout_ms": 12,
+  "subframes": 8,
+  "primary_frame_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "sensor_profiles": {
+    "fast": [
+      [
+        200,
+        200,
+        200
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "slowall": [
+      [
+        10,
+        20,
+        10
+      ],
+      [
+        20,
+        20,
+        20
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "slowall-01",
+      "probe": -1,
+      "seed": 616948169,
+      "scene_seed": 519778907,
+      "split": "prospective-transfer",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.08883765266129398,
+        "y": 0.007068426811738079,
+        "yaw": 0.009482417871216613
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.039924164975102205,
+        -0.16184976684101177,
+        -0.42483873565000757,
+        0.08905336868222424
+      ],
+      "world_seed": 205843024,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-01",
+      "repeat": false,
+      "phase": 0
+    },
+    {
+      "clip_id": "slowall-02",
+      "probe": -1,
+      "seed": 312118481,
+      "scene_seed": 987452657,
+      "split": "prospective-transfer",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.09730241794335076,
+        "y": 0.015249891977308121,
+        "yaw": -0.006140604685167011
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.22266357068084763,
+        -0.11370530019523145,
+        0.060562565557239045,
+        -0.11262318626783491
+      ],
+      "world_seed": 685438861,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-02",
+      "repeat": false,
+      "phase": 1
+    },
+    {
+      "clip_id": "slowall-03",
+      "probe": -1,
+      "seed": 767122529,
+      "scene_seed": 99380458,
+      "split": "prospective-transfer",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.11728908120953667,
+        "y": 0.01470402940388003,
+        "yaw": -0.013534379645811612
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.2354127296983929,
+        -0.1877509341796259,
+        0.4266871251264719,
+        0.4028281048301926
+      ],
+      "world_seed": 12920637,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-03",
+      "repeat": false,
+      "phase": 0
+    },
+    {
+      "clip_id": "slowall-04",
+      "probe": -1,
+      "seed": 539252757,
+      "scene_seed": 862051060,
+      "split": "prospective-transfer",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.09518893195551155,
+        "y": 0.009318344103346865,
+        "yaw": 0.00420003378435764
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.23930857901654712,
+        0.22837485709820093,
+        -0.28786590652510163,
+        0.3411702763895348
+      ],
+      "world_seed": 719774468,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-04",
+      "repeat": false,
+      "phase": 1
+    },
+    {
+      "clip_id": "slowall-05",
+      "probe": -1,
+      "seed": 976793370,
+      "scene_seed": 31243294,
+      "split": "prospective-transfer",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.047809201577541746,
+        "y": -0.013122713649551728,
+        "yaw": 0.006662994719704204
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.16966442894037637,
+        -0.0751109606246782,
+        -0.23820130091013997,
+        -0.22524902473401542
+      ],
+      "world_seed": 223488502,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-05",
+      "repeat": false,
+      "phase": 0
+    },
+    {
+      "clip_id": "slowall-06",
+      "probe": -1,
+      "seed": 228425678,
+      "scene_seed": 373436728,
+      "split": "prospective-transfer",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.1171586339084657,
+        "y": -0.017622653270862047,
+        "yaw": 0.011357351649060876
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.4145070292818963,
+        0.33462093445688545,
+        0.24071460714557236,
+        -0.3459269763222387
+      ],
+      "world_seed": 230212875,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-06",
+      "repeat": false,
+      "phase": 1
+    },
+    {
+      "clip_id": "slowall-07",
+      "probe": -1,
+      "seed": 237146242,
+      "scene_seed": 43937789,
+      "split": "prospective-transfer",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.10490994156156001,
+        "y": 0.0108685621012194,
+        "yaw": 0.005240585364346146
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.17328867611466242,
+        -0.14447503396522443,
+        0.4077820613413726,
+        0.05746842675141317
+      ],
+      "world_seed": 112087577,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-07",
+      "repeat": false,
+      "phase": 0
+    },
+    {
+      "clip_id": "slowall-08",
+      "probe": -1,
+      "seed": 569215014,
+      "scene_seed": 341340333,
+      "split": "prospective-transfer",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.0868597607648532,
+        "y": 0.0015903456504420092,
+        "yaw": -0.011002088060677775
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.09831045705005093,
+        -0.07011814174727188,
+        -0.37610329027278344,
+        -0.23836859018241724
+      ],
+      "world_seed": 573573,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "slowall-08",
+      "repeat": false,
+      "phase": 1
+    }
+  ],
+  "assignments": [
+    [
+      "slowall-04",
+      "A"
+    ],
+    [
+      "slowall-04",
+      "V-slowall"
+    ],
+    [
+      "slowall-04",
+      "B-slowall"
+    ],
+    [
+      "slowall-08",
+      "A"
+    ],
+    [
+      "slowall-08",
+      "B-slowall"
+    ],
+    [
+      "slowall-08",
+      "V-slowall"
+    ],
+    [
+      "slowall-03",
+      "A"
+    ],
+    [
+      "slowall-03",
+      "V-slowall"
+    ],
+    [
+      "slowall-03",
+      "B-slowall"
+    ],
+    [
+      "slowall-06",
+      "V-slowall"
+    ],
+    [
+      "slowall-06",
+      "B-slowall"
+    ],
+    [
+      "slowall-06",
+      "A"
+    ],
+    [
+      "slowall-02",
+      "A"
+    ],
+    [
+      "slowall-02",
+      "B-slowall"
+    ],
+    [
+      "slowall-02",
+      "V-slowall"
+    ],
+    [
+      "slowall-07",
+      "A"
+    ],
+    [
+      "slowall-07",
+      "V-slowall"
+    ],
+    [
+      "slowall-07",
+      "B-slowall"
+    ],
+    [
+      "slowall-01",
+      "B-slowall"
+    ],
+    [
+      "slowall-01",
+      "A"
+    ],
+    [
+      "slowall-01",
+      "V-slowall"
+    ],
+    [
+      "slowall-05",
+      "V-slowall"
+    ],
+    [
+      "slowall-05",
+      "A"
+    ],
+    [
+      "slowall-05",
+      "B-slowall"
+    ]
+  ]
+}

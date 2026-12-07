@@ -1,0 +1,17 @@
+83a4b260903e8d238a90df791ec17be4d2fe633259ea86c9784a1b409c7d8827  REGISTRATION.md
+e6359c23bc862643c0460827fb39ef0222dd591a35dc7c5da80e4e2c7be9e22f  design.json
+76b7c6c622ba058d20b2c585ef2313ee31187eb59cc0b57b1baa03feb581593c  register.py
+26da52b3bf590737ff21bd371f73ccfdfc9547f3289f3f275a6110b4458b9658  registered-utc.txt
+361dbe1c6e8f790a42264fea8b73889edf80053586c58715ee44220f2bfc115f  native.py
+27779b8913d97903020ab5d823fa02e04a05be906ffd8417b7ca6c08dd8822fd  launch.py
+b5528559556fda208db014c13a6cc07a7138558015c8449d93eb57103542eec9  ../north-star-fast-turn-preview-map-transfer-dev-v1/completed.sha256
+4ae114aa4228e32ffd2448eef92442ac5d50d5649d7e78041fcd0f15217ef2cb  ../north-star-fast-turn-preview-map-transfer-dev-v1/operator_map.py
+fec331777d88e69b7f0abf2398ab5c25bb33c8e1bcb06c03a1d2589cc77e3173  ../north-star-fast-turn-preview-map-transfer-dev-v1/measure.py
+897c1842e3b7b1273ee65cabd2f468ff60549160ac017cf08d1d9f6d0562b9f5  ../north-star-fast-turn-preview-map-transfer-dev-v1/aggregate.py
+57afe143e83d3b6363210acea76cacbfc186886dc0da03286191371df05eb736  ../north-star-preview-mechanism-v1/head-preview60.npz
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py
+4819f8da782dff0414d43867a0b0bc1746e01862631879f677a381975b41266c  ../north-star-motion-dev-v1/model-preopen-S_joint.npz
+aa739a2e3e6316d244a034eb51a182a0a2847c721b302e20b28790994e334cb1  ../north-star-motion-dev-v1/model-preopen-C_joint.npz
+10096160c091917c93a32f9362e3001108b671eaf1030bac87ec60b8e01b7e1d  ../north-star-motion-dev-v1/model-nominal-S_joint.npz
+03b4fead7c3f41d8cb2cbba5f75d43520b25a9e26c6985c1bd3fd500647eb88c  ../north-star-motion-dev-v1/model-nominal-C_joint.npz
+ab3e807151e9c3322d6bf551ee3c983bd4344eee2b3da46f5660250117b148d0  ../north-star-fast-turn-preview-physics-dev-v1/native.py

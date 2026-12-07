@@ -1,0 +1,91 @@
+{
+  "duration_s": 5,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "width": 384,
+  "height": 216,
+  "exposures_ms": [
+    20
+  ],
+  "readout_ms": 0,
+  "reference_clock": "frame centers in [0,5) at (0.5+frame_id)/30 after warmup",
+  "clips": [
+    {
+      "clip_id": "34",
+      "seed": 90142034,
+      "scene_seed": 91142034,
+      "trajectory_group_id": "confirm-area-rgb-90142034",
+      "initial_pose": {
+        "x": 0.04076,
+        "y": -0.25869,
+        "yaw": -0.0862
+      },
+      "surface": "flat",
+      "split": "confirmation",
+      "profile": "lateral",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.19513,
+          0.0,
+          0.0
+        ],
+        [
+          1.27334,
+          0.19513,
+          0.0,
+          0.0
+        ],
+        [
+          1.67334,
+          0.19513,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.19513,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.19513,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.19513,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "frame_ids": [
+    5,
+    15,
+    25,
+    35,
+    45,
+    55,
+    65,
+    75,
+    85,
+    95,
+    105
+  ],
+  "noise": {
+    "electrons_per_unit": 2500,
+    "read_noise_electrons": 3
+  }
+}

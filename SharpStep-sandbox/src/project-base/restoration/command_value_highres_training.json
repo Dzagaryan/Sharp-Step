@@ -1,0 +1,19 @@
+{
+  "status": "Development image checkpoint at its actual 384×216 evaluation resolution",
+  "width": 384,
+  "height": 216,
+  "fps": 30,
+  "clip_reference_start_s": 0.8,
+  "clip_reference_stop_s": 6.3,
+  "exposure_ms": 20,
+  "readout_ms": 10,
+  "quadrature_samples": 7,
+  "profiles": ["steady", "speed_change", "turn", "combined"],
+  "scenes": ["covered", "obstacles"],
+  "seed_split": {
+    "7401": "train", "7411": "train", "7421": "train",
+    "7402": "validation", "7412": "validation", "7422": "validation"
+  },
+  "all_rollouts": false,
+  "notes": "Development only. Maintain split boundaries at the trajectory seed. Pilot seeds 7462, 7471 and 7481 remain separate for transfer checks. Future independent confirmation uses new trajectories and layouts."
+}

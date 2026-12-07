@@ -1,0 +1,20 @@
+{
+  "detectron2": {
+    "url": "https://github.com/facebookresearch/detectron2.git",
+    "commit": "247691a1c292654867deb35cabb27f18d75a1363"
+  },
+  "DeepGyro": {
+    "url": "https://github.com/jannemus/DeepGyro.git",
+    "commit": "65a0c8419a43373dc96a7159f19c00aa147632a3"
+  },
+  "RSCD": {
+    "url": "https://github.com/zzh-tech/RSCD.git",
+    "commit": "676a504bade9b4385d2e3fb19f52b769273464ff",
+    "patch": "RSCD.patch"
+  },
+  "unrolling": {
+    "url": "https://github.com/IRVLab/unrolling.git",
+    "commit": "4f810f13d9a695c05ae6097108c3a98d791f1e0d",
+    "patch": "unrolling.patch"
+  }
+}

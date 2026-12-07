@@ -1,0 +1,12 @@
+18dd77be66134b524c490de53803fcc20702c481fa1a8e138d625a768db782cd  PROTOCOL.md
+66af7d028aeb5a361d1753a9dbcf65301ad0722a8e38cc97f58e05ce90463982  register.py
+79572f99d2e35892d198f3adf4cfacb114e877bb3f2c0c06fd7ebe1309b80a5c  physics.py
+d72f72a596daea903139a32a3cce2abf28a6dbbc7239d1793a390175c357d34a  design.json
+2e19fbe2dc5ebb0d33bc2d69ae7131ad0a455370866a0cc81a8a39e214129535  ../photon-first/first_blind.pt
+7db5d5a66a57174f103f439acba96526bbabd2ebc56e28f34e31c5b1c55f194c  ../photon-first/first_guided.pt
+f97d05a68c061817ab7a94ab6523a3dddcf4970dc2c8fc6b629a73453fec327a  ../photon-first/raw_blind.pt
+8490e849e8fec207f12519626d9f5d8ec038b8be700fed2ee642c3fd475b9536  ../photon-first/validation.json
+08bd8a709d158645a8715d0c927276197890b8894ee4554e19b69127f90f0ef8  ../../trajectory-wiener-cnn-v1/blind.pt
+11c8d2f6c8988cea95a42c284d319ac295922291db0affc7739d35bef887bf16  ../../trajectory-wiener-cnn-v1/strength.pkl
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../../control_gs/render.py
+1f673ecbd9662848b99f09ca97f18272cf115ccc5dff71f6a9d998a3e70fb577  ../../../control_gs/motions.py

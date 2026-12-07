@@ -1,0 +1,543 @@
+{
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "subframes": 48,
+  "format": "sharpstep-live-joint-confirmation-v1",
+  "stage": "Prospective live confirmation for a new shot-aware pipeline. The earlier GS20 dataset and closed-loop pilot are separate.",
+  "lights": [
+    1000
+  ],
+  "arms": [
+    [
+      "fixed8",
+      "photon_raw"
+    ],
+    [
+      "fixed8",
+      "photon"
+    ],
+    [
+      "fixed8",
+      "photon_s"
+    ],
+    [
+      "fixed8",
+      "photon_c"
+    ],
+    [
+      "fixed2",
+      "photon"
+    ],
+    [
+      "motion_s",
+      "photon_s"
+    ],
+    [
+      "motion_c",
+      "photon_c"
+    ]
+  ],
+  "primary": [
+    "motion_c",
+    "photon_c"
+  ],
+  "hypotheses": "Simultaneous claims on one primary assembly. Age all-intended p95 <=33.33ms and improvement >=5ms against the fastest quality-eligible sensor or RGB rival. Each applied age <= independently validated phase deadline for >=95% of all intended frames. Error reduction >=0.020px at width192 against the best time-eligible sensor/RGB rival. Loss guards <=3 percentage points retention and <=0.10dB PSNR. Report outcome on each row and joint conclusion. Matched direct comparison versus motion_s/photon_s. Any favorable result requires comparison with strongest eligible, never just a waiting sensor.",
+  "comparison": "Competitors fixed8 raw, fixed8 photon, fixed8 photon_s, fixed2 photon, motion_s/photon_s. Fixed8 photon_c isolates the effect of exposure selection. Speed eligibility relative to primary: EPE within +.020, retention within -.03 and PSNR within -.10 of candidate. Accuracy eligibility: age difference <=1ms slower than primary and reference p95 <=33.33ms. Compute paired comparisons to each and simultaneous uncertainty, preserve eligibility-selection uncertainty. Report each unfiltered arm regardless.",
+  "action_clock": "Three phase ages for the 36 planned frames from the independent six-route calibration/challenge: 23.333333, 150, 210ms. Last phase right-censored at widest tested delay. Missing/non-used frames are failures, not omitted. Thresholds pertain to a 4pixel pointing tolerance, first 300ms after delaying an action.",
+  "camera": "2ms or 8ms linear GS, 48 midpoint samples, shot/read noise 1000 white e− per 8ms, σread=3e−, same light and seeds. For adaptive policies lock at/before c−20ms; 2ms when the 75th percentile predicted 8ms trail on a fixed coarse grid at depth 1.5m >=1.5 native pixels, otherwise 8ms. Identical policy for S and C, strongest sensor-free shorter fixed exposure is permitted. First frames use preset 8ms until the required information arrives. No tuning on these routes.",
+  "decoder": "All photon arms use a physically calibrated 5x5 local Wiener estimate. S/C additionally apply the same previously fitted pose-guided residual gain 0.20649733. Both get the option of precomputing fixed-point remap tables. Postponed or missed programming is logged. Baseline raw and equally fast unguided denoiser included.",
+  "sample": "12 independently seeded episodes (four per surface), 36 consecutive frames per treatment. Fixed independent initial scenes/positions. Cluster is full physical route; all 12 reported, no adaptive size or removal. With 12 episodes intervals may cross practical thresholds; that produces an inconclusive decision. Both late and missing actions are in denominator. Distinct paths under different visually coupled controllers quantify system effects.",
+  "inference": "Stratified paired whole-episode bootstrap, 9999 samples, seed 265902. Discrete all-frame p95 computed on all intended frames across resampled episodes, not averaging route p95. Quality is equally weighted per route. Retention and EPE refer to existing common geometric definition within each actual arm trajectory. Simultaneous bounds across all registered pairwise endpoints using max standardized deviation; resample eligibility sets too. If any planned route has no eligible features, track-based scientific acceptance remains indeterminate. Geometry-only improvements cannot close the endpoint.",
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 266201,
+      "scene_seed": 1266201,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266201",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 266202,
+      "scene_seed": 1266202,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266202",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 266203,
+      "scene_seed": 1266203,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266203",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "04",
+      "seed": 266204,
+      "scene_seed": 1266204,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266204",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.04,
+        "y": -0.03,
+        "yaw": 0.04
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "05",
+      "seed": 266205,
+      "scene_seed": 1266205,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266205",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.04,
+        "y": -0.03,
+        "yaw": 0.04
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "06",
+      "seed": 266206,
+      "scene_seed": 1266206,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266206",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.04,
+        "y": -0.03,
+        "yaw": 0.04
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "07",
+      "seed": 266207,
+      "scene_seed": 1266207,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266207",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": -0.08,
+        "y": 0.06,
+        "yaw": -0.08
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "08",
+      "seed": 266208,
+      "scene_seed": 1266208,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266208",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": -0.08,
+        "y": 0.06,
+        "yaw": -0.08
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "09",
+      "seed": 266209,
+      "scene_seed": 1266209,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266209",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": -0.08,
+        "y": 0.06,
+        "yaw": -0.08
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "10",
+      "seed": 266210,
+      "scene_seed": 1266210,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266210",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.07,
+        "y": -0.065,
+        "yaw": 0.1
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "11",
+      "seed": 266211,
+      "scene_seed": 1266211,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266211",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.07,
+        "y": -0.065,
+        "yaw": 0.1
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "12",
+      "seed": 266212,
+      "scene_seed": 1266212,
+      "split": "independent-confirmation",
+      "trajectory_group_id": "live-confirm-266212",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0.07,
+        "y": -0.065,
+        "yaw": 0.1
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

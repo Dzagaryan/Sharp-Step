@@ -1,0 +1,2858 @@
+{
+  "format": "go2-gs-corpus-design-v1",
+  "duration_s": 5,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "width": 384,
+  "height": 216,
+  "exposures_ms": [
+    20
+  ],
+  "readout_ms": 0,
+  "reference_clock": "frame centers in [0,5) at (0.5+frame_id)/30 after warmup",
+  "assignment": "fixed unique seeds 263001-263060; independently generated terrain, policy rollout, reset pose and scene seed per clip. Same parent trajectory belongs only to its declared split.",
+  "coverage": "flat/wave/uneven and five profiles in each split; whole physical rollout is the inference unit. Image noise/config and sets freeze before scoring.",
+  "recovery": "On infrastructure failure retry the same inputs; report any simulation termination and keep it in the log, never substitute silently.",
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 263026,
+      "split": "train",
+      "surface": "wave",
+      "profile": "lateral",
+      "scene_seed": 1263026,
+      "trajectory_group_id": "go2-gs-263026",
+      "initial_pose": {
+        "x": 0.15166,
+        "y": 0.10897,
+        "yaw": 0.17524
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2856,
+          0.0,
+          0.0
+        ],
+        [
+          1.21,
+          0.2856,
+          0.0,
+          0.0
+        ],
+        [
+          1.61,
+          0.2856,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2856,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2856,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2856,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 263047,
+      "split": "train",
+      "surface": "flat",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263047,
+      "trajectory_group_id": "go2-gs-263047",
+      "initial_pose": {
+        "x": 0.07485,
+        "y": -0.0229,
+        "yaw": 0.13465
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.415,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.415,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 263004,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "turn",
+      "scene_seed": 1263004,
+      "trajectory_group_id": "go2-gs-263004",
+      "initial_pose": {
+        "x": -0.04757,
+        "y": 0.14741,
+        "yaw": 0.1093
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4413,
+          0.0,
+          0.0
+        ],
+        [
+          1.03,
+          0.4413,
+          0.0,
+          0.0
+        ],
+        [
+          1.33,
+          0.4413,
+          0.0,
+          -0.3016
+        ],
+        [
+          3.8,
+          0.4413,
+          0.0,
+          -0.3016
+        ],
+        [
+          4.15,
+          0.4413,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4413,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "04",
+      "seed": 263050,
+      "split": "train",
+      "surface": "wave",
+      "profile": "straight",
+      "scene_seed": 1263050,
+      "trajectory_group_id": "go2-gs-263050",
+      "initial_pose": {
+        "x": 0.1012,
+        "y": -0.00635,
+        "yaw": -0.0634
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4405,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4405,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "05",
+      "seed": 263049,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "lateral",
+      "scene_seed": 1263049,
+      "trajectory_group_id": "go2-gs-263049",
+      "initial_pose": {
+        "x": -0.22896,
+        "y": 0.10806,
+        "yaw": 0.1298
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2586,
+          0.0,
+          0.0
+        ],
+        [
+          1.11,
+          0.2586,
+          0.0,
+          0.0
+        ],
+        [
+          1.51,
+          0.2586,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2586,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2586,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2586,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "06",
+      "seed": 263005,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "straight",
+      "scene_seed": 1263005,
+      "trajectory_group_id": "go2-gs-263005",
+      "initial_pose": {
+        "x": -0.14149,
+        "y": 0.05054,
+        "yaw": -0.01399
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3827,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3827,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "07",
+      "seed": 263035,
+      "split": "train",
+      "surface": "wave",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263035,
+      "trajectory_group_id": "go2-gs-263035",
+      "initial_pose": {
+        "x": 0.23724,
+        "y": -0.06693,
+        "yaw": -0.0208
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.3545,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.3545,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "08",
+      "seed": 263006,
+      "split": "train",
+      "surface": "flat",
+      "profile": "straight",
+      "scene_seed": 1263006,
+      "trajectory_group_id": "go2-gs-263006",
+      "initial_pose": {
+        "x": -0.21292,
+        "y": 0.28995,
+        "yaw": -0.14877
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.476,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.476,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "09",
+      "seed": 263053,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "straight",
+      "scene_seed": 1263053,
+      "trajectory_group_id": "go2-gs-263053",
+      "initial_pose": {
+        "x": 0.19574,
+        "y": 0.14046,
+        "yaw": 0.19139
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4756,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4756,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "10",
+      "seed": 263024,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "changing_speed",
+      "scene_seed": 1263024,
+      "trajectory_group_id": "go2-gs-263024",
+      "initial_pose": {
+        "x": 0.14289,
+        "y": -0.26282,
+        "yaw": 0.07451
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2057,
+          0.0,
+          0.0
+        ],
+        [
+          1.41,
+          0.2057,
+          0.0,
+          0.0
+        ],
+        [
+          1.96,
+          0.4596,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.4596,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2057,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2057,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "11",
+      "seed": 263018,
+      "split": "train",
+      "surface": "flat",
+      "profile": "straight",
+      "scene_seed": 1263018,
+      "trajectory_group_id": "go2-gs-263018",
+      "initial_pose": {
+        "x": 0.13283,
+        "y": 0.23978,
+        "yaw": 0.18542
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3317,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3317,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "12",
+      "seed": 263055,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "turn",
+      "scene_seed": 1263055,
+      "trajectory_group_id": "go2-gs-263055",
+      "initial_pose": {
+        "x": -0.10844,
+        "y": 0.25392,
+        "yaw": 0.02529
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3813,
+          0.0,
+          0.0
+        ],
+        [
+          1.14,
+          0.3813,
+          0.0,
+          0.0
+        ],
+        [
+          1.44,
+          0.3813,
+          0.0,
+          0.2593
+        ],
+        [
+          3.8,
+          0.3813,
+          0.0,
+          0.2593
+        ],
+        [
+          4.15,
+          0.3813,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3813,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "13",
+      "seed": 263048,
+      "split": "train",
+      "surface": "flat",
+      "profile": "turn",
+      "scene_seed": 1263048,
+      "trajectory_group_id": "go2-gs-263048",
+      "initial_pose": {
+        "x": 0.284,
+        "y": 0.05413,
+        "yaw": 0.04897
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.432,
+          0.0,
+          0.0
+        ],
+        [
+          1.04,
+          0.432,
+          0.0,
+          0.0
+        ],
+        [
+          1.34,
+          0.432,
+          0.0,
+          -0.4813
+        ],
+        [
+          3.8,
+          0.432,
+          0.0,
+          -0.4813
+        ],
+        [
+          4.15,
+          0.432,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.432,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "14",
+      "seed": 263056,
+      "split": "train",
+      "surface": "flat",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263056,
+      "trajectory_group_id": "go2-gs-263056",
+      "initial_pose": {
+        "x": -0.28266,
+        "y": 0.27544,
+        "yaw": -0.10611
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4006,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.4006,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "15",
+      "seed": 263015,
+      "split": "train",
+      "surface": "wave",
+      "profile": "changing_speed",
+      "scene_seed": 1263015,
+      "trajectory_group_id": "go2-gs-263015",
+      "initial_pose": {
+        "x": 0.02411,
+        "y": 0.26887,
+        "yaw": -0.05183
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.1981,
+          0.0,
+          0.0
+        ],
+        [
+          1.23,
+          0.1981,
+          0.0,
+          0.0
+        ],
+        [
+          1.78,
+          0.3651,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3651,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.1981,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.1981,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "16",
+      "seed": 263034,
+      "split": "train",
+      "surface": "flat",
+      "profile": "lateral",
+      "scene_seed": 1263034,
+      "trajectory_group_id": "go2-gs-263034",
+      "initial_pose": {
+        "x": 0.28937,
+        "y": -0.05327,
+        "yaw": 0.04993
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2326,
+          0.0,
+          0.0
+        ],
+        [
+          1.01,
+          0.2326,
+          0.0,
+          0.0
+        ],
+        [
+          1.41,
+          0.2326,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2326,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2326,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2326,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "17",
+      "seed": 263044,
+      "split": "train",
+      "surface": "wave",
+      "profile": "turn",
+      "scene_seed": 1263044,
+      "trajectory_group_id": "go2-gs-263044",
+      "initial_pose": {
+        "x": 0.13971,
+        "y": -0.05051,
+        "yaw": 0.10803
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4155,
+          0.0,
+          0.0
+        ],
+        [
+          1.36,
+          0.4155,
+          0.0,
+          0.0
+        ],
+        [
+          1.66,
+          0.4155,
+          0.0,
+          -0.4736
+        ],
+        [
+          3.8,
+          0.4155,
+          0.0,
+          -0.4736
+        ],
+        [
+          4.15,
+          0.4155,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4155,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "18",
+      "seed": 263010,
+      "split": "train",
+      "surface": "wave",
+      "profile": "straight",
+      "scene_seed": 1263010,
+      "trajectory_group_id": "go2-gs-263010",
+      "initial_pose": {
+        "x": 0.03552,
+        "y": -0.10043,
+        "yaw": 0.01254
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4103,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4103,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "19",
+      "seed": 263017,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "lateral",
+      "scene_seed": 1263017,
+      "trajectory_group_id": "go2-gs-263017",
+      "initial_pose": {
+        "x": -0.20487,
+        "y": 0.02745,
+        "yaw": 0.17809
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2091,
+          0.0,
+          0.0
+        ],
+        [
+          1.42,
+          0.2091,
+          0.0,
+          0.0
+        ],
+        [
+          1.82,
+          0.2091,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2091,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2091,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2091,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "20",
+      "seed": 263029,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263029,
+      "trajectory_group_id": "go2-gs-263029",
+      "initial_pose": {
+        "x": 0.11017,
+        "y": 0.12619,
+        "yaw": -0.1713
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4285,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.4285,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "21",
+      "seed": 263040,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "turn",
+      "scene_seed": 1263040,
+      "trajectory_group_id": "go2-gs-263040",
+      "initial_pose": {
+        "x": -0.02174,
+        "y": 0.29404,
+        "yaw": -0.15349
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.324,
+          0.0,
+          0.0
+        ],
+        [
+          1.42,
+          0.324,
+          0.0,
+          0.0
+        ],
+        [
+          1.72,
+          0.324,
+          0.0,
+          0.4289
+        ],
+        [
+          3.8,
+          0.324,
+          0.0,
+          0.4289
+        ],
+        [
+          4.15,
+          0.324,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.324,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "22",
+      "seed": 263051,
+      "split": "train",
+      "surface": "flat",
+      "profile": "lateral",
+      "scene_seed": 1263051,
+      "trajectory_group_id": "go2-gs-263051",
+      "initial_pose": {
+        "x": 0.07649,
+        "y": 0.21065,
+        "yaw": -0.11822
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2236,
+          0.0,
+          0.0
+        ],
+        [
+          1.43,
+          0.2236,
+          0.0,
+          0.0
+        ],
+        [
+          1.83,
+          0.2236,
+          -0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2236,
+          -0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2236,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2236,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "23",
+      "seed": 263028,
+      "split": "train",
+      "surface": "wave",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263028,
+      "trajectory_group_id": "go2-gs-263028",
+      "initial_pose": {
+        "x": -0.16886,
+        "y": -0.02594,
+        "yaw": 0.0614
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4572,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.4572,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "24",
+      "seed": 263039,
+      "split": "train",
+      "surface": "flat",
+      "profile": "changing_speed",
+      "scene_seed": 1263039,
+      "trajectory_group_id": "go2-gs-263039",
+      "initial_pose": {
+        "x": -0.06811,
+        "y": -0.1801,
+        "yaw": -0.11771
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.1992,
+          0.0,
+          0.0
+        ],
+        [
+          1.28,
+          0.1992,
+          0.0,
+          0.0
+        ],
+        [
+          1.83,
+          0.4863,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.4863,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.1992,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.1992,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "25",
+      "seed": 263019,
+      "split": "train",
+      "surface": "wave",
+      "profile": "changing_speed",
+      "scene_seed": 1263019,
+      "trajectory_group_id": "go2-gs-263019",
+      "initial_pose": {
+        "x": -0.05275,
+        "y": -0.13025,
+        "yaw": 0.00965
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2908,
+          0.0,
+          0.0
+        ],
+        [
+          1.25,
+          0.2908,
+          0.0,
+          0.0
+        ],
+        [
+          1.8,
+          0.4071,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.4071,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2908,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2908,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "26",
+      "seed": 263001,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "lateral",
+      "scene_seed": 1263001,
+      "trajectory_group_id": "go2-gs-263001",
+      "initial_pose": {
+        "x": 0.22716,
+        "y": -0.14023,
+        "yaw": 0.13004
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2213,
+          0.0,
+          0.0
+        ],
+        [
+          1.14,
+          0.2213,
+          0.0,
+          0.0
+        ],
+        [
+          1.54,
+          0.2213,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2213,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2213,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2213,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "27",
+      "seed": 263008,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263008,
+      "trajectory_group_id": "go2-gs-263008",
+      "initial_pose": {
+        "x": -0.17101,
+        "y": -0.2043,
+        "yaw": -0.14429
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.3306,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.3306,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "28",
+      "seed": 263052,
+      "split": "train",
+      "surface": "flat",
+      "profile": "lateral",
+      "scene_seed": 1263052,
+      "trajectory_group_id": "go2-gs-263052",
+      "initial_pose": {
+        "x": 0.13506,
+        "y": 0.03402,
+        "yaw": -0.04923
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2104,
+          0.0,
+          0.0
+        ],
+        [
+          1.07,
+          0.2104,
+          0.0,
+          0.0
+        ],
+        [
+          1.47,
+          0.2104,
+          -0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2104,
+          -0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2104,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2104,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "29",
+      "seed": 263021,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "changing_speed",
+      "scene_seed": 1263021,
+      "trajectory_group_id": "go2-gs-263021",
+      "initial_pose": {
+        "x": -0.11605,
+        "y": -0.1049,
+        "yaw": 0.17959
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2638,
+          0.0,
+          0.0
+        ],
+        [
+          1.32,
+          0.2638,
+          0.0,
+          0.0
+        ],
+        [
+          1.87,
+          0.4846,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.4846,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2638,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2638,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "30",
+      "seed": 263009,
+      "split": "train",
+      "surface": "wave",
+      "profile": "turn",
+      "scene_seed": 1263009,
+      "trajectory_group_id": "go2-gs-263009",
+      "initial_pose": {
+        "x": -0.14226,
+        "y": -0.21104,
+        "yaw": -0.03884
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.446,
+          0.0,
+          0.0
+        ],
+        [
+          1.3,
+          0.446,
+          0.0,
+          0.0
+        ],
+        [
+          1.6,
+          0.446,
+          0.0,
+          0.2706
+        ],
+        [
+          3.8,
+          0.446,
+          0.0,
+          0.2706
+        ],
+        [
+          4.15,
+          0.446,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.446,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "31",
+      "seed": 263023,
+      "split": "train",
+      "surface": "flat",
+      "profile": "straight",
+      "scene_seed": 1263023,
+      "trajectory_group_id": "go2-gs-263023",
+      "initial_pose": {
+        "x": -0.00446,
+        "y": -0.09998,
+        "yaw": 0.18798
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4747,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4747,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "32",
+      "seed": 263031,
+      "split": "train",
+      "surface": "flat",
+      "profile": "turn",
+      "scene_seed": 1263031,
+      "trajectory_group_id": "go2-gs-263031",
+      "initial_pose": {
+        "x": 0.27799,
+        "y": 0.22217,
+        "yaw": 0.19885
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3941,
+          0.0,
+          0.0
+        ],
+        [
+          1.35,
+          0.3941,
+          0.0,
+          0.0
+        ],
+        [
+          1.65,
+          0.3941,
+          0.0,
+          -0.4123
+        ],
+        [
+          3.8,
+          0.3941,
+          0.0,
+          -0.4123
+        ],
+        [
+          4.15,
+          0.3941,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3941,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "33",
+      "seed": 263041,
+      "split": "train",
+      "surface": "wave",
+      "profile": "turn",
+      "scene_seed": 1263041,
+      "trajectory_group_id": "go2-gs-263041",
+      "initial_pose": {
+        "x": -0.29874,
+        "y": 0.02071,
+        "yaw": -0.16336
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3209,
+          0.0,
+          0.0
+        ],
+        [
+          1.34,
+          0.3209,
+          0.0,
+          0.0
+        ],
+        [
+          1.64,
+          0.3209,
+          0.0,
+          0.2334
+        ],
+        [
+          3.8,
+          0.3209,
+          0.0,
+          0.2334
+        ],
+        [
+          4.15,
+          0.3209,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3209,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "34",
+      "seed": 263042,
+      "split": "train",
+      "surface": "wave",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263042,
+      "trajectory_group_id": "go2-gs-263042",
+      "initial_pose": {
+        "x": -0.26939,
+        "y": -0.0346,
+        "yaw": 0.13819
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4112,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.4112,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "35",
+      "seed": 263014,
+      "split": "train",
+      "surface": "flat",
+      "profile": "changing_speed",
+      "scene_seed": 1263014,
+      "trajectory_group_id": "go2-gs-263014",
+      "initial_pose": {
+        "x": -0.20322,
+        "y": 0.21686,
+        "yaw": -0.14045
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2494,
+          0.0,
+          0.0
+        ],
+        [
+          1.21,
+          0.2494,
+          0.0,
+          0.0
+        ],
+        [
+          1.76,
+          0.3969,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3969,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2494,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2494,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "36",
+      "seed": 263011,
+      "split": "train",
+      "surface": "flat",
+      "profile": "changing_speed",
+      "scene_seed": 1263011,
+      "trajectory_group_id": "go2-gs-263011",
+      "initial_pose": {
+        "x": 0.00049,
+        "y": -0.22684,
+        "yaw": 0.11053
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.1857,
+          0.0,
+          0.0
+        ],
+        [
+          1.07,
+          0.1857,
+          0.0,
+          0.0
+        ],
+        [
+          1.62,
+          0.3373,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3373,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.1857,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.1857,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "37",
+      "seed": 263012,
+      "split": "train",
+      "surface": "flat",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263012,
+      "trajectory_group_id": "go2-gs-263012",
+      "initial_pose": {
+        "x": -0.18818,
+        "y": -0.0816,
+        "yaw": 0.18798
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.4813,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.4813,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "38",
+      "seed": 263013,
+      "split": "train",
+      "surface": "wave",
+      "profile": "lateral",
+      "scene_seed": 1263013,
+      "trajectory_group_id": "go2-gs-263013",
+      "initial_pose": {
+        "x": -0.19567,
+        "y": 0.11524,
+        "yaw": 0.07042
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2784,
+          0.0,
+          0.0
+        ],
+        [
+          1.42,
+          0.2784,
+          0.0,
+          0.0
+        ],
+        [
+          1.82,
+          0.2784,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2784,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2784,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2784,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "39",
+      "seed": 263022,
+      "split": "train",
+      "surface": "uneven",
+      "profile": "straight",
+      "scene_seed": 1263022,
+      "trajectory_group_id": "go2-gs-263022",
+      "initial_pose": {
+        "x": 0.01823,
+        "y": 0.11827,
+        "yaw": 0.04697
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3976,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3976,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "40",
+      "seed": 263038,
+      "split": "train",
+      "surface": "wave",
+      "profile": "changing_speed",
+      "scene_seed": 1263038,
+      "trajectory_group_id": "go2-gs-263038",
+      "initial_pose": {
+        "x": -0.2615,
+        "y": -0.23673,
+        "yaw": -0.04345
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2915,
+          0.0,
+          0.0
+        ],
+        [
+          1.3,
+          0.2915,
+          0.0,
+          0.0
+        ],
+        [
+          1.85,
+          0.3225,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3225,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2915,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2915,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "41",
+      "seed": 263037,
+      "split": "validation",
+      "surface": "wave",
+      "profile": "changing_speed",
+      "scene_seed": 1263037,
+      "trajectory_group_id": "go2-gs-263037",
+      "initial_pose": {
+        "x": 0.02845,
+        "y": 0.22674,
+        "yaw": 0.01805
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2488,
+          0.0,
+          0.0
+        ],
+        [
+          1.4,
+          0.2488,
+          0.0,
+          0.0
+        ],
+        [
+          1.95,
+          0.3491,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3491,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2488,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2488,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "42",
+      "seed": 263007,
+      "split": "validation",
+      "surface": "wave",
+      "profile": "straight",
+      "scene_seed": 1263007,
+      "trajectory_group_id": "go2-gs-263007",
+      "initial_pose": {
+        "x": 0.01228,
+        "y": 0.08986,
+        "yaw": 0.15103
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.3239,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.3239,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "43",
+      "seed": 263016,
+      "split": "validation",
+      "surface": "flat",
+      "profile": "lateral",
+      "scene_seed": 1263016,
+      "trajectory_group_id": "go2-gs-263016",
+      "initial_pose": {
+        "x": 0.21787,
+        "y": -0.19422,
+        "yaw": 0.16956
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2078,
+          0.0,
+          0.0
+        ],
+        [
+          1.45,
+          0.2078,
+          0.0,
+          0.0
+        ],
+        [
+          1.85,
+          0.2078,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2078,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2078,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2078,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "44",
+      "seed": 263036,
+      "split": "validation",
+      "surface": "flat",
+      "profile": "turn",
+      "scene_seed": 1263036,
+      "trajectory_group_id": "go2-gs-263036",
+      "initial_pose": {
+        "x": 0.21194,
+        "y": -0.02075,
+        "yaw": 0.19483
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4267,
+          0.0,
+          0.0
+        ],
+        [
+          1.05,
+          0.4267,
+          0.0,
+          0.0
+        ],
+        [
+          1.35,
+          0.4267,
+          0.0,
+          -0.4889
+        ],
+        [
+          3.8,
+          0.4267,
+          0.0,
+          -0.4889
+        ],
+        [
+          4.15,
+          0.4267,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4267,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "45",
+      "seed": 263046,
+      "split": "validation",
+      "surface": "uneven",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263046,
+      "trajectory_group_id": "go2-gs-263046",
+      "initial_pose": {
+        "x": 0.19696,
+        "y": -0.19978,
+        "yaw": -0.17368
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.3805,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.3805,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "46",
+      "seed": 263030,
+      "split": "validation",
+      "surface": "wave",
+      "profile": "lateral",
+      "scene_seed": 1263030,
+      "trajectory_group_id": "go2-gs-263030",
+      "initial_pose": {
+        "x": -0.22023,
+        "y": -0.16555,
+        "yaw": -0.09403
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.208,
+          0.0,
+          0.0
+        ],
+        [
+          1.11,
+          0.208,
+          0.0,
+          0.0
+        ],
+        [
+          1.51,
+          0.208,
+          -0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.208,
+          -0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.208,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.208,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "47",
+      "seed": 263002,
+      "split": "validation",
+      "surface": "wave",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263002,
+      "trajectory_group_id": "go2-gs-263002",
+      "initial_pose": {
+        "x": 0.17495,
+        "y": 0.08327,
+        "yaw": -0.15045
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.3355,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.3355,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "48",
+      "seed": 263059,
+      "split": "validation",
+      "surface": "uneven",
+      "profile": "turn",
+      "scene_seed": 1263059,
+      "trajectory_group_id": "go2-gs-263059",
+      "initial_pose": {
+        "x": 0.00482,
+        "y": 0.11911,
+        "yaw": -0.05879
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4597,
+          0.0,
+          0.0
+        ],
+        [
+          1.37,
+          0.4597,
+          0.0,
+          0.0
+        ],
+        [
+          1.67,
+          0.4597,
+          0.0,
+          -0.3614
+        ],
+        [
+          3.8,
+          0.4597,
+          0.0,
+          -0.3614
+        ],
+        [
+          4.15,
+          0.4597,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4597,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "49",
+      "seed": 263057,
+      "split": "validation",
+      "surface": "flat",
+      "profile": "straight",
+      "scene_seed": 1263057,
+      "trajectory_group_id": "go2-gs-263057",
+      "initial_pose": {
+        "x": 0.1007,
+        "y": -0.21288,
+        "yaw": 0.1599
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4462,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4462,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "50",
+      "seed": 263043,
+      "split": "validation",
+      "surface": "uneven",
+      "profile": "changing_speed",
+      "scene_seed": 1263043,
+      "trajectory_group_id": "go2-gs-263043",
+      "initial_pose": {
+        "x": -0.00055,
+        "y": -0.29696,
+        "yaw": 0.02018
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.1845,
+          0.0,
+          0.0
+        ],
+        [
+          1.35,
+          0.1845,
+          0.0,
+          0.0
+        ],
+        [
+          1.9,
+          0.436,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.436,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.1845,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.1845,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "51",
+      "seed": 263003,
+      "split": "test",
+      "surface": "uneven",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263003,
+      "trajectory_group_id": "go2-gs-263003",
+      "initial_pose": {
+        "x": 0.0735,
+        "y": 0.20869,
+        "yaw": 0.00623
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.412,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.412,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "52",
+      "seed": 263045,
+      "split": "test",
+      "surface": "flat",
+      "profile": "accelerate_brake",
+      "scene_seed": 1263045,
+      "trajectory_group_id": "go2-gs-263045",
+      "initial_pose": {
+        "x": 0.24805,
+        "y": 0.04485,
+        "yaw": -0.06995
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.3295,
+          0.0,
+          0.0
+        ],
+        [
+          3.5,
+          0.3295,
+          0.0,
+          0.0
+        ],
+        [
+          4.15,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "53",
+      "seed": 263032,
+      "split": "test",
+      "surface": "uneven",
+      "profile": "straight",
+      "scene_seed": 1263032,
+      "trajectory_group_id": "go2-gs-263032",
+      "initial_pose": {
+        "x": 0.11053,
+        "y": 0.13542,
+        "yaw": -0.06215
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4836,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4836,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "54",
+      "seed": 263033,
+      "split": "test",
+      "surface": "wave",
+      "profile": "lateral",
+      "scene_seed": 1263033,
+      "trajectory_group_id": "go2-gs-263033",
+      "initial_pose": {
+        "x": 0.03146,
+        "y": 0.19121,
+        "yaw": -0.19625
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.1812,
+          0.0,
+          0.0
+        ],
+        [
+          1.2,
+          0.1812,
+          0.0,
+          0.0
+        ],
+        [
+          1.6,
+          0.1812,
+          0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.1812,
+          0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.1812,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.1812,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "55",
+      "seed": 263020,
+      "split": "test",
+      "surface": "wave",
+      "profile": "turn",
+      "scene_seed": 1263020,
+      "trajectory_group_id": "go2-gs-263020",
+      "initial_pose": {
+        "x": 0.10016,
+        "y": 0.23787,
+        "yaw": -0.16676
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4736,
+          0.0,
+          0.0
+        ],
+        [
+          1.2,
+          0.4736,
+          0.0,
+          0.0
+        ],
+        [
+          1.5,
+          0.4736,
+          0.0,
+          -0.4127
+        ],
+        [
+          3.8,
+          0.4736,
+          0.0,
+          -0.4127
+        ],
+        [
+          4.15,
+          0.4736,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4736,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "56",
+      "seed": 263060,
+      "split": "test",
+      "surface": "uneven",
+      "profile": "changing_speed",
+      "scene_seed": 1263060,
+      "trajectory_group_id": "go2-gs-263060",
+      "initial_pose": {
+        "x": -0.01179,
+        "y": 0.19244,
+        "yaw": 0.01731
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2904,
+          0.0,
+          0.0
+        ],
+        [
+          1.45,
+          0.2904,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.4667,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.4667,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2904,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2904,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "57",
+      "seed": 263058,
+      "split": "test",
+      "surface": "uneven",
+      "profile": "lateral",
+      "scene_seed": 1263058,
+      "trajectory_group_id": "go2-gs-263058",
+      "initial_pose": {
+        "x": -0.20803,
+        "y": 0.05918,
+        "yaw": -0.04126
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2323,
+          0.0,
+          0.0
+        ],
+        [
+          1.09,
+          0.2323,
+          0.0,
+          0.0
+        ],
+        [
+          1.49,
+          0.2323,
+          -0.18,
+          0.0
+        ],
+        [
+          3.7,
+          0.2323,
+          -0.18,
+          0.0
+        ],
+        [
+          4.15,
+          0.2323,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2323,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "58",
+      "seed": 263027,
+      "split": "test",
+      "surface": "flat",
+      "profile": "changing_speed",
+      "scene_seed": 1263027,
+      "trajectory_group_id": "go2-gs-263027",
+      "initial_pose": {
+        "x": 0.0974,
+        "y": -0.03714,
+        "yaw": -0.12874
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.2409,
+          0.0,
+          0.0
+        ],
+        [
+          1.08,
+          0.2409,
+          0.0,
+          0.0
+        ],
+        [
+          1.63,
+          0.3755,
+          0.0,
+          0.0
+        ],
+        [
+          3.3,
+          0.3755,
+          0.0,
+          0.0
+        ],
+        [
+          4.0,
+          0.2409,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.2409,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "59",
+      "seed": 263025,
+      "split": "test",
+      "surface": "flat",
+      "profile": "turn",
+      "scene_seed": 1263025,
+      "trajectory_group_id": "go2-gs-263025",
+      "initial_pose": {
+        "x": -0.13673,
+        "y": 0.03989,
+        "yaw": -0.18732
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4567,
+          0.0,
+          0.0
+        ],
+        [
+          1.35,
+          0.4567,
+          0.0,
+          0.0
+        ],
+        [
+          1.65,
+          0.4567,
+          0.0,
+          -0.3419
+        ],
+        [
+          3.8,
+          0.4567,
+          0.0,
+          -0.3419
+        ],
+        [
+          4.15,
+          0.4567,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4567,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "60",
+      "seed": 263054,
+      "split": "test",
+      "surface": "wave",
+      "profile": "straight",
+      "scene_seed": 1263054,
+      "trajectory_group_id": "go2-gs-263054",
+      "initial_pose": {
+        "x": 0.19904,
+        "y": -0.26449,
+        "yaw": 0.04616
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.4293,
+          0.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.4293,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

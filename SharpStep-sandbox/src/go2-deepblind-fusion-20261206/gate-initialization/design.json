@@ -1,0 +1,9 @@
+{
+  "gate_initialization.py": "1ebb9e61d176ec880ab9df912ed801398e9121c6d63937eed38b71fec508cd6b",
+  "gate-initialization/protocol.txt": "7091aadf6fde39fde048548b3643f2117e11108e5ab585073b15c4100e53a08c",
+  "single-rounding/registration.json": "fd791cb6004a4a4aafc840a9d3db9c8c32181a84b1a9e3e7010248b6ef97ac4d",
+  "single-rounding/validation-gains.csv": "405c950b5512f089375e5edd6dd11315f2cd02ec91496ac755c4cbe26f5190c0",
+  "fourth_models.py": "ad6f6c355e6d48a01c55c0b61ea664e30f3fc2451295986ba36400ad6dfc6442",
+  "robot_adapters.py": "ea8628ba2aeda76666e04af1686a989942ac0fff602c5824ff13676cdf66a08d",
+  "single_rounding.py": "8f0839c4e302490b95ba1aa213b38c6f6b37551386fb2b57ce5f649265c1f136"
+}

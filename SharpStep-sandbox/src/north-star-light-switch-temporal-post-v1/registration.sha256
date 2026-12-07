@@ -1,0 +1,7 @@
+4e9438ae4ef5ac16c926f3ec3df6ac898c566770e792c8bed0fdf76dbd393f46  REGISTRATION.md
+26a0667e08f85bfca7df3bf22bf2a9c3ec478db1558a04d36f9e431a16269e3f  registered-utc.txt
+059e7fe94ed0fc8e46d9076764079e023e535837a18c932880790afce66a7260  ../north-star-variable-light-command-optics-v1/completed.sha256
+cb4e76657d453719e4b901817fcec212a8f0728ee86a243351a86e97a55aab0f  ../../control_gs/temporal_photon_gs.py
+4739950355c54ca5107260654fb494bd46535bccc02e3b459ae88981a1684b85  ../../control_gs/temporal_causal_gs.py
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py
+8340a2559b2386ec5ea8f5f909448f50c9fc1c08e943c57a04058207e35f10f3  ../north-star-observed-light-pre-v1/light_policy.py

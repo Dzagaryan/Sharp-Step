@@ -1,0 +1,12 @@
+{
+  "population": "New simulated native Go2 worlds, GS20 384x216 at 30 Hz, fixed frame IDs, both maneuvers for each initial state, same pixel arrays in every comparison.",
+  "train": "40 archived ordinary routes and 54 archived turn routes in 18 families. Three-family-fold cross-fitting produces development motion estimates.",
+  "validation": "First 6 independent new families x walk/turn; fixed six evenly spaced recorded slots per route for frequent development scoring, full validation for final candidates.",
+  "test": "Last 12 independent new families x walk/turn, 24 frames per route. Equal family weights; never select on final results.",
+  "cutoff": "Immediate availability at shutter close in modeled GS with zero readout transport; measured timestamp plus recorded delivery/availability. Simulated native sensors with identity availability where no delay is recorded. No subsequent sample used, including for interpolation.",
+  "metric": "Full RGB8, fixed linear 0–255 without per-frame normalization. GoPro sRGB weights use the sRGB transfer pair. Primary MSE, PSNR from frame MSE, SSIM, route and walk/turn strata. Two-sided paired intervals across independent families, plus pooled PSNR. MSE improvement = 1 - mean MSE model / mean MSE comparator.",
+  "hypotheses": "Causal predicted motion, raw telemetry and commands add independently measurable value. Factorial command-path controls on the same weights. Supervised geometry for direct early fusion may improve RGB.",
+  "selection": "Minimize validation full RGB MSE, equal family and frame weights. Comparisons among architecture widths, adapter/full tuning and original/checkpoints; true-motion rows exclusively diagnostic.",
+  "seeds": {"training":641204,"geometry":641205,"optics":641204},
+  "scope": "Per-route rows and separate checks for all starts; simulated native trajectories/sensors and synthetic camera; no claim of physical-granularity image validation."
+}

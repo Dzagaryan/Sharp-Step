@@ -1,0 +1,11 @@
+d535a0fec36bb7040f108a16dc32b8e29380b7e0e57cfc0d8434b10a46d38345  REGISTRATION.md
+22b2ec93920c90fd93a45e86a4b4c6523a39d23d35bab31b2d5156b5891afec9  evaluate.py
+63cd581ef86189c4da967d6e61534d48dc2f55b9cc525ccc16b9d6cc8b607838  ../go2-gs-restoration-v1/shared.pt
+c28dab8e17ab1aaf5c0718348d9e59dd7f59f7167d13af401d6b8e5ac844f8cc  ../go2-gs-restoration-v1/rgb.pt
+c3ec11559196b177c7e8a79ed81abaad6624537a4086c52f2d56e851b1cb4054  ../go2-gs-restoration-v1/protocol.json
+52b59d024004433e0146380acd8139e9fe608a21d438cad6a0ed4a57819866eb  ../../control_gs/restoration_gs.py
+a78d4ac329b2e70dd772e5e8363e70213934c3f46615d45656622b441716c1d5  ../../control_gs/photon_restore.py
+16a1c9c72fe9954e3873c6901f471fd255a8ed0330e3fb87e36aa2bc13195232  ../north-star-preview-mechanism-v1/new_audit.py
+57afe143e83d3b6363210acea76cacbfc186886dc0da03286191371df05eb736  ../north-star-preview-mechanism-v1/head-preview60.npz
+67d04ec393c32337ad76a18a634fde38fe746348d1bcb344acd99e463f8ef6d6  ../north-star-preview-mechanism-v1/head-issued.npz
+b1ff565ef3d2502d1467ebb738b5ce77a6b5d14d49f00a1d9e1db50c6dc191bb  ../north-star-preview-forks-v1/design.json

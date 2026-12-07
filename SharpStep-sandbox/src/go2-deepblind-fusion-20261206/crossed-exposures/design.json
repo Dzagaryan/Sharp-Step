@@ -1,0 +1,125 @@
+{
+  "protocol": "4e54909f141b84e5c756eade5aa8d5ea6bcc2e81cdbd73020e402152fc4aad2e",
+  "routes": [
+    {
+      "motion": "maneuver-000-alternate",
+      "scene": "maneuver-007-hold",
+      "shift": 31
+    },
+    {
+      "motion": "maneuver-000-hold",
+      "scene": "maneuver-007-alternate",
+      "shift": 60
+    },
+    {
+      "motion": "maneuver-001-alternate",
+      "scene": "maneuver-009-hold",
+      "shift": 48
+    },
+    {
+      "motion": "maneuver-001-hold",
+      "scene": "maneuver-009-alternate",
+      "shift": 77
+    },
+    {
+      "motion": "maneuver-003-alternate",
+      "scene": "maneuver-010-hold",
+      "shift": 65
+    },
+    {
+      "motion": "maneuver-003-hold",
+      "scene": "maneuver-010-alternate",
+      "shift": 94
+    },
+    {
+      "motion": "maneuver-004-alternate",
+      "scene": "maneuver-012-hold",
+      "shift": 82
+    },
+    {
+      "motion": "maneuver-004-hold",
+      "scene": "maneuver-012-alternate",
+      "shift": 111
+    },
+    {
+      "motion": "maneuver-006-alternate",
+      "scene": "maneuver-013-hold",
+      "shift": 99
+    },
+    {
+      "motion": "maneuver-006-hold",
+      "scene": "maneuver-013-alternate",
+      "shift": 128
+    },
+    {
+      "motion": "maneuver-007-alternate",
+      "scene": "maneuver-015-hold",
+      "shift": 116
+    },
+    {
+      "motion": "maneuver-007-hold",
+      "scene": "maneuver-015-alternate",
+      "shift": 145
+    },
+    {
+      "motion": "maneuver-009-alternate",
+      "scene": "maneuver-016-hold",
+      "shift": 133
+    },
+    {
+      "motion": "maneuver-009-hold",
+      "scene": "maneuver-016-alternate",
+      "shift": 12
+    },
+    {
+      "motion": "maneuver-010-alternate",
+      "scene": "maneuver-000-hold",
+      "shift": 0
+    },
+    {
+      "motion": "maneuver-010-hold",
+      "scene": "maneuver-000-alternate",
+      "shift": 29
+    },
+    {
+      "motion": "maneuver-012-alternate",
+      "scene": "maneuver-001-hold",
+      "shift": 17
+    },
+    {
+      "motion": "maneuver-012-hold",
+      "scene": "maneuver-001-alternate",
+      "shift": 46
+    },
+    {
+      "motion": "maneuver-013-alternate",
+      "scene": "maneuver-003-hold",
+      "shift": 34
+    },
+    {
+      "motion": "maneuver-013-hold",
+      "scene": "maneuver-003-alternate",
+      "shift": 63
+    },
+    {
+      "motion": "maneuver-015-alternate",
+      "scene": "maneuver-004-hold",
+      "shift": 51
+    },
+    {
+      "motion": "maneuver-015-hold",
+      "scene": "maneuver-004-alternate",
+      "shift": 80
+    },
+    {
+      "motion": "maneuver-016-alternate",
+      "scene": "maneuver-006-hold",
+      "shift": 68
+    },
+    {
+      "motion": "maneuver-016-hold",
+      "scene": "maneuver-006-alternate",
+      "shift": 97
+    }
+  ]
+}

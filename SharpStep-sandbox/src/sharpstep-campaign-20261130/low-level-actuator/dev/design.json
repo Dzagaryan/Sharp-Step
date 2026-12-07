@@ -1,0 +1,1492 @@
+{
+  "sample_hz": 200,
+  "control_hz": 50,
+  "warmup_s": 2,
+  "duration_s": 1.8,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "observer_transport_ms": 0,
+  "clips": [
+    {
+      "family": "dev-001",
+      "clip_id": "dev-001-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063001,
+      "initial_pose": {
+        "x": 0.12843,
+        "y": 0.08526,
+        "yaw": -0.19355
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3845,
+          -0.07048,
+          -0.05144
+        ],
+        [
+          1.8,
+          0.3845,
+          -0.07048,
+          -0.05144
+        ]
+      ]
+    },
+    {
+      "family": "dev-001",
+      "clip_id": "dev-001-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063001,
+      "initial_pose": {
+        "x": 0.12843,
+        "y": 0.08526,
+        "yaw": -0.19355
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3845,
+          -0.07048,
+          -0.05144
+        ],
+        [
+          1.8,
+          0.3845,
+          -0.07048,
+          -0.05144
+        ]
+      ]
+    },
+    {
+      "family": "dev-002",
+      "clip_id": "dev-002-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063002,
+      "initial_pose": {
+        "x": 0.07955,
+        "y": -0.10336,
+        "yaw": 0.06925
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50739,
+          0.09897,
+          -0.41791
+        ],
+        [
+          1.8,
+          0.50739,
+          0.09897,
+          -0.41791
+        ]
+      ]
+    },
+    {
+      "family": "dev-002",
+      "clip_id": "dev-002-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063002,
+      "initial_pose": {
+        "x": 0.07955,
+        "y": -0.10336,
+        "yaw": 0.06925
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50739,
+          0.09897,
+          -0.41791
+        ],
+        [
+          1.8,
+          0.50739,
+          0.09897,
+          -0.41791
+        ]
+      ]
+    },
+    {
+      "family": "dev-003",
+      "clip_id": "dev-003-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063003,
+      "initial_pose": {
+        "x": 0.00227,
+        "y": 0.03679,
+        "yaw": -0.01693
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32612,
+          0.01126,
+          0.44766
+        ],
+        [
+          1.8,
+          0.32612,
+          0.01126,
+          0.44766
+        ]
+      ]
+    },
+    {
+      "family": "dev-003",
+      "clip_id": "dev-003-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063003,
+      "initial_pose": {
+        "x": 0.00227,
+        "y": 0.03679,
+        "yaw": -0.01693
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32612,
+          0.01126,
+          0.44766
+        ],
+        [
+          1.8,
+          0.32612,
+          0.01126,
+          0.44766
+        ]
+      ]
+    },
+    {
+      "family": "dev-004",
+      "clip_id": "dev-004-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063004,
+      "initial_pose": {
+        "x": -0.11235,
+        "y": 0.06295,
+        "yaw": 0.00746
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22345,
+          -0.07396,
+          0.41679
+        ],
+        [
+          1.8,
+          0.22345,
+          -0.07396,
+          0.41679
+        ]
+      ]
+    },
+    {
+      "family": "dev-004",
+      "clip_id": "dev-004-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063004,
+      "initial_pose": {
+        "x": -0.11235,
+        "y": 0.06295,
+        "yaw": 0.00746
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22345,
+          -0.07396,
+          0.41679
+        ],
+        [
+          1.8,
+          0.22345,
+          -0.07396,
+          0.41679
+        ]
+      ]
+    },
+    {
+      "family": "dev-005",
+      "clip_id": "dev-005-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063005,
+      "initial_pose": {
+        "x": -0.02604,
+        "y": 0.09216,
+        "yaw": 0.13377
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4619,
+          -0.08902,
+          0.33429
+        ],
+        [
+          1.8,
+          0.4619,
+          -0.08902,
+          0.33429
+        ]
+      ]
+    },
+    {
+      "family": "dev-005",
+      "clip_id": "dev-005-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063005,
+      "initial_pose": {
+        "x": -0.02604,
+        "y": 0.09216,
+        "yaw": 0.13377
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4619,
+          -0.08902,
+          0.33429
+        ],
+        [
+          1.8,
+          0.4619,
+          -0.08902,
+          0.33429
+        ]
+      ]
+    },
+    {
+      "family": "dev-006",
+      "clip_id": "dev-006-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063006,
+      "initial_pose": {
+        "x": 0.14055,
+        "y": -0.06495,
+        "yaw": -0.13883
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.41391,
+          0.05175,
+          -0.18901
+        ],
+        [
+          1.8,
+          0.41391,
+          0.05175,
+          -0.18901
+        ]
+      ]
+    },
+    {
+      "family": "dev-006",
+      "clip_id": "dev-006-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063006,
+      "initial_pose": {
+        "x": 0.14055,
+        "y": -0.06495,
+        "yaw": -0.13883
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.41391,
+          0.05175,
+          -0.18901
+        ],
+        [
+          1.8,
+          0.41391,
+          0.05175,
+          -0.18901
+        ]
+      ]
+    },
+    {
+      "family": "dev-007",
+      "clip_id": "dev-007-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063007,
+      "initial_pose": {
+        "x": -0.14706,
+        "y": 0.00896,
+        "yaw": -0.15242
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54027,
+          0.01771,
+          0.37463
+        ],
+        [
+          1.8,
+          0.54027,
+          0.01771,
+          0.37463
+        ]
+      ]
+    },
+    {
+      "family": "dev-007",
+      "clip_id": "dev-007-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063007,
+      "initial_pose": {
+        "x": -0.14706,
+        "y": 0.00896,
+        "yaw": -0.15242
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54027,
+          0.01771,
+          0.37463
+        ],
+        [
+          1.8,
+          0.54027,
+          0.01771,
+          0.37463
+        ]
+      ]
+    },
+    {
+      "family": "dev-008",
+      "clip_id": "dev-008-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063008,
+      "initial_pose": {
+        "x": -0.10497,
+        "y": 0.13593,
+        "yaw": 0.13557
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34509,
+          0.08385,
+          -0.0101
+        ],
+        [
+          1.8,
+          0.34509,
+          0.08385,
+          -0.0101
+        ]
+      ]
+    },
+    {
+      "family": "dev-008",
+      "clip_id": "dev-008-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063008,
+      "initial_pose": {
+        "x": -0.10497,
+        "y": 0.13593,
+        "yaw": 0.13557
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34509,
+          0.08385,
+          -0.0101
+        ],
+        [
+          1.8,
+          0.34509,
+          0.08385,
+          -0.0101
+        ]
+      ]
+    },
+    {
+      "family": "dev-009",
+      "clip_id": "dev-009-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063009,
+      "initial_pose": {
+        "x": -0.00237,
+        "y": -0.00534,
+        "yaw": 0.19627
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3746,
+          0.07619,
+          -0.2767
+        ],
+        [
+          1.8,
+          0.3746,
+          0.07619,
+          -0.2767
+        ]
+      ]
+    },
+    {
+      "family": "dev-009",
+      "clip_id": "dev-009-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063009,
+      "initial_pose": {
+        "x": -0.00237,
+        "y": -0.00534,
+        "yaw": 0.19627
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3746,
+          0.07619,
+          -0.2767
+        ],
+        [
+          1.8,
+          0.3746,
+          0.07619,
+          -0.2767
+        ]
+      ]
+    },
+    {
+      "family": "dev-010",
+      "clip_id": "dev-010-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063010,
+      "initial_pose": {
+        "x": -0.06141,
+        "y": -0.01694,
+        "yaw": 0.02783
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22831,
+          0.00052,
+          -0.26309
+        ],
+        [
+          1.8,
+          0.22831,
+          0.00052,
+          -0.26309
+        ]
+      ]
+    },
+    {
+      "family": "dev-010",
+      "clip_id": "dev-010-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063010,
+      "initial_pose": {
+        "x": -0.06141,
+        "y": -0.01694,
+        "yaw": 0.02783
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22831,
+          0.00052,
+          -0.26309
+        ],
+        [
+          1.8,
+          0.22831,
+          0.00052,
+          -0.26309
+        ]
+      ]
+    },
+    {
+      "family": "dev-011",
+      "clip_id": "dev-011-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063011,
+      "initial_pose": {
+        "x": 0.00551,
+        "y": -0.05925,
+        "yaw": 0.17819
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46992,
+          -0.03887,
+          0.28279
+        ],
+        [
+          1.8,
+          0.46992,
+          -0.03887,
+          0.28279
+        ]
+      ]
+    },
+    {
+      "family": "dev-011",
+      "clip_id": "dev-011-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063011,
+      "initial_pose": {
+        "x": 0.00551,
+        "y": -0.05925,
+        "yaw": 0.17819
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46992,
+          -0.03887,
+          0.28279
+        ],
+        [
+          1.8,
+          0.46992,
+          -0.03887,
+          0.28279
+        ]
+      ]
+    },
+    {
+      "family": "dev-012",
+      "clip_id": "dev-012-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063012,
+      "initial_pose": {
+        "x": -0.12226,
+        "y": 0.11957,
+        "yaw": 0.20936
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38819,
+          0.03624,
+          -0.40072
+        ],
+        [
+          1.8,
+          0.38819,
+          0.03624,
+          -0.40072
+        ]
+      ]
+    },
+    {
+      "family": "dev-012",
+      "clip_id": "dev-012-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063012,
+      "initial_pose": {
+        "x": -0.12226,
+        "y": 0.11957,
+        "yaw": 0.20936
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38819,
+          0.03624,
+          -0.40072
+        ],
+        [
+          1.8,
+          0.38819,
+          0.03624,
+          -0.40072
+        ]
+      ]
+    },
+    {
+      "family": "dev-013",
+      "clip_id": "dev-013-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063013,
+      "initial_pose": {
+        "x": 0.0817,
+        "y": -0.13712,
+        "yaw": -0.12555
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.31234,
+          0.03614,
+          -0.34596
+        ],
+        [
+          1.8,
+          0.31234,
+          0.03614,
+          -0.34596
+        ]
+      ]
+    },
+    {
+      "family": "dev-013",
+      "clip_id": "dev-013-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063013,
+      "initial_pose": {
+        "x": 0.0817,
+        "y": -0.13712,
+        "yaw": -0.12555
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.31234,
+          0.03614,
+          -0.34596
+        ],
+        [
+          1.8,
+          0.31234,
+          0.03614,
+          -0.34596
+        ]
+      ]
+    },
+    {
+      "family": "dev-014",
+      "clip_id": "dev-014-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063014,
+      "initial_pose": {
+        "x": 0.0636,
+        "y": -0.10279,
+        "yaw": -0.09037
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22474,
+          0.02878,
+          0.29631
+        ],
+        [
+          1.8,
+          0.22474,
+          0.02878,
+          0.29631
+        ]
+      ]
+    },
+    {
+      "family": "dev-014",
+      "clip_id": "dev-014-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063014,
+      "initial_pose": {
+        "x": 0.0636,
+        "y": -0.10279,
+        "yaw": -0.09037
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.22474,
+          0.02878,
+          0.29631
+        ],
+        [
+          1.8,
+          0.22474,
+          0.02878,
+          0.29631
+        ]
+      ]
+    },
+    {
+      "family": "dev-015",
+      "clip_id": "dev-015-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063015,
+      "initial_pose": {
+        "x": -0.01354,
+        "y": -0.01454,
+        "yaw": 0.14945
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46046,
+          -0.02046,
+          -0.1051
+        ],
+        [
+          1.8,
+          0.46046,
+          -0.02046,
+          -0.1051
+        ]
+      ]
+    },
+    {
+      "family": "dev-015",
+      "clip_id": "dev-015-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063015,
+      "initial_pose": {
+        "x": -0.01354,
+        "y": -0.01454,
+        "yaw": 0.14945
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46046,
+          -0.02046,
+          -0.1051
+        ],
+        [
+          1.8,
+          0.46046,
+          -0.02046,
+          -0.1051
+        ]
+      ]
+    },
+    {
+      "family": "dev-016",
+      "clip_id": "dev-016-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110063016,
+      "initial_pose": {
+        "x": -0.09487,
+        "y": 0.07393,
+        "yaw": -0.12581
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33416,
+          0.04001,
+          -0.10382
+        ],
+        [
+          1.8,
+          0.33416,
+          0.04001,
+          -0.10382
+        ]
+      ]
+    },
+    {
+      "family": "dev-016",
+      "clip_id": "dev-016-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110063016,
+      "initial_pose": {
+        "x": -0.09487,
+        "y": 0.07393,
+        "yaw": -0.12581
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.33416,
+          0.04001,
+          -0.10382
+        ],
+        [
+          1.8,
+          0.33416,
+          0.04001,
+          -0.10382
+        ]
+      ]
+    },
+    {
+      "family": "dev-017",
+      "clip_id": "dev-017-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110063017,
+      "initial_pose": {
+        "x": -0.10342,
+        "y": -0.04532,
+        "yaw": 0.10181
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42669,
+          -0.05563,
+          -0.14032
+        ],
+        [
+          1.8,
+          0.42669,
+          -0.05563,
+          -0.14032
+        ]
+      ]
+    },
+    {
+      "family": "dev-017",
+      "clip_id": "dev-017-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110063017,
+      "initial_pose": {
+        "x": -0.10342,
+        "y": -0.04532,
+        "yaw": 0.10181
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.42669,
+          -0.05563,
+          -0.14032
+        ],
+        [
+          1.8,
+          0.42669,
+          -0.05563,
+          -0.14032
+        ]
+      ]
+    },
+    {
+      "family": "dev-018",
+      "clip_id": "dev-018-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110063018,
+      "initial_pose": {
+        "x": -0.10111,
+        "y": -0.08379,
+        "yaw": -0.19822
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34439,
+          0.0533,
+          0.43273
+        ],
+        [
+          1.8,
+          0.34439,
+          0.0533,
+          0.43273
+        ]
+      ]
+    },
+    {
+      "family": "dev-018",
+      "clip_id": "dev-018-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110063018,
+      "initial_pose": {
+        "x": -0.10111,
+        "y": -0.08379,
+        "yaw": -0.19822
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34439,
+          0.0533,
+          0.43273
+        ],
+        [
+          1.8,
+          0.34439,
+          0.0533,
+          0.43273
+        ]
+      ]
+    }
+  ],
+  "order": [
+    "dev-010-policy",
+    "dev-017-hold",
+    "dev-001-policy",
+    "dev-009-policy",
+    "dev-004-hold",
+    "dev-012-hold",
+    "dev-012-policy",
+    "dev-016-policy",
+    "dev-015-policy",
+    "dev-007-policy",
+    "dev-016-hold",
+    "dev-006-policy",
+    "dev-014-policy",
+    "dev-003-policy",
+    "dev-008-hold",
+    "dev-008-policy",
+    "dev-002-hold",
+    "dev-007-hold",
+    "dev-017-policy",
+    "dev-018-policy",
+    "dev-004-policy",
+    "dev-006-hold",
+    "dev-011-policy",
+    "dev-003-hold",
+    "dev-005-policy",
+    "dev-001-hold",
+    "dev-013-policy",
+    "dev-002-policy",
+    "dev-005-hold",
+    "dev-015-hold",
+    "dev-014-hold",
+    "dev-011-hold",
+    "dev-013-hold",
+    "dev-009-hold",
+    "dev-018-hold",
+    "dev-010-hold"
+  ]
+}

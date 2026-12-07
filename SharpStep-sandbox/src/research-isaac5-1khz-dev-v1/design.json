@@ -1,0 +1,8 @@
+{
+  "scope": "Native 1 kHz CPU physics and IMU pilot, not a held-out command-quality experiment. This reuses the established 200 Hz flat-turn pilot seed, policy, branch time and rotation command, in a separate simulator run and with a different integration step.",
+  "sample_hz": 1000, "control_hz": 50, "warmup_s": 2, "duration_s": 5, "observer_transport_ms": 0,
+  "camera_offset_m": [0.15, 0.0, 0.15], "command_ramp_s": 0.20,
+  "pairs": [
+    {"seed": 218301, "surface": "flat", "maneuver": "turn", "onset_s": 2.34, "initial_vx": 0.48, "amplitude": 0.55}
+  ]
+}

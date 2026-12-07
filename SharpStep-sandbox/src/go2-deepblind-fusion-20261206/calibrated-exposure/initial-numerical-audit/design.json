@@ -1,0 +1,17 @@
+{
+  "calibrated_exposure.py": "304597d9e2ee40925b6ad912e491fd0bd08c800e4bdc0635e2cb1e7faecf491e",
+  "calibrated_exposure_study.py": "86e1b714e1ac2fa15f17a53837e510a275111a03a9b99cf2d3ff3b3f1954da63",
+  "calibrated-exposure/protocol.txt": "86a1b15cf9e1d5334135e808c92c149c5ecab71aff9ba3a7358a4d1372c2cc85",
+  "local-shutter/observation/gains.csv": "a34e98ca38f521dec16bfc32deb1a11f4104203cc62999fb0ac5b1b0a3584890",
+  "local-shutter/design.json": "206b1383e1267a0d1291356920f613124b693059807d56e6b18a27a31f74f82d",
+  "frame_adaptation.py": "8d43699bbc24ed487c6c8246c73fe776b622f296b318457a1ac3e610b6e5fea3",
+  "local_shutter.py": "fe5035f948c637aef5a02edbd718411cdadb82c3f779e4529883aea34610ec65",
+  "shutter_likelihood.py": "48ca1c6bd0f83bd55724b5ed2b195de9ad6379d3c6afb6a9e7d9dde5d720fab8",
+  "choice_train.py": "e7ca751de5a187ba1ef396f71e0bccd6e97c8ffe0bf848ef08e13ef7c47e75db",
+  "detail_study.py": "bf0a6eee975b3f0867f48eec189c8c6becc768d9d5cc154e1ba561b0b5e610e0",
+  "frame-adaptation/fits/fit_observation-rgb-6261201/best.pt": "72e0e085ee6362fb516d229dbd405dcce69cf1ff64eea2c831159f41135324e7",
+  "frame-adaptation/fits/fit_observation-path-6261201/best.pt": "a2842cfdebbbefe85a859b92fbca0ea091483d60b368f5c5b01d829b0667e2be",
+  "frame-adaptation/fits/fit_observation-path_commands-6261201/best.pt": "3a60430560b947489bbc6d6044a4c7f0aa9d4b6fc9a4ae034307b25dc9b435e8",
+  "frame-adaptation/fits/fit_observation-path_sensors-6261201/best.pt": "dd68016eead39b8944686abc5cd7ec0c87017f6aa93a6527ce9543d01870449b",
+  "frame-adaptation/fits/fit_observation-full-6261201/best.pt": "1e6b1163a8cab4262806b68a1e60fa6a5d22bf0935c4c9aaf3634d0e2579925f"
+}

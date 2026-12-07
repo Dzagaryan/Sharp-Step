@@ -1,0 +1,10 @@
+{
+  "exposure-subspace/protocol.txt": "7175b6fd30fe59b42243b8d7b84d8234cc72a68662acde38663f20159a854f4b",
+  "exposure_subspace.py": "622317b60fb203597448357db816e250848172d476c03bddd841de393764964f",
+  "calibrated-exposure/design.json": "2f13c82a2c56c31341ba8803603922c94fecb46bd5d194a8f2e8689e53d47f26",
+  "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+  "calibrated-exposure/fits/exposure_aligned-full-6261201/best.pt": "46073af0dcb23add3143f3d9c8fd49e0f7ed43fe1cf17aa674bbf573b5eb7700",
+  "calibrated-exposure/fits/exposure_aligned-rgb-6261201/best.pt": "89ed44737d99cd3ac1adc40ec9a0a13de934f37d2ea2cd71d7461d577cf409ce",
+  "calibrated-exposure/fits/exposure_rgb_loss-full-6261201/best.pt": "91b8f36e5a6c51aea6df256fccdaae589f6fe07820c87a04f1a87c07018d2b6d",
+  "calibrated-exposure/fits/exposure_rgb_loss-rgb-6261201/best.pt": "9d72bb65a6b6294b79a12a14a4d7f6195e5e4e91b59334c689bbf4471470d3fc"
+}

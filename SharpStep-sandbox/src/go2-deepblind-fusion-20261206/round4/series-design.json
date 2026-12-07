@@ -1,0 +1,81 @@
+{
+  "papers": [
+    "mag_bound",
+    "separate_attention",
+    "modal_moments",
+    "pixel_adaptive",
+    "bilateral_grid",
+    "correlation_updates",
+    "covariance_transfer",
+    "content_reassembly",
+    "coordinate_decoder",
+    "separable_filter"
+  ],
+  "original": [
+    "symmetric_trace",
+    "offset_windows",
+    "orthogonal_updates",
+    "tensor_shift",
+    "vibration_covariance",
+    "chroma_transport",
+    "ordinal_residual",
+    "half_exposures",
+    "blind_subpixel",
+    "contact_lags"
+  ],
+  "seeds": [
+    6261201,
+    6261202,
+    6261203
+  ],
+  "training_steps": 1600,
+  "checks": [
+    0,
+    400,
+    900,
+    1600
+  ],
+  "crop": 96,
+  "batch": 8,
+  "source_dropout": 0.05,
+  "counts": {
+    "train": 2376,
+    "historical": 87,
+    "validation": 1155
+  },
+  "arms": [
+    "rgb",
+    "path",
+    "path_commands",
+    "path_sensors",
+    "full"
+  ],
+  "files": {
+    "round4/literature.tsv": "107baf9724554d9cbde36dd0cb54e86a23b4da58c0a44c4ed5708c68277ee39f",
+    "round4/own-hypotheses.tsv": "ba438637e73381c5ea619cae1ddb8d24ba387daf398b0c1969eacfccfc6e65ad",
+    "round4/decision-protocol.txt": "be6750694354f1250f053dd83bde3330e029b0e14244e6ea9a919724ec56a321",
+    "round4/training-protocol.txt": "ca721522e9f51463eb5c439ebafd1cd8278a06afdbadc0d1971f0adb6aebf25c",
+    "adapter_features.py": "5365acf16eee8d4aa6a8e35505f0e54042c5c582a801789cb17b466f1bd57093",
+    "literature_adapters.py": "619a11d4030e6ce9701fdadc91dbfa29e2e482ad15b6d939cdb0b28b388b40cf",
+    "robot_adapters.py": "ea8628ba2aeda76666e04af1686a989942ac0fff602c5824ff13676cdf66a08d",
+    "fourth_models.py": "ad6f6c355e6d48a01c55c0b61ea664e30f3fc2451295986ba36400ad6dfc6442",
+    "fourth_screen.py": "f3252d40c7d3e2aa9cc49d77916bdf87abb8201546d72ea8bfc4ec72b433c69d",
+    "choice_cache.py": "2ecbf3c071329720bacc27da7fc84f3230b41bdfb388f7906d2eb9802be6fe7c",
+    "choice_train.py": "e7ca751de5a187ba1ef396f71e0bccd6e97c8ffe0bf848ef08e13ef7c47e75db",
+    "detail_study.py": "bf0a6eee975b3f0867f48eec189c8c6becc768d9d5cc154e1ba561b0b5e610e0",
+    "sharp_choices.py": "7b68e2f8bd74160a4517d324f60b2a608d232699e5ae5effa2a34387062e04df",
+    "development_inputs.py": "2250fc1ec7fb948b5057fdc1de5a8cd667b4d891988c87de0f78d164df0e76f2",
+    "long-budget/fits/usr-rgb-6261201/best.pt": "60c30617d7d3d0ae06164261208f1c6fb208472785cacbc2047037cf5d4974af",
+    "sharp-hypotheses/cache/train/frames.csv": "c265609e76dc4af13e11c14641eee3a544e1b3a69549409857c91f9435f7e32d",
+    "sharp-hypotheses/cache/historical/frames.csv": "ab5734615ba2fc3c83e4155ac677978edc2a7201e8ba536c81e74c2855c26ee1",
+    "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+    "long-budget/fits/usr-rgb-6261202/best.pt": "46b137fb458c3b7d7156388f4ae89fcb1f9d81a71da0899e76386eed5fc89eb7",
+    "sharp-hypotheses/replication/6261202/cache/train/frames.csv": "b7c40afa3281e0552ddcdd491e54c0a37d9b5209b8f2b531cc82de33ba4bb05f",
+    "sharp-hypotheses/replication/6261202/cache/historical/frames.csv": "6cc47baeb89009278e459f8f4e54ec63e33670974fa002ab98730a172b35871b",
+    "sharp-hypotheses/replication/6261202/cache/validation/frames.csv": "9648321331dcee555b81b92c4ac13b82a4670e0e76714bc2a96d7a96f4820610",
+    "long-budget/fits/usr-rgb-6261203/best.pt": "4c2e17dd838393ebd1df44aa1884cf2d5b8cefd0af2c8c45cdd4dd7a6a719252",
+    "sharp-hypotheses/replication/6261203/cache/train/frames.csv": "bee7367d87d015336a314cd986dc7097d29e1f07701d031e940a61a10d42233a",
+    "sharp-hypotheses/replication/6261203/cache/historical/frames.csv": "ea6cb9ac4d3ec87bf093ef08ffd43397e94cd8fb2111c92a9124d0c65169d2ce",
+    "sharp-hypotheses/replication/6261203/cache/validation/frames.csv": "0939942bb2e3dedf60fe24b96946db1ccb1dc93ffb447678b6f3333564fcad51"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "question": "Do joint and estimated contact histories add forecast information about real 11 ms camera exposure windows and next-frame tracking, given IMU and velocity command histories?",
+  "data_revision": "af6b6dd6f91696f8ec8c98134e195514834911b2",
+  "camera": "Single front Tier IV C1 HDR stream. Nominal exposure duration 11 ms. The archived hardware timestamp is the exposure midpoint for row 640. The camera captures at a fixed 10 Hz.",
+  "train": {
+    "2024-11-04-13-07-13": "CYN-2",
+    "2024-11-18-16-59-23": "ARC-5",
+    "2024-12-03-13-26-40": "SBB-2",
+    "2024-11-15-12-06-03": "ALB-3"
+  },
+  "holdout": {
+    "2024-11-25-16-36-19": "LEICA-2",
+    "2024-11-11-12-42-47": "PIL-2",
+    "2024-11-15-14-14-12": "LMB-1",
+    "2024-12-09-09-34-43": "CON-1"
+  },
+  "timing": {
+    "decision_lead_before_middle_row_start_ms": 20,
+    "input_guard_ms": 5,
+    "history_ms": [-100, -80, -60, -40, -20, 0],
+    "imu_max_age_ms": 10,
+    "state_max_age_ms": 20,
+    "command_max_age_ms": 200,
+    "reference_max_bracket_ms": 6,
+    "tracking_pair_gap_ms": [90, 110]
+  },
+  "inputs": "Last recorded samples at or before each guarded history timestamp. Raw body gyro and acceleration are from ANYmal IMU. Command is forward, lateral and yaw velocity with availability mask. Joint channels are position and velocity from the state estimator. Contact channels are estimated contact flags and wrench magnitudes from that same message, rather than separate raw force measurements.",
+  "targets": {
+    "angular": "RMS angular dispersion in degrees during the actual recorded middle-row exposure, integrated from interpolated independent 500 Hz STIM320 gyroscope data on a 1 ms grid. Score every eligible exposure. Primary outcome is equal-mission-weighted MAE.",
+    "tracking": "Predict the fraction of corners in a fixed central crop (raw rows 560:720, columns 480:1440) passing the existing forward-backward Lucas-Kanade check into the following frame. Use source frame indices 100 through 699 if the consecutive frame is present and within limits. Exclude pairs with zero detected corners; retain failures to track as a valid zero. Secondary outcome is equal-mission-weighted MAE."
+  },
+  "model": "Compare standardized ridge at fixed L2 0.015 for gyro plus command, IMU plus command, IMU plus joints, IMU plus contacts, and all features. Joints, contacts and full all include command. Also score angular constant-rate prediction. Model output is clipped to the physical target domain.",
+  "evaluation": "Freeze sources and all train-only fits before opening holdout outcomes. Bootstrap 5000 paired whole missions with seed 2138 for full, joints and contacts versus learned IMU plus command, and full versus either single addition. Report all mission counts and comparisons. Small-mission intervals are descriptive. Neither this test nor the archive measures the effect of changing capture times. Tracking also depends on inter-frame motion and the scene."
+}

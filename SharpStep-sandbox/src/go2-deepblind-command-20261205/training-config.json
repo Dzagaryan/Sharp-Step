@@ -1,0 +1,62 @@
+{
+  "train_index": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/go2-deblur-multimodal-20261204/routes.json",
+  "author": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/go2-published-baselines.uqFOEQkd/DeepBlind.hdf5",
+  "selection_index": "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/go2-deepblind-command-20261205/freeze.json",
+  "input_schedule": "A,B,C,D",
+  "seeds": [
+    642501,
+    642502,
+    642503
+  ],
+  "updates": 840,
+  "freeze_base_for_first": 120,
+  "batch": 4,
+  "crop_px": [
+    96,
+    96
+  ],
+  "probability_sample_from_strong": 0.65,
+  "optimizer": "AdamW",
+  "adapter_lr": 0.0005,
+  "base_lr": 1.5e-05,
+  "weight_decay": 0.0001,
+  "schedule": "cosine annealing over all 840 updates",
+  "eta_min": 1e-06,
+  "max_grad_norm": 2.0,
+  "validation_steps": [
+    120,
+    420,
+    840
+  ],
+  "primary_validation": "family-balanced RGB8 strong-frame MSE",
+  "p_withhold_whole_command_path": 0.2,
+  "p_withhold_component_if_path_kept": 0.12,
+  "command_masks_independent_between_paths": true,
+  "predictor_oof_folds": 3,
+  "predictor_updates": 800,
+  "predictor_batch": 96,
+  "predictor_lr": 0.0008,
+  "shutter_ms": 20,
+  "pose_offsets_ms": [
+    -10,
+    -5,
+    0,
+    5,
+    10
+  ],
+  "raw_history_lookback_ms": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    30,
+    50,
+    80,
+    120,
+    200
+  ],
+  "primary_strong_threshold_px384": 4.37,
+  "main_trained_runs": 85,
+  "extra_matched_archive_runs": 3
+}

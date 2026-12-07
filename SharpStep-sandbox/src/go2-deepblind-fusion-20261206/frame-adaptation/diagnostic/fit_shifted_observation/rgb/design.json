@@ -1,0 +1,7 @@
+{
+  "frame_adaptation_diagnostic.py": "b428382ea01c79ba14c78080e9e40ab33ef61cf5c573114e69bcc474644c7990",
+  "frame-adaptation/training-design.json": "c7d411d4399afd3cd13417891bb06ab9c9c3cb2c0ced0059d044a7b16e149cea",
+  "frame-adaptation/diagnostic-protocol.txt": "f4e0745e512c7bddea7b5d0d1476ea1ec8e9be12f4893a1dcc3ebb1443d08bcd",
+  "frame-adaptation/fits/fit_shifted_observation-rgb-6261201/best.pt": "c0aca6c9c7563adfe31994942373c99daa41626b9815d824a49829612545e481",
+  "frame-adaptation/scores/fit_shifted_observation/rgb.csv": "ca47d52c66e8a2e52263fac052dc8637e1e126c72dabb886e191cc7f48aff0da"
+}

@@ -1,0 +1,16 @@
+9e24dc5091b56cefdf32c85aef95c7d3eeafc9c37a59fa50511c1f2a01233ef7  REGISTRATION.md
+f6c5cc83a4594294ab5a9146b18145063c690b3fa56339aebf0730899cd80d78  register.py
+fe9102e85ffd6931a68c0b8b316ebaea0b4157f9b9d189f69fae6c685cac03b0  design.json
+00de8e7c05903f7a0572bb0f32e73f895880184e639869c4104a83c1bacd316e  train-only.json
+758b3c9381a2c6bf36bc247dbcf256ecf83f4db289369c8bc1a934162707b711  native.py
+a8812202ec0a6dc6675e5e9aad5d827bfb1b6bcc39ec20d140932b4b422739e0  launch.py
+d20abe412c48d5b8afb387e693bca189f209a39213defffa22fe6a46de6dd6c7  registered-utc.txt
+3650f20660cfb2888cf3427825499c6d2354d8dead3ee6b1f8f4f81f87ef9895  ../../control_gs/motions_design.py
+c81b2e08a12e256ba0b65234bcc4a9591e082a8ba95bc7b04d0e73d00eed2ddb  ../../control_gs/motions_isaac.py
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+f2066693a05d1abbb8ac610c80d8301b8b2da08b58fe36a8979254acaf7fb7c3  ../../control_gs/scene.cpp
+e4c3464759a7aeae7ebbc8449067b6ef86c2de2a0c7270a9577633d69c120665  ../../control_gs/stream_restore_gs.py
+8fb4161d9669bcb977aa0fb4b7248ba6ab0b5b329a939e0eaf6621e316693ebb  ../go2-gs-stream-benchmark-v1/fast-weights.npy
+8a5a267a76e9a7cb7bf5f66c6c64f621bc6cbedbb69a771c58424070ff333d14  ../north-star-original-motion-range-v1/evaluate.py
+19f51ce3a2296c24b42a08cb9c44ee8add287331201162b34cad7b077ea18e26  ../north-star-wall-clock-v1/tile_noise.py
+abfabc3378519278ba9c8cfdb3ed7c6462cc248428f7c23d8e8278a70b1956a6  ../go2-gs-controls-v1/motion/control-05-design.json

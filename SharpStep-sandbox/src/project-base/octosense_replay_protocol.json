@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "source": "https://huggingface.co/datasets/anthonytec2/OctoSense",
+  "revision": "ba8cd6d897b199104999b1be1ff0dce50ee262e2",
+  "platform": "Unitree Go2-W",
+  "calibration": {
+    "sequence": "rosbag2_2026_02_03-16_01_52",
+    "data_h5_bytes": 857112975,
+    "data_h5_sha256": "966904ebdbd1ee096cc492e4bab7a640fb8c94e500eeac62008264150ec784d7",
+    "img_left_sha256": "0e37776162f842d8c175a19a67cb04ea8973009fa9c572bb19453feb5ebb2067",
+    "img_right_sha256": "98ec92923115796724ba2cb73435e1e16466b8912b05fbfd2b4705a76ff58240",
+    "block_start_fractions": null
+  },
+  "holdout": {
+    "sequence": "rosbag2_2026_02_03-16_05_44",
+    "data_h5_bytes": 6242940185,
+    "data_h5_sha256": "a0ac25ce77c88eb8250a72750471907122ddf17e8447782ce69fe4233c0899ce",
+    "img_left_sha256": "cad89ca49b379419fb7067564754cf04b0cbbc8bb1be987dea09418b57c97a5f",
+    "img_right_sha256": "4ab6d3370ca1b38b9da60e1f7f0731e80c05675d43693d05fb637eb800db5122",
+    "block_start_fractions": [0.08, 0.24, 0.40, 0.56, 0.72, 0.88]
+  },
+  "timing": {
+    "block_s": 24,
+    "warmup_s": 2,
+    "candidate_offset_ms": [5, 15, 25, 35, 45],
+    "slot_ms": 100,
+    "max_preplanned_frame_error_ms": 3,
+    "max_stereo_pair_error_ms": 2,
+    "max_nominal_offset_change_ms": 10,
+    "actual_interval_limits_ms": [80, 120],
+    "target_fps": 10,
+    "fps_tolerance": 0.01,
+    "endpoints": "Same middle candidate for first and last frame of every block."
+  },
+  "exclusions": "Determine blocks from timestamps without using image content. Anchors use the grid aligned to the first recorded left RGB timestamp minus 5 ms. If a planned 24 s block has any missing candidate, unpaired stereo image, reused image, or out-of-date required IMU/lowstate telemetry, exclude it uniformly for every policy and report the reason. Stop if no block survives. Verify frame counts and cadence on the selected observations.",
+  "input": "Use past 100 ms at 10 ms spacing, zero-order hold, never a sample with timestamp greater than the query. Maximum ages 12 ms for rig gyroscope/accelerometer and 80 ms for robot lowstate. Command channels are raw joystick lx, ly, rx, ry; they are not calibrated commanded velocity. Mark joystick slots older than 80 ms as unavailable, encode with zeros plus a shared availability flag in every model. Joint positions and velocities are the first 12 motor channels; raw foot-force readings are not converted to newtons. Video enters only scoring and calibration labels.",
+  "preflight_change": "The public calibration timestamps show joystick gaps of 0 to 7.65 s. Every planned calibration block contained missing joystick samples under the 80 ms age rule. Record missingness as an input before opening either video, keeping the 80 ms required-sensor rule and the planned blocks.",
+  "model": "Fit identical ridge regressions with penalty 0.015 on candidate stereo scores centered within each training slot. Test all static channel groups on one independent sequence, using past-gyro plus joystick, past-gyro/acceleration plus joystick, and the latter with joints, foot forces or both. Also report periodic frames. Use greatest predicted score among feasible offsets and deterministic ties. No feature fitting or hyperparameter selection on held-out frames.",
+  "vision": "Rectify synchronous stereo pairs with the recorded calibration at 480 px width. Detect up to 300 ORB features per camera. A valid stereo match is a mutual nearest binary descriptor match with Hamming distance at most 60, rectified vertical disparity at most 1.5 px and positive signed horizontal disparity of at most 160 px. Count such matches in each selected pair. Also report adjacent left-frame Lucas–Kanade track survival using the sandbox scorer on the same rectified frames.",
+  "primary_result": "Mean paired change in valid stereo matches, full vs IMU+joystick, by held-out block and across the selected frames. Report the 10th percentile and ablations, and limits from a single independent test sequence. No population-level interval.",
+  "limits": "This is selection among already recorded real images. Files give hardware-synchronized camera timestamps but no per-frame exposure duration or gain. The dataset cannot establish performance under a matched 20 ms exposure or measure trigger-to-exposure latency. A fixed- or variable-shutter setting is not assumed. Image matching is an outcome of observed frames, with no claim of isolated causal blur."
+}

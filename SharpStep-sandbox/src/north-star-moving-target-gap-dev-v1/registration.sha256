@@ -1,0 +1,14 @@
+7e34cca45018f57d8bfc72cc25f9aefd43829b3b22297597c0fef97a6287513c  REGISTRATION.md
+a22e6252af8940331c2683a48787c7277c014dfc4f3230dbf739b301cfe4060e  register.py
+368f15bb9f2686e46f59c505f639e33912f769984f18bb32e99dfd058e83f291  design.json
+2d5c8776199b39e6b3817d347e8e1deab217f830d2590ec3abb5478999aef512  native.py
+c0d78dfef915397de0601b457eb81f968a2e9e5ea810994f8928f4a43224e36d  measure.py
+dd6e2a84822d0f4193b94ab0047bd5fd61fa721066c1294c4bfa5c9daa388c71  run.py
+306727ab478ef9ca950b03b5b642f8ee4fca1dae9aff31ae80f84181f131c090  registered-utc.txt
+db67e3dd85d9634665f7c0af10ea7bbab630e59bc240aefa8f9c7624fc15c782  ../north-star-moving-target-deadline-dev-v1/completed.sha256
+3a529541549ad680f20af01014bdeea438f51935f3f09fbeaa2a91c2bd8c5b55  ../north-star-moving-target-deadline-dev-v1/native.py
+0b77d0746f3919b25af055d65cb9d0071dac226a6ece90edb0b5a2ea4524b94e  ../north-star-moving-target-deadline-dev-v1/world.py
+57e4bf5e6abd5b7002769e63ba32bde50dc6bc86abd42e8cc7ee4a3af0d43443  ../north-star-moving-target-deadline-dev-v1/measure.py
+eb758c0c234a3c31a6d3f798791c72744ab0cd5561c6371bcb8b26a9b7b5c017  ../north-star-moving-target-deadline-dev-v1/results.json
+dc9ff32bf9cf76adab4b95d161b5c17fb7a0665df3bec132dd32260ead722422  ../north-star-moving-target-deadline-dev-v1/calibration-results.json
+8216df9548c1407923cbe038b0dc6241b1a75c1e8dc62001fc5f90964c6ac523  ../north-star-visual-correction-deadline-dev-v1/score.py

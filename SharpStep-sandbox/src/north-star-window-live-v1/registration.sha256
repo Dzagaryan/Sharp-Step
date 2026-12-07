@@ -1,0 +1,10 @@
+82a758dd5f5247bff9c12e4fcbaf769afdf84277c8c797378ab37ea968b1bf0d  design.py
+09b68c0c51e5e9ccc8fdf8657f51d8accd33bd05bd44926782145f632cb84e88  design.json
+22af5e6745a5cb0121ed0b0a33f8c80f7b5c146f851b858bc70366de5b734ac7  PROTOCOL.md
+047b73ecf970d1138ce77931458b23484f2f9c4336346e6150ca35517e6ed0c1  system.py
+14be61df4a7456c3274ad21a7401f2f9db4a6c9a9a06f5ce230c1bc35fa3fad7  run.py
+d5d4a7671c144b96ae83de1721118c1174dc31b9ef423b87ed637cb4679bacfd  registered-utc.txt
+2d44549d68bdb1f77517d4053f9b1a5b0792132a08e056d07a519c8a6d3fb90f  ../north-star-window-policy-v1/window_schedule.py
+343c796a714e42cfb199ad8c288df0ebbc9eca4ad99442f77720140f1075ad20  ../north-star-visual-stop-publish-v1/publish_camera.py
+f4b39810f4cf66e4f3230922743027be9a187ec27bf17a59eaf786a2ddede41c  ../north-star-turn-stop-native-v1/collect.py
+0dd446d9da3468af355b993976ef8e5c53594e14974a25708f7139f5076fb6a5  ../north-star-turn-stop-native-v1/native_case.py

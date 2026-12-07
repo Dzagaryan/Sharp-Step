@@ -1,0 +1,7 @@
+# Trajectory-conditioned reconstruction in Go2 simulation
+
+Primary decomposition on GS20 linear, noiseless renders. Fit on corpus TRAIN 01–40 only. Fixed seed and training budget. Evaluate on all ten original TEST routes 51–60 at frame IDs 5,15,…,145. These are held out of this training, though previously studied by the project. Report equal-route mean full-frame RGB PSNR, SSIM and paired route intervals. The prespecified rapid subset is the upper quartile of TRAIN central-ray path extent (not a threshold selected from test quality). Images, targets, depth approximation and photon/read noise settings are shared across arms.
+
+Compare original shared CNN, unprocessed RGB, independently trained blind control, geometrically guided model (uniform sampling) and guided model with half rapid sampling. Each receives the same training step budget. Ablate motion with zero, sensor, sensor+issued command and a mismatched trajectory. Also score transfer at GS20 on the archived photon-noisy fast-turn suite without weight updates. There use nine initial conditions as the independent units. Use exact trajectories only as diagnostic inputs. Do not use simulator depth at inference. This study concerns reconstructed pixels, not control or onboard latency.
+
+Before inspecting test scores, add a matched blind control with the same rapid oversampling as the rapid guided model. Direct comparisons of guided versus blind then match the patch schedule, optimizer and input noise draws within both schedules. Also inspect noise-free versus noisy transfer separately.

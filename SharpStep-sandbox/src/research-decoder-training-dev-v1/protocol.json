@@ -1,0 +1,18 @@
+{
+  "status": "Fixed-budget development diagnostic. Evaluate endpoints only after the two fits finish. Validation has been used in prior pilots.",
+  "train_seeds": [7401, 7411, 7421],
+  "development_evaluation_seeds": [7462, 7471, 7481],
+  "steps": 192,
+  "batch": 4,
+  "crop": 64,
+  "sampling_seed": 26874,
+  "training_condition": "10Hz_20ms, delivered IMU only through readiness, stance at 100Hz with 5ms delivery, no waiting",
+  "train_data": "All 24 training clips of the high-resolution archive. 32 uniform random frame-and-patch draws from each clip. Shuffle once and share every draw and step across both fits.",
+  "models": {
+    "original": "Unchanged frozen guided_kinematic_sensor_residual RGB model",
+    "continued_sensor": "Only sensor-based guidance (IMU and stance-foot kinematics)",
+    "mixed": "A zero guidance, B body command only, C sensors plus body commands and joint targets. Rotate A/B/C by update, 64 updates each."
+  },
+  "optimization": "Same initial weights, AdamW lr 0.0001, default weight decay 0.01, cosine schedule to 0.00002, Charbonnier loss plus 0.15 times spatial gradient loss. Fixed final step, common FP32.",
+  "evaluation": "9 existing development clips, first 12 frames at earliest maneuver onset or 12 from midpoint for steady; identical windows and cross-seed aggregation as research-command-only-dev-v1. PSNR after 8-bit rounding with border 8, near sharp-trackable endpoint and retention at width 192. No independent final decision."
+}

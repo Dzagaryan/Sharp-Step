@@ -1,0 +1,20 @@
+{
+  "telemetry-range/protocol.txt": "07327b7713638287a128ff16cb95ececce56a03305b2ad91cd50c4f4d8d3e549",
+  "telemetry-range/training-means.npz": "8bc04ac16118582686914c7c614b835beb70737716338dd43419c4eb7af88fa3",
+  "telemetry_range.py": "363b87ed6715abfd252f0bcdfe9a5558e5512cc10926921f711d50dca93ae163",
+  "telemetry_range_study.py": "21f1aa12a26440dfef270b38bc47387ec063a41fb4652d828c588126949ebd60",
+  "optical_screen.py": "ef2e05a5719d769da4f363cab8cb9bb5efc8621887b561a37db553ed0f2d804e",
+  "screen.py": "ac56074c473771c70e6148ed35ae215280d56de967579a07648fe5f1175decbb",
+  "optical_fusion.py": "d56f0bac4842b7805c74c823d1f70d68fa87918ac3e8e40a92723427bbcecd47",
+  "development_inputs.py": "2250fc1ec7fb948b5057fdc1de5a8cd667b4d891988c87de0f78d164df0e76f2",
+  "calibration/population.json": "9ca0dea705eceeb2a204ec98d625ecc3c48e9fc89ddcf8495157e0b511d77297",
+  "groups/maneuvers-development.csv": "9de31ac37c11893fe18df6a6cd601fed5a8051cc32f9af47ce6f8badefed6dd0",
+  "maneuvers/family-partition.json": "fd43a8faefe8a3919bc83dd0a5da80835daa4e978772afd03ff53d4c16e7dbd3",
+  "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+  "/home/robotics/humanoid_ws/projects/SharpStep-sandbox/runs/go2-deblur-multimodal-20261204/normalization.npz": "f64156fb65002c041f1828c410e3ebde6cce43367ba98caa1e7b0e4d55999f34",
+  "calibration/fits/usr-rgb-6261201/best.pt": "1fc54b8b9910be0d85f956372cc8a51725961e3dc638ad340b774640f852d77e",
+  "calibration/fits/usr-path-6261201/best.pt": "9e6865b64b98b4224bfc417ea2adb95266d7811cb6225d85778880a685b95a4c",
+  "calibration/fits/usr-path_commands-6261201/best.pt": "606bd4eb5d0673326cf6736b08475c3aad420a6864c44dee40f07afb6b6b2531",
+  "calibration/fits/usr-path_sensors-6261201/best.pt": "da5624400660a750b0d6f92e2aac2112dfffad07da6893aacf5c58e51c4cc17e",
+  "calibration/fits/usr-full-6261201/best.pt": "087742ba93c8181ba610eb883727ed68931f517014f1e2cc6f70b3f210d36d7f"
+}

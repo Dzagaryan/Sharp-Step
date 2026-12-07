@@ -1,0 +1,1115 @@
+{
+  "duration_s": 3.4,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "fps": 30,
+  "exposure_ms": 8,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "order": [
+    [
+      "turnstop-03",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-06",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-01",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-05",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-07",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-07",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-07",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-10",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-03",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-08",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-08",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-03",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-08",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-02",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-06",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-01",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-05",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-07",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-11",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-12",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-03",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-09",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-03",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-07",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-02",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-06",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-06",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-02",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-05",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-08",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-06",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-01",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-01",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-10",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-10",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-04",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-03",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-07",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-10",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-04",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-12",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-09",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-03",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-09",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-11",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-06",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-09",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-12",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-12",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-10",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-10",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-07",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-05",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-07",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-07",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-12",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-11",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-04",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-12",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-05",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-11",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-05",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-03",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-09",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-02",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-11",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-09",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-09",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-04",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-11",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-12",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-11",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-01",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-06",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-04",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-09",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-02",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-08",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-04",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-05",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-01",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-02",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-06",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-08",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-04",
+      "negative",
+      "S2"
+    ],
+    [
+      "turnstop-12",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-10",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-04",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-06",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-08",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-02",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-11",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-11",
+      "positive",
+      "C"
+    ],
+    [
+      "turnstop-02",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-04",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-03",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-10",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-05",
+      "positive",
+      "S2"
+    ],
+    [
+      "turnstop-12",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-01",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-10",
+      "negative",
+      "S8"
+    ],
+    [
+      "turnstop-02",
+      "positive",
+      "S8"
+    ],
+    [
+      "turnstop-01",
+      "hold",
+      "S2"
+    ],
+    [
+      "turnstop-01",
+      "hold",
+      "S8"
+    ],
+    [
+      "turnstop-08",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-05",
+      "hold",
+      "C"
+    ],
+    [
+      "turnstop-09",
+      "negative",
+      "C"
+    ],
+    [
+      "turnstop-08",
+      "negative",
+      "S8"
+    ]
+  ],
+  "clips": [
+    {
+      "clip_id": "turnstop-01",
+      "seed": 123896489,
+      "scene_seed": 125870098,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.5861507673485464,
+        "y": -0.027612167532222703,
+        "yaw": -0.012155194151795152
+      },
+      "trajectory_group_id": "turnstop-01",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2000429110665567,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 0,
+      "phase_fraction": 0.001287331996703056,
+      "phase_offset_s": -0.0166237556001099
+    },
+    {
+      "clip_id": "turnstop-02",
+      "seed": 123801949,
+      "scene_seed": 125844458,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.366135624189703,
+        "y": 0.02107908952636585,
+        "yaw": -0.012142854125640996
+      },
+      "trajectory_group_id": "turnstop-02",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2075590038723836,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 2,
+      "phase_fraction": 0.22677011617151288,
+      "phase_offset_s": -0.009107662794282904
+    },
+    {
+      "clip_id": "turnstop-03",
+      "seed": 123803721,
+      "scene_seed": 125801173,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.372285909891732,
+        "y": -0.004383021104308157,
+        "yaw": -0.0189447869163184
+      },
+      "trajectory_group_id": "turnstop-03",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2282441730173814,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 10,
+      "phase_fraction": 0.8473251905214432,
+      "phase_offset_s": 0.011577506350714773
+    },
+    {
+      "clip_id": "turnstop-04",
+      "seed": 123840783,
+      "scene_seed": 125819295,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.3344014300138942,
+        "y": -0.0070525883116753715,
+        "yaw": -0.002556238700515339
+      },
+      "trajectory_group_id": "turnstop-04",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2236370272957078,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 8,
+      "phase_fraction": 0.7091108188712346,
+      "phase_offset_s": 0.0069703606290411535
+    },
+    {
+      "clip_id": "turnstop-05",
+      "seed": 123836675,
+      "scene_seed": 125833451,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.5149609834935847,
+        "y": 0.014088162172795203,
+        "yaw": 0.0009864409382720693
+      },
+      "trajectory_group_id": "turnstop-05",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2126981799247978,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 4,
+      "phase_fraction": 0.3809453977439378,
+      "phase_offset_s": -0.003968486741868739
+    },
+    {
+      "clip_id": "turnstop-06",
+      "seed": 123876132,
+      "scene_seed": 125806346,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.4276616239227342,
+        "y": 0.0007583506796512603,
+        "yaw": -0.014391566016854512
+      },
+      "trajectory_group_id": "turnstop-06",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2042537084497948,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 1,
+      "phase_fraction": 0.12761125349384891,
+      "phase_offset_s": -0.012412958216871701
+    },
+    {
+      "clip_id": "turnstop-07",
+      "seed": 123873489,
+      "scene_seed": 125818528,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.5490454302095207,
+        "y": -0.013191303805145327,
+        "yaw": -0.01694078782170451
+      },
+      "trajectory_group_id": "turnstop-07",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2308306109779588,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 11,
+      "phase_fraction": 0.9249183293387674,
+      "phase_offset_s": 0.014163944311292247
+    },
+    {
+      "clip_id": "turnstop-08",
+      "seed": 123817289,
+      "scene_seed": 125844582,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.5188069575003478,
+        "y": -0.020129834714984873,
+        "yaw": 0.007154115801696129
+      },
+      "trajectory_group_id": "turnstop-08",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2148281589677326,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 5,
+      "phase_fraction": 0.4448447690319779,
+      "phase_offset_s": -0.0018385076989340702
+    },
+    {
+      "clip_id": "turnstop-09",
+      "seed": 123803106,
+      "scene_seed": 125833494,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.309782057348226,
+        "y": -0.025431005189479182,
+        "yaw": -0.016445836821692122
+      },
+      "trajectory_group_id": "turnstop-09",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2168290939881068,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 6,
+      "phase_fraction": 0.5048728196432041,
+      "phase_offset_s": 0.0001624273214401358
+    },
+    {
+      "clip_id": "turnstop-10",
+      "seed": 123802237,
+      "scene_seed": 125894760,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.362923710732157,
+        "y": 0.027613833596755122,
+        "yaw": -0.02291129990187355
+      },
+      "trajectory_group_id": "turnstop-10",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2085511843416306,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 3,
+      "phase_fraction": 0.2565355302489197,
+      "phase_offset_s": -0.00811548232503601
+    },
+    {
+      "clip_id": "turnstop-11",
+      "seed": 123850115,
+      "scene_seed": 125833396,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.3210648385090062,
+        "y": -0.011859193098227128,
+        "yaw": 0.01584758807454422
+      },
+      "trajectory_group_id": "turnstop-11",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2219247165579479,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 7,
+      "phase_fraction": 0.6577414967384372,
+      "phase_offset_s": 0.00525804989128124
+    },
+    {
+      "clip_id": "turnstop-12",
+      "seed": 123875603,
+      "scene_seed": 125882193,
+      "surface": "flat",
+      "split": "prospective-native-turn-stop",
+      "initial_pose": {
+        "x": -1.4443411736584968,
+        "y": -0.008507925067683431,
+        "yaw": -0.007641751380506778
+      },
+      "trajectory_group_id": "turnstop-12",
+      "profile": "Forward walk 0.68 m/s, exogenous signed yaw step; latch both translational and angular requests to zero only upon completed RGB STOP.",
+      "signal_s": 1.2267681818752971,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "phase_stratum": 9,
+      "phase_fraction": 0.8030454562589143,
+      "phase_offset_s": 0.010101515208630478
+    }
+  ],
+  "arms": [
+    "S2",
+    "S8",
+    "C"
+  ],
+  "branches": {
+    "positive": 0.85,
+    "negative": -0.85,
+    "hold": 0.0
+  },
+  "case_pattern": "cases/{clip_id}-{branch}-{arm}",
+  "frames": 102,
+  "registered_index": 36,
+  "diversity_seed": 83429107,
+  "issued_s": 1.14,
+  "apply_s": 1.2,
+  "end_s": 1.8,
+  "lock_s": 1.195,
+  "forward_axis_w": [
+    1,
+    0,
+    0
+  ]
+}

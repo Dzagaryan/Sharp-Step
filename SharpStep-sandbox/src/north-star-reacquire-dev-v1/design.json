@@ -1,0 +1,801 @@
+{
+  "duration_s": 30.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 900,
+  "fps": 30,
+  "subframes": 24,
+  "lights": [
+    1000
+  ],
+  "arms": [
+    "motion_c-photon_c",
+    "motion_s-photon_s"
+  ],
+  "primary": "motion_c-photon_c",
+  "configuration": "Same frozen cold Photon candidate and sensor-only control, same sensor transport, seed, shot/read noise law and simulated world within each pair, nominal phase zero, 3 ms optional controller grace, tiled parallel camera, pinned CPU; no warm-input prehistory to vision. Two seconds of common native robot warmup.",
+  "format": "sharpstep-frozen-reacquisition-dev-v1",
+  "scope": "One final bounded engineering check of a common causal target-search rule, same three v2 development route pairs, frozen C/S and geometry; compare existing no-search v2. No independent confirmation claim.",
+  "scene": {
+    "frame": "world axes XYZ, metres; rotation identity, origin (0,0,0). All objects and surfaces are identical at every time and for every route.",
+    "bounds_min_m": [
+      -4.0,
+      -2.0,
+      0.0
+    ],
+    "bounds_max_m": [
+      5.0,
+      2.0,
+      2.0
+    ],
+    "wall_thickness_m": 0.1,
+    "objects": [
+      {
+        "id": 3,
+        "name": "heading_target",
+        "min_m": [
+          3.0,
+          -0.7,
+          0.25
+        ],
+        "max_m": [
+          3.12,
+          -0.1,
+          1.1
+        ]
+      },
+      {
+        "id": 4,
+        "name": "left_near_rail",
+        "min_m": [
+          -0.75,
+          0.46,
+          0.015
+        ],
+        "max_m": [
+          3.5,
+          0.55,
+          0.4
+        ]
+      },
+      {
+        "id": 5,
+        "name": "right_near_rail",
+        "min_m": [
+          -0.75,
+          -0.55,
+          0.015
+        ],
+        "max_m": [
+          3.5,
+          -0.46,
+          0.4
+        ]
+      }
+    ],
+    "graphics": "Neutral grayscale textures for all unlabelled surfaces; only distant target #3 orange, old target texture and original detector. Textured rails and floor provide the <=1m tracking plane. Original RGBA camera radiometry, warmed robot but cold camera, 24 subframes.",
+    "physics": "Native flat terrain; two rails, far target, four walls and ceiling static colliders. No RGB/depth/ID or simulator state delivered to the existing RGB detector or visual estimator."
+  },
+  "challenge": {
+    "turn_start_s": 10.0,
+    "turn_return_s": 11.4,
+    "end_s": 12.8,
+    "yaw_offset_rad_s": 1.5,
+    "max_abs_command_rad_s": 1.5,
+    "type": "Known yaw-rate task disturbance added to ordinary causal visual feedback; world and lens remain fixed. Same command rule C/S."
+  },
+  "acceptance": {
+    "physics": "No reset. Native motion and raw actor SHA join as before. USD collision API + bounds and PhysX ray witnesses to rocks/room/floor within 2mm. Optical center never enters AABB expanded by 1cm; no camera outside room.",
+    "optics": "All six clips complete. At least 24/30 windows and at least 150 distinct eligible landmark starts per 30s route (12-frame sets, near <=1m, width192). Report floor/rail/target by first optical ID.",
+    "task": "At least 90% of baseline centers outside [10,14)s have >=25 true target pixels, and correct detection within 20 pixels of centroid on >=95% of these adequately visible frames. At least three consecutive completely target-absent centers inside [10,14)s per route followed by >=25-pixel return; first correct subsequent actually applied visual frame within 5 camera centers of this return. Publish inconclusive when no actual loss/return occurs. Count false uses only where target fully absent across all 24 exposure subframes separately.",
+    "age": "900 planned centers per route at 30Hz, wall-clock host center to motor with +inf for unused, amount within 33.333ms and real RGB rate disclosed for all assignments. No physical action deadline calibrated for this course. Desktop pinned as in prior cohort.",
+    "research": "Development stage only. No positive threshold on EPE C-S, no expansion to 25, no replacement of these or prior cases. Three seed pairs at identical geometry and sensing.",
+    "search": "Engineering primary: successful loss/return with actionable tracking in <=5 frames increases above previous 5/6 to 6/6, without increased fully absent exposure wrongly counted as a target action (baseline=0). Report all normal-visibility gate results, geometric support, longest and total run of target-unavailable frames, and numeric changes. A stricter full environment pass also requires old acceptance for all six. No refit or repeated runs if not met.",
+    "north_star": "Search/hold/protective task actions never count as positive target-based use. Freeze denominator at 900 per run, +infinite scheduled-to-target-guidance age if no actual target action. Report C/S relative age >=5ms, target EPE gain >=.020 vs strong S, retention >=-.03, PSNR >=-.10dB; describe only on these 3 development pairs. Maneuver-specific action deadline is not calibrated."
+  },
+  "order": [
+    [
+      "collider-01",
+      "motion_c-photon_c"
+    ],
+    [
+      "collider-01",
+      "motion_s-photon_s"
+    ],
+    [
+      "collider-02",
+      "motion_s-photon_s"
+    ],
+    [
+      "collider-02",
+      "motion_c-photon_c"
+    ],
+    [
+      "collider-03",
+      "motion_c-photon_c"
+    ],
+    [
+      "collider-03",
+      "motion_s-photon_s"
+    ]
+  ],
+  "clips": [
+    {
+      "clip_id": "collider-01",
+      "seed": 11933161,
+      "scene_seed": 12091109,
+      "split": "collider-development-only",
+      "trajectory_group_id": "collider-dev-1",
+      "surface": "flat",
+      "profile": "Flat physical lane with independent initial pose, fixed far heading target, bidirectional fore/aft and one temporary yaw-rate disturbance.",
+      "initial_pose": {
+        "x": -0.02,
+        "y": 0.013,
+        "yaw": 0.035
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.08,
+          0,
+          0
+        ],
+        [
+          1.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          2.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          3.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          4.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          5.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          6.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          7.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          8.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          9.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          10.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          11.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          12.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          13.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          14.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          15.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          16.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          17.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          18.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          19.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          20.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          21.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          22.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          23.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          24.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          25.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          26.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          27.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          28.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          29.7,
+          0.08,
+          0,
+          0
+        ],
+        [
+          30.0,
+          0,
+          0,
+          0
+        ],
+        [
+          30.4,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "collider-02",
+      "seed": 11933232,
+      "scene_seed": 12091182,
+      "split": "collider-development-only",
+      "trajectory_group_id": "collider-dev-2",
+      "surface": "flat",
+      "profile": "Flat physical lane with independent initial pose, fixed far heading target, bidirectional fore/aft and one temporary yaw-rate disturbance.",
+      "initial_pose": {
+        "x": 0.035,
+        "y": -0.027,
+        "yaw": -0.043
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.08,
+          0,
+          0
+        ],
+        [
+          1.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          2.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          3.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          4.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          5.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          6.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          7.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          8.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          9.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          10.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          11.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          12.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          13.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          14.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          15.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          16.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          17.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          18.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          19.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          20.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          21.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          22.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          23.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          24.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          25.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          26.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          27.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          28.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          29.7,
+          0.08,
+          0,
+          0
+        ],
+        [
+          30.0,
+          0,
+          0,
+          0
+        ],
+        [
+          30.4,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "collider-03",
+      "seed": 11933303,
+      "scene_seed": 12091255,
+      "split": "collider-development-only",
+      "trajectory_group_id": "collider-dev-3",
+      "surface": "flat",
+      "profile": "Flat physical lane with independent initial pose, fixed far heading target, bidirectional fore/aft and one temporary yaw-rate disturbance.",
+      "initial_pose": {
+        "x": -0.031,
+        "y": -0.006,
+        "yaw": 0.011
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.08,
+          0,
+          0
+        ],
+        [
+          1.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          2.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          3.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          4.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          5.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          6.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          7.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          8.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          9.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          10.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          11.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          12.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          13.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          14.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          15.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          16.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          17.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          18.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          19.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          20.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          21.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          22.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          23.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          24.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          25.8,
+          0.08,
+          0,
+          0
+        ],
+        [
+          26.2,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          27.8,
+          -0.08,
+          0,
+          0
+        ],
+        [
+          28.2,
+          0.08,
+          0,
+          0
+        ],
+        [
+          29.7,
+          0.08,
+          0,
+          0
+        ],
+        [
+          30.0,
+          0,
+          0,
+          0
+        ],
+        [
+          30.4,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "search": {
+    "angle_rate_rad_s": 0.65,
+    "first_half_swing_s": 1.0,
+    "succeeding_swing_s": 2.0,
+    "center_u_px": 191.5,
+    "center_deadband_px": 12.0,
+    "minimum_positive_centroid_step_px": 2.0,
+    "default_direction": 1,
+    "policy": "A fresh confirmed detector output uses the original visual yaw immediately and records its enhanced RGB centroid. When the first missing detection arrives, turn toward the last visible side. If the last centroid lies within 12px of midpoint, use the sign of the most recent >=2px horizontal step if any; otherwise retain previous search direction. With no visual history default +1. Positive yaw points left. Direction reverses after 1s and every 2s thereafter; bound 0.65 rad/s. Never query simulator pose, mask, foot contact, heading or future path to steer search. Search commands are suppressed while the current external task yaw offset is nonzero, keeping original zero-on-loss steering for the prescribed disturbance. Start/restart sweep timer only while seeking without an active external command."
+  }
+}

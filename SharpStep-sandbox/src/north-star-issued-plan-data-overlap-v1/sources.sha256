@@ -1,0 +1,15 @@
+acd168e9ba94d5c07ff61c9ac3f1564f3d5dcb0ebbad44ebe8b7aaf1b63a6c83  ../north-star-dense-commands-dev-v1/completed.sha256
+5b30045d30da0cb8929e0f469abd75e5e9750e722faf893669de13e3ad4fa564  ../north-star-dense-commands-optics-v1/completed.sha256
+64840f5ea37ffa8e7f5d206040e01dbc1b4467351965b88f3aa01d823957526f  ../north-star-requested-exposure-dev-v1/completed.sha256
+3a741257445f790df0855761477357cc49bbcf6e14de8373065b9c40f5263166  ../north-star-original-motion-range-v1/completed.sha256
+05d1d1d1248728b18dc68ee1ad130cd417e3bdc78c54937e2f11059ddb61a22c  ../north-star-acquisition-confirm-v1/completed.sha256
+3731a139abf169629fb88e2a51bce6c68bc581dd7fce6a7f52a8e8e07c9baf5b  ../north-star-preview-confirm-v1/native-completed.sha256
+3094d69d7979542027b24a733c1854aa45401a327aca09ba51cb34784b2833a6  ../north-star-preview-confirm-v1/score_mechanism.py
+d9b8c854dbe54443708c93963ae3d3d0e1922000a59387118b8a021de14756f3  ../north-star-preview-confirm-v1/mechanism-result.json
+7069957d632bdbf46361f72490911133fe084916f848321abd6109973b1717e0  ../north-star-preview-forks-v1/registration.sha256
+399fe7b307fe6483b1e057e036768eedbb9ce6d73a8c95a78e12a03a779a402f  ../north-star-preview-forks-v1/run_case.py
+443d6484b2a4d7531da58a514bb2ac7f2489f899d37ef9c905cb26aaede279ea  ../north-star-turn-stop-native-v1/native-completed.sha256
+16d6f09f1bd1937576a975b9ce2d9de1c4804753cd3f01b1d3a19835619db7e4  ../go2-gs-corpus-v1/manifest.json
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py
+1f4bfe975b2a0c46d75c6abf0ac76934ed623a3f766a5bc408933d9f1397bdd5  ../north-star-window-command-live-v1/input_features.py
+8a5a267a76e9a7cb7bf5f66c6c64f621bc6cbedbb69a771c58424070ff333d14  ../north-star-original-motion-range-v1/evaluate.py

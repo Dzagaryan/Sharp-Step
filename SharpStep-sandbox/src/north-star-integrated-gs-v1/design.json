@@ -1,0 +1,186 @@
+{
+  "duration_s": 1.4,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 36,
+  "fps": 30,
+  "subframes": 48,
+  "format": "go2-causal-live-gs-factorial-v1",
+  "stage": "development, frozen before running these new routes",
+  "aims": "Separate exposure and restoration effects in physical feedback. Precomputation, model service and actual applied action are logged on a running PhysX Go2. FPS is scheduled simulation time. Independently benchmark actual 30 Hz wall playback.",
+  "lights": [
+    1000,
+    10000
+  ],
+  "arms": [
+    [
+      "fixed8",
+      "raw"
+    ],
+    [
+      "fixed8",
+      "sensor_live"
+    ],
+    [
+      "fixed16",
+      "sensor_live"
+    ],
+    [
+      "sensor",
+      "sensor_live"
+    ],
+    [
+      "sensor",
+      "fusion_live"
+    ],
+    [
+      "fusion",
+      "sensor_live"
+    ],
+    [
+      "fusion",
+      "fusion_live"
+    ],
+    [
+      "sensor",
+      "sensor_pre"
+    ],
+    [
+      "fusion",
+      "fusion_pre"
+    ]
+  ],
+  "observer": "IMU 10Hz+20ms, encoder 50Hz+20ms, foot 100Hz+5ms. Camera prefix and post filter see the same allowed sensor clocks. Command is a copy of the target issued by the robot. The viewer receives only restored RGB.",
+  "capture": "Frozen ridge policy trained on other routes for 2/8/16ms, decision made at the 200Hz tick at/before center-20ms. Schedule misses use a separately fitted fixed startup exposure. Linear GS with 48 subframes, paired shot and read noise with sigma 3e-, 1000/10000 white electrons @8ms. Fixed8, Fixed16 and raw are controls.",
+  "restoration": "FastGS decoder trained on eight other train routes, S_joint or C_joint forecast of five 6D poses. Same decoder and costs for S/C. In live mode forecast at actual GS closure; pre mode caches it at camera programming time.",
+  "endpoints": "Report age nearest-rank p95 all 36 frames, +infinity for missing actions; applied percentages per calibrated phase only if qualified on new action clock trials; normalized 12-frame near GT-eligible track and 2px lost penalty; retention, crop8 PSNR, aiming error and scene visibility/clearance. Pair by route; report independent route counts. These three routes select candidate/competitor designs for a separate confirmation; they cannot confer statistical acceptance.",
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 265111,
+      "scene_seed": 1265111,
+      "split": "development",
+      "trajectory_group_id": "integrated-265111",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 265112,
+      "scene_seed": 1265112,
+      "split": "development",
+      "trajectory_group_id": "integrated-265112",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 265113,
+      "scene_seed": 1265113,
+      "split": "development",
+      "trajectory_group_id": "integrated-265113",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

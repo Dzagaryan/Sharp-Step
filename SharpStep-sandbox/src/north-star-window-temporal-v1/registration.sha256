@@ -1,0 +1,13 @@
+56fa8cc8e1ab6e27b0563d572c18b47f299c14993b4a7ba2b1dd5c6a5ab6a984  REGISTRATION.md
+b4701837c2472e306920042cbf3a4bb188a815fd0cbba1951c4cb4988ea9c621  temporal.py
+4c4067c1406fb99ebc437f081a7bc497026cf7f0ba9a62f9d931960b31315e56  evaluate.py
+dde6fcd72327c3a4f7a37d39aa20dbdc92cc4e9a65e9868dfe8ff44b87a88e20  aggregate.py
+3f4850bec374522950acff9a7a0ea02da8423f34b3c3ba4c9d3e03746df51ec1  benchmark.py
+cb4e76657d453719e4b901817fcec212a8f0728ee86a243351a86e97a55aab0f  ../../control_gs/temporal_photon_gs.py
+a78d4ac329b2e70dd772e5e8363e70213934c3f46615d45656622b441716c1d5  ../../control_gs/photon_restore.py
+52b59d024004433e0146380acd8139e9fe608a21d438cad6a0ed4a57819866eb  ../../control_gs/restoration_gs.py
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py
+3da342fd6476b01a64a7aa9a10ccca9ee1f48f6b5218c2c00b964b933464548d  ../north-star-window-optics-v1/completed.sha256
+1141c39cf440af862e7738e5b7aed25cbb5af56084013ab3096aa0167a5b9065  ../north-star-window-policy-v1/completed.sha256
+ab93adb53a19df65babf6b489fb94d041ae521254f3a9c4562a99a44114fc2d3  ../north-star-preview-confirm-v1/recordings.sha256
+750ac72b08f3a137bdddf67359928dcfa6059012d2aee7eac402bbde993537c5  ../go2-gs-temporal-dev-v1/protocol.json

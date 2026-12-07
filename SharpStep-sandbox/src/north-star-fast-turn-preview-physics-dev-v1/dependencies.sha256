@@ -1,0 +1,11 @@
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+ba171c972b987d8c8fb7157ccad2ba9c0c1fed105755d2d8af46bef96cc11c6d  ../../assets/go2-rough/go2.usd
+f15732c603c581c623edd7c0227b4f41b1d1916a15a748f96d8d4de071fb9570  ../../assets/go2-rough/policy.pt
+df1116c1909888ae4ada2327c4d53309a7f8749c9fdbfdbf92a0f322b3bbc6da  ../../restoration/paired_benchmark.py
+4819f8da782dff0414d43867a0b0bc1746e01862631879f677a381975b41266c  ../north-star-motion-dev-v1/model-preopen-S_joint.npz
+aa739a2e3e6316d244a034eb51a182a0a2847c721b302e20b28790994e334cb1  ../north-star-motion-dev-v1/model-preopen-C_joint.npz
+10096160c091917c93a32f9362e3001108b671eaf1030bac87ec60b8e01b7e1d  ../north-star-motion-dev-v1/model-nominal-S_joint.npz
+03b4fead7c3f41d8cb2cbba5f75d43520b25a9e26c6985c1bd3fd500647eb88c  ../north-star-motion-dev-v1/model-nominal-C_joint.npz
+b58e41349fa74927fc7f2c46bd8a1ba15cef283f7c84a2f1bf62fef2b0fec711  ../north-star-fresh-gs20-motion-dev-v1/score.py
+cd06ca04bce57aff533f9437faeb9c1eed7fba756fbf9647b60d98726b20f9ca  ../north-star-fresh-gs20-motion-dev-v1/optics.py
+acc23452d1685210dac7e69dd197a4206cf3480edf245063cd43fbcc154bf086  ../north-star-dense-commands-dev-v1/native.py

@@ -1,0 +1,9 @@
+54800851120e9e6c393aa7c25ed657793759826035378baa0f74fe34f299390e  REGISTRATION.md
+9dd723d3af562097de41b463165787f2d3ab1314f88185122d47fa05ec88326d  register.py
+c43cc775a2d6d601847d0578bd14a23b8e89e16cfdb10bb0cba75f1752f19df6  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+0d2b7630ecea86e58f67c5881cf31ad9c24b092247179533adccf68ad741bbad  ../north-star-chroma-exact-live-dev-v1/completed.sha256
+fdb9dbb0d1cae0bf1b5eb5f74fd999da5b9aed6da61872a29965ce7dc41faa17  ../north-star-acquisition-confirm-v1/design.py
+14e16896bbf847bf7963f11d2f28a36587e11382e032b7e8b13e203f196a9316  ../north-star-chroma-exact-bench-v1/implementation.sha256
+01c9f0643029b4e363d93466674c282d4917f3039c02e8c5598d4c096333f50f  ../north-star-chroma-exact-bench-v1/fast_chroma.py
+b4b1e4a495e9dfb07ccb1a9c67b8e0ae066a8f039a31c57f18a39979a28f7afe  ../north-star-chroma-exact-bench-v1/chroma.so

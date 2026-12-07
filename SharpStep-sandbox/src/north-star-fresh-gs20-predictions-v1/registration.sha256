@@ -1,0 +1,11 @@
+b1d3aa168acc8f9187424b342d358b2203bd7afe7b7abbcf2aac992f7e683daf  REGISTRATION.md
+dec0c24589c8dd3487e49c35ce764082bf0e8d45e75afb2dfe06d124e2ac6916  registered-utc.txt
+63b17b290783e120d946215e2e4b9027d643ece486d33fd7d520511143d1295f  build.py
+2d9a48fea958a00f657ae69d40dd078e8f54dfc3bd0e71dd54aafdaa150a1ebf  ../north-star-fresh-gs20-motion-dev-v1/completed.sha256
+fe9102e85ffd6931a68c0b8b316ebaea0b4157f9b9d189f69fae6c685cac03b0  ../north-star-fresh-gs20-motion-dev-v1/design.json
+b7752becd1b587759c0325e5746cfd496f4cbccb92c2cd8948f7c16903882a56  ../north-star-motion-dev-v1/gs_predict.py
+e18cdce9f664715a1a5b05b3a26d6326e97e48b3b36ae297fca0f244b97c44ff  ../north-star-motion-dev-v1/evaluate.py
+10096160c091917c93a32f9362e3001108b671eaf1030bac87ec60b8e01b7e1d  ../north-star-motion-dev-v1/model-nominal-S_joint.npz
+03b4fead7c3f41d8cb2cbba5f75d43520b25a9e26c6985c1bd3fd500647eb88c  ../north-star-motion-dev-v1/model-nominal-C_joint.npz
+65c37d057047f4d760825b8fea982a63ee4673dfaae4551c7f3047925d1b6c0f  ../north-star-motion-dev-v1/gs-predictions/01.npz
+4581d7491831537b7fb119884226b68cf1d2f194143bdf44cce6a920e51fc22a  ../go2-gs-corpus-v1/motion/01.npz

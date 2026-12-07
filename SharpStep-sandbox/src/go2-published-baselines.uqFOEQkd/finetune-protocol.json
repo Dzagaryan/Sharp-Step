@@ -1,0 +1,10 @@
+{
+  "purpose": "Additional within-domain check after scheduling the frozen checkpoint comparison.",
+  "initialized_from": "Mustaniemi et al. published DeepGyro HDF5 checkpoint",
+  "training_data": "../go2-restoration-highres-dev.cw6LpTto/dataset/manifest.json",
+  "training_split": "The 24 combined-degradation Go2 training clips used by the frozen SharpStep RGB network. Use every eighth frame in each training clip.",
+  "validation_split": "Go2 development validation clips only. Use every 48th frame and choose the highest PSNR at steps 200, 400 and 600.",
+  "input": "Single blurred RGB frame and the author gyro maps calibrated to Go2. Randomly draw a 10 Hz / 20 ms or 200 Hz / 0 ms case per crop. Use only delivered gyro samples.",
+  "optimization": "Seed 11027. 600 steps, eight 64×64 crops, AdamW 0.0002 with cosine schedule and 0.00003 minimum. Charbonnier plus 0.15 times image gradient loss, as in SharpStep training.",
+  "evaluation": "Use the locked external-comparison frame IDs and scoring rules. Test seeds are excluded from fitting and checkpoint selection. This bounded fine-tune is an additional baseline and uses the combined degradation for training."
+}

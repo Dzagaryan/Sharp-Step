@@ -1,0 +1,414 @@
+{
+ "sources": [
+  {
+   "name": "object-00000",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00000/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "b983261c9e171766c40c1d89c4995cd8b1a47a8cec6f5ba7ae9fc5d4194306a4"
+  },
+  {
+   "name": "object-00001",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00001/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "a5ae6b63930599a7871a18ec0b078d7c52ee9f74ae756e7870ae32b18afe1a0d"
+  },
+  {
+   "name": "object-00002",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00002/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "00b58e76268c758c6daa4d3db623e02d89970eca4ae59468a494e42af415fb18"
+  },
+  {
+   "name": "object-00003",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00003/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "a31afe68129e2de17c91543cb6695b2bba110aafb1f74a141d13c15d8e26ad9a"
+  },
+  {
+   "name": "object-00004",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00004/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "c7f922b480f2d3bdb165a46cc6afb95b507fbc4a38e09482893c2ae02bb8f81c"
+  },
+  {
+   "name": "object-00005",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00005/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "cbf76f5d35b3bcc145cdba8ea714e2bdd17621ad355b7f50d7efb6153d375bb9"
+  },
+  {
+   "name": "object-00006",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00006/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "7bd0892e1b984e10bd43cb0ec3d0257f5e31ee8310ca3e0a84892b604355dbc2"
+  },
+  {
+   "name": "object-00007",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00007/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "6e64c6e2f09fcd2773ffeed84d1cbc03dda85794d5d0f126cb06ed73303045f5"
+  },
+  {
+   "name": "object-00008",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00008/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "101a442b60017b33c4f64c987ef98646705f66b8f2771e6a5de7c6a32559eea0"
+  },
+  {
+   "name": "object-00009",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00009/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "ff6d6794ecb4186d3d1c95dce6d8116fc4f64f449b62b2468583cbd344eb146b"
+  },
+  {
+   "name": "object-00010",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00010/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "abf1c9a5c88bb33b2aa7aa6dbbfeb6a93731f2e5c78717fcd252229d10900ca3"
+  },
+  {
+   "name": "object-00011",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00011/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "b1ccf9ed2a78eca1b9729c08917db7e57c48f1fecd61b3cff78f1133e468a842"
+  },
+  {
+   "name": "object-00012",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00012/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "46291c66e8c116d8c81cbcf0809ebea3ae03320badc9166a2130bd0322077347"
+  },
+  {
+   "name": "object-00013",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00013/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "0cf6e2ea0de592980dccafa645b3496144982aacd8863c21f46b7a12f79a4c1c"
+  },
+  {
+   "name": "object-00014",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00014/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "7013bb0744e13bc51e8e0714131faa70187f3c2f3a25c9214acd6c471f21eda3"
+  },
+  {
+   "name": "object-00015",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00015/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "67033461b59fda05ebc82bd0d604f33f8950974eb08c650a7cecf13c80d856c4"
+  },
+  {
+   "name": "object-00016",
+   "path": "/home/robotics/dojo-robodojo/hf_git/Assets/Object/RoboDojo/Geometry/photo/00016/resource/img/photo.png",
+   "kind": "photograph",
+   "sha256": "cc3ec25f516b51e7079a07fcd2473617e205c5073489e7dadd8c401de4c0ebf2"
+  }
+ ],
+ "assignments": [
+  {
+   "source": "object-00000",
+   "key": "00-0",
+   "motion": "0001",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969736
+  },
+  {
+   "source": "object-00000",
+   "key": "00-1",
+   "motion": "0002",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969737
+  },
+  {
+   "source": "object-00001",
+   "key": "01-0",
+   "motion": "0003",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969738
+  },
+  {
+   "source": "object-00001",
+   "key": "01-1",
+   "motion": "0004",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969739
+  },
+  {
+   "source": "object-00002",
+   "key": "02-0",
+   "motion": "0005",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969740
+  },
+  {
+   "source": "object-00002",
+   "key": "02-1",
+   "motion": "0006",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969741
+  },
+  {
+   "source": "object-00003",
+   "key": "03-0",
+   "motion": "0007",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969742
+  },
+  {
+   "source": "object-00003",
+   "key": "03-1",
+   "motion": "0008",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969743
+  },
+  {
+   "source": "object-00004",
+   "key": "04-0",
+   "motion": "0009",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969744
+  },
+  {
+   "source": "object-00004",
+   "key": "04-1",
+   "motion": "0010",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969745
+  },
+  {
+   "source": "object-00005",
+   "key": "05-0",
+   "motion": "0011",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969746
+  },
+  {
+   "source": "object-00005",
+   "key": "05-1",
+   "motion": "0012",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969747
+  },
+  {
+   "source": "object-00006",
+   "key": "06-0",
+   "motion": "0013",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969748
+  },
+  {
+   "source": "object-00006",
+   "key": "06-1",
+   "motion": "0014",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969749
+  },
+  {
+   "source": "object-00007",
+   "key": "07-0",
+   "motion": "0015",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969750
+  },
+  {
+   "source": "object-00007",
+   "key": "07-1",
+   "motion": "0016",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969751
+  },
+  {
+   "source": "object-00008",
+   "key": "08-0",
+   "motion": "0017",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969752
+  },
+  {
+   "source": "object-00008",
+   "key": "08-1",
+   "motion": "0018",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969753
+  },
+  {
+   "source": "object-00009",
+   "key": "09-0",
+   "motion": "0019",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969754
+  },
+  {
+   "source": "object-00009",
+   "key": "09-1",
+   "motion": "0020",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969755
+  },
+  {
+   "source": "object-00010",
+   "key": "10-0",
+   "motion": "0021",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969756
+  },
+  {
+   "source": "object-00010",
+   "key": "10-1",
+   "motion": "0022",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969757
+  },
+  {
+   "source": "object-00011",
+   "key": "11-0",
+   "motion": "0023",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969758
+  },
+  {
+   "source": "object-00011",
+   "key": "11-1",
+   "motion": "0024",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969759
+  },
+  {
+   "source": "object-00012",
+   "key": "12-0",
+   "motion": "0025",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969760
+  },
+  {
+   "source": "object-00012",
+   "key": "12-1",
+   "motion": "0026",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969761
+  },
+  {
+   "source": "object-00013",
+   "key": "13-0",
+   "motion": "0027",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969762
+  },
+  {
+   "source": "object-00013",
+   "key": "13-1",
+   "motion": "0028",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969763
+  },
+  {
+   "source": "object-00014",
+   "key": "14-0",
+   "motion": "0029",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969764
+  },
+  {
+   "source": "object-00014",
+   "key": "14-1",
+   "motion": "0030",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969765
+  },
+  {
+   "source": "object-00015",
+   "key": "15-0",
+   "motion": "0031",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969766
+  },
+  {
+   "source": "object-00015",
+   "key": "15-1",
+   "motion": "0032",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969767
+  },
+  {
+   "source": "object-00016",
+   "key": "16-0",
+   "motion": "0033",
+   "start": 38,
+   "depth": 1.5,
+   "azimuth": 0.0,
+   "seed": 82969768
+  },
+  {
+   "source": "object-00016",
+   "key": "16-1",
+   "motion": "0034",
+   "start": 98,
+   "depth": 4.0,
+   "azimuth": 0.0,
+   "seed": 82969769
+  }
+ ]
+}

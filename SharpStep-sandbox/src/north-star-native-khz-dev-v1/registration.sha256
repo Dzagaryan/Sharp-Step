@@ -1,0 +1,11 @@
+c170183bc01a20579baa51ce84aed22edb7d73fca910e5218ff16e5c728c17a9  REGISTRATION.md
+0b41d08433f5d574a67f5f32a008b9a02b2469e16b380fb4e9d2ca7ad20f3f07  registered-utc.txt
+127e0d3db2e67e4d11e5dc4c652cd0eb387e0addabb21f766fc812457b1452a3  clock-correction-utc.txt
+dfd7da9e161d842966195cc2119f8353b414c8a2122167f51801b6e63a2758a3  register.py
+081db7cb3d116bc51ee7f925e4dde73dd6f70e5cb91efe70673a82e9647cbdab  design.json
+acc23452d1685210dac7e69dd197a4206cf3480edf245063cd43fbcc154bf086  ../north-star-dense-commands-dev-v1/native.py
+f4b39810f4cf66e4f3230922743027be9a187ec27bf17a59eaf786a2ddede41c  ../north-star-turn-stop-native-v1/collect.py
+57afe143e83d3b6363210acea76cacbfc186886dc0da03286191371df05eb736  ../north-star-preview-mechanism-v1/head-preview60.npz
+2d44549d68bdb1f77517d4053f9b1a5b0792132a08e056d07a519c8a6d3fb90f  ../north-star-window-policy-v1/window_schedule.py
+acbfd8649988fbaefc2d62799aa779533b170bbcd8b4f324246f88430deb1163  ../../control_gs/native_servo.py
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py

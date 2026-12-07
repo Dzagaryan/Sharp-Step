@@ -1,0 +1,2042 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "subframes": 24,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "clips": [
+    {
+      "clip_id": "mix-phase-01",
+      "probe": -1,
+      "seed": 58022793,
+      "scene_seed": 814667383,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.1029808333291334,
+        "y": -0.027109620297487938,
+        "yaw": 0.002737732420045935
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.40739217104687864,
+        0.21881673696806336,
+        -0.2109446007712757,
+        -0.35973269831107846
+      ],
+      "world_seed": 1157938455,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 26,
+      "cue_s": 0.88,
+      "phase_tick": 16,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-02",
+      "probe": -1,
+      "seed": 372868435,
+      "scene_seed": 255719231,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.08568105004717494,
+        "y": -0.009107879793084465,
+        "yaw": 0.002308101197617256
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.466571225469263,
+        0.2817940780466843,
+        0.053588549096993066,
+        -0.4378833447576991
+      ],
+      "world_seed": 1662751424,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 35,
+      "cue_s": 1.195,
+      "phase_tick": 19,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-03",
+      "probe": -1,
+      "seed": 96760138,
+      "scene_seed": 320904878,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.08008435367604524,
+        "y": 0.024007061335365017,
+        "yaw": 0.009814365171335868
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.414053785533824,
+        0.40161892454757153,
+        -0.41914992812112467,
+        0.06008224992679445
+      ],
+      "world_seed": 618698025,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 31,
+      "cue_s": 1.04,
+      "phase_tick": 8,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-04",
+      "probe": -1,
+      "seed": 297484991,
+      "scene_seed": 466350861,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07583023927531675,
+        "y": 0.015591292011318016,
+        "yaw": 0.00401770084466661
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.17089255662658098,
+        0.17837525882166938,
+        -0.1901735692087934,
+        0.16740053768397323
+      ],
+      "world_seed": 1313046841,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 29,
+      "cue_s": 0.975,
+      "phase_tick": 15,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-05",
+      "probe": -1,
+      "seed": 573123257,
+      "scene_seed": 639162922,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10567579754592976,
+        "y": 0.00673641092275392,
+        "yaw": -0.001571808049966518
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.29743423850301975,
+        -0.4061002973806795,
+        0.43400259397008656,
+        0.27439652442267903
+      ],
+      "world_seed": 272625530,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 39,
+      "cue_s": 1.32,
+      "phase_tick": 4,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-06",
+      "probe": -1,
+      "seed": 781310027,
+      "scene_seed": 784909922,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.09428581507358193,
+        "y": -0.01951552986256208,
+        "yaw": 0.0019922260740944837
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.18941934709711794,
+        -0.4573624255788146,
+        0.3345846843623893,
+        0.30013427776905677
+      ],
+      "world_seed": 1534246098,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 28,
+      "cue_s": 0.955,
+      "phase_tick": 11,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-07",
+      "probe": -1,
+      "seed": 310129888,
+      "scene_seed": 156294222,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10653614924264801,
+        "y": 0.014892446822881766,
+        "yaw": -0.012414905915776453
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.2882294614246498,
+        -0.037151476715284903,
+        -0.06511857298373036,
+        -0.1464727258553462
+      ],
+      "world_seed": 1238737582,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 39,
+      "cue_s": 1.315,
+      "phase_tick": 3,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-08",
+      "probe": -1,
+      "seed": 301841591,
+      "scene_seed": 501059790,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07416060361514956,
+        "y": 0.027071131608643974,
+        "yaw": -0.00663559590287402
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3480017240122905,
+        -0.12247351166588322,
+        -0.02689961605360708,
+        -0.015296221584897629
+      ],
+      "world_seed": 377437438,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 33,
+      "cue_s": 1.125,
+      "phase_tick": 5,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-09",
+      "probe": -1,
+      "seed": 99095786,
+      "scene_seed": 473205933,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.08009450644906843,
+        "y": -0.01103991486863545,
+        "yaw": 0.024867604524241332
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.12913020824507682,
+        0.15945087848758355,
+        0.09215261003076636,
+        -0.22014779636268889
+      ],
+      "world_seed": 1306957416,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 29,
+      "cue_s": 0.97,
+      "phase_tick": 14,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-10",
+      "probe": -1,
+      "seed": 509651582,
+      "scene_seed": 716718050,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10809939001102827,
+        "y": -0.011419611996908927,
+        "yaw": 0.017819835893380265
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.12847888638657723,
+        -0.24003768068586964,
+        -0.17680390697127613,
+        0.43961762584042574
+      ],
+      "world_seed": 55676208,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 37,
+      "cue_s": 1.26,
+      "phase_tick": 12,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-11",
+      "probe": -1,
+      "seed": 12307986,
+      "scene_seed": 415013927,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.08719178112438564,
+        "y": -0.020024982990743456,
+        "yaw": 0.01637975179645724
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.46303421875461354,
+        0.25616114853837213,
+        0.17807034198490335,
+        0.05110784130527746
+      ],
+      "world_seed": 1083846029,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 33,
+      "cue_s": 1.105,
+      "phase_tick": 1,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-12",
+      "probe": -1,
+      "seed": 16049682,
+      "scene_seed": 107215026,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.09871075146063078,
+        "y": -0.03145794491484912,
+        "yaw": -0.008724761094183898
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.4261775550618605,
+        -0.16000307883701953,
+        -0.08559455456689585,
+        -0.010517845144730142
+      ],
+      "world_seed": 96970375,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 28,
+      "cue_s": 0.935,
+      "phase_tick": 7,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-13",
+      "probe": -1,
+      "seed": 382069455,
+      "scene_seed": 416321099,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0803378376686338,
+        "y": -0.028967826809052976,
+        "yaw": -0.021609677312844924
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.08263343659495631,
+        -0.43870297053423474,
+        0.3720019929670313,
+        -0.2627054135107162
+      ],
+      "world_seed": 2064652400,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 31,
+      "cue_s": 1.05,
+      "phase_tick": 10,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-14",
+      "probe": -1,
+      "seed": 509731728,
+      "scene_seed": 792575355,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07659155830782555,
+        "y": 0.024307794739143275,
+        "yaw": -0.008720014228334905
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.39652377394819605,
+        0.476547323468706,
+        -0.40234405144028274,
+        0.1783506286426304
+      ],
+      "world_seed": 821251483,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 41,
+      "cue_s": 1.39,
+      "phase_tick": 18,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-15",
+      "probe": -1,
+      "seed": 688226842,
+      "scene_seed": 388008220,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0615663855517329,
+        "y": -0.013268541412067264,
+        "yaw": 0.02493260554147765
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3976030936368484,
+        0.2269969725435902,
+        0.2700984027058241,
+        -0.03377033102703397
+      ],
+      "world_seed": 1910254892,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 34,
+      "cue_s": 1.145,
+      "phase_tick": 9,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-16",
+      "probe": -1,
+      "seed": 336709532,
+      "scene_seed": 156417377,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.06590184315740297,
+        "y": -0.032884185956480294,
+        "yaw": -0.013607669792922057
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.21315350678922473,
+        0.4435009180087881,
+        -0.3202132741763364,
+        -0.30463947244983464
+      ],
+      "world_seed": 575083887,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 30,
+      "cue_s": 1.03,
+      "phase_tick": 6,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-17",
+      "probe": -1,
+      "seed": 160260860,
+      "scene_seed": 637982646,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10327778412306808,
+        "y": 0.007865679387539647,
+        "yaw": -0.020130259049813515
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.22632366938460408,
+        -0.44845942147873913,
+        -0.19500128162596758,
+        -0.39436944401928486
+      ],
+      "world_seed": 1638411339,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 31,
+      "cue_s": 1.065,
+      "phase_tick": 13,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-18",
+      "probe": -1,
+      "seed": 463273149,
+      "scene_seed": 52974437,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.076961322649578,
+        "y": -0.0010409204297839106,
+        "yaw": -0.022214938548696328
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.008308251478507556,
+        0.4625737595907282,
+        -0.37728951741664785,
+        -0.06315978933038396
+      ],
+      "world_seed": 828935622,
+      "before": 5000,
+      "after": 50,
+      "switch_frame": 31,
+      "switch_s": 1.051,
+      "cue_frame": 29,
+      "cue_s": 0.985,
+      "phase_tick": 17,
+      "assigned_color": "green"
+    },
+    {
+      "clip_id": "mix-phase-19",
+      "probe": -1,
+      "seed": 408133294,
+      "scene_seed": 138141299,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07395037791836263,
+        "y": -0.005859382327169902,
+        "yaw": -0.01943063152189005
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.45403559915625613,
+        0.27585423516455443,
+        -0.3875251363393674,
+        0.467152052288374
+      ],
+      "world_seed": 1135446562,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 30,
+      "cue_s": 1.01,
+      "phase_tick": 2,
+      "assigned_color": "red"
+    },
+    {
+      "clip_id": "mix-phase-20",
+      "probe": -1,
+      "seed": 269210680,
+      "scene_seed": 418416824,
+      "split": "prospective-balanced-20-physical-phases",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0764197350588687,
+        "y": 0.00246957306882363,
+        "yaw": 0.01019020798076102
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.09739470062695227,
+        0.0872364164380558,
+        0.46675478364826517,
+        0.14569551166308625
+      ],
+      "world_seed": 1118980321,
+      "before": 50,
+      "after": 5000,
+      "switch_frame": 40,
+      "switch_s": 1.3490000000000002,
+      "cue_frame": 33,
+      "cue_s": 1.1,
+      "phase_tick": 0,
+      "assigned_color": "red"
+    }
+  ],
+  "assignments": [
+    [
+      "mix-phase-15",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-07",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-14",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-04",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-15",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-12",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-11",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-08",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-08",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-08",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-03",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-14",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-05",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-05",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-14",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-05",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-06",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-16",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-15",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-11",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-14",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-11",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-09",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-05",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-20",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-11",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-10",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-19",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-19",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-06",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-06",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-15",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-08",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-19",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-06",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-17",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-19",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "green",
+      "P0"
+    ]
+  ],
+  "assigned_frames": 60,
+  "rng_seeds": {
+    "body": 110529473,
+    "trajectory": 492077761,
+    "phase": 619922759,
+    "sign": 89729293,
+    "absolute_time": 752611821,
+    "lighting": 241365007,
+    "order": 551120947
+  },
+  "new_experiment": "one 0.8x rectilinear focal length, same angular reference and frozen feedback",
+  "original_fx_px": 276.0,
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "old_reference_u": 250.0,
+  "angular_reference_tangent": 0.21195652173913043,
+  "wide_reference_u": 238.3,
+  "original_hfov_deg": 69.64897831391359,
+  "wide_hfov_deg": 82.01817380314044,
+  "qual_area_px": 25,
+  "qual_error_px": 20.0,
+  "same_angle_error_wide_px": 16.0,
+  "n_primary": 60,
+  "source_motion": "north-star-moving-target-deadline-dev-v1",
+  "fov_decision": "fixed round 0.8x optical zoom; no grid search",
+  "verification_repeats": [
+    [
+      "anticipate-01",
+      "C"
+    ]
+  ],
+  "arms": [
+    "P0",
+    "M0"
+  ],
+  "primary_frames": 60,
+  "pilot": [],
+  "main_order": [
+    [
+      "mix-phase-15",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-07",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-14",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-04",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-15",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-12",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-11",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-08",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-08",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-08",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-03",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-14",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-05",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-05",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-14",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-05",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-03",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-13",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-06",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-16",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-15",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-11",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-14",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-09",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-11",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-09",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-07",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-05",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-20",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-17",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "green",
+      "P0"
+    ],
+    [
+      "mix-phase-12",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-11",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-01",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-10",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-19",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-16",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "green",
+      "M0"
+    ],
+    [
+      "mix-phase-19",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-18",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-06",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-06",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-15",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-08",
+      "none",
+      "P0"
+    ],
+    [
+      "mix-phase-19",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-10",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-06",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-20",
+      "red",
+      "M0"
+    ],
+    [
+      "mix-phase-02",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-17",
+      "none",
+      "M0"
+    ],
+    [
+      "mix-phase-19",
+      "red",
+      "P0"
+    ],
+    [
+      "mix-phase-04",
+      "green",
+      "P0"
+    ]
+  ],
+  "optics_phase_s": 0,
+  "pixel_metric_focal": 276.0,
+  "measurement_tolerance_pxwide": 16,
+  "history_source": "own applied 12D; prior published body yaw and 12 targets",
+  "engineering": [
+    "each p95 tick debt <=10ms",
+    "terminal debt<=20ms",
+    "RTF>=0.98",
+    "FPS>=29.4",
+    "center period p95<=45ms",
+    "72 full camera RGB delivered/retired, explicitly count displaced and missing; primary must have >=95% motor receipts"
+  ],
+  "angular_epe_factor": 0.625,
+  "materials": {
+    "before": [
+      230,
+      140,
+      30
+    ],
+    "red": [
+      225,
+      35,
+      35
+    ],
+    "green": [
+      35,
+      225,
+      35
+    ],
+    "none": [
+      230,
+      140,
+      30
+    ]
+  },
+  "phases_s": {
+    "0": 0.0
+  },
+  "event_motor": {
+    "red": -0.3,
+    "green": 0.3,
+    "duration_applied_ticks": 2,
+    "latch": "first real RGB event direction on each route"
+  },
+  "analysis": "20 равноценных фаз, равный вес каждого состояния с его цветом и контролем."
+}

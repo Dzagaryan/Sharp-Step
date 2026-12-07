@@ -1,0 +1,353 @@
+{
+  "duration_s": 3.4,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "fps": 30,
+  "exposure_ms": 8,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "clips": [
+    {
+      "clip_id": "mix-01",
+      "seed": 19354027,
+      "scene_seed": 19553951,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.713,
+        "y": 0.012,
+        "yaw": -0.005
+      },
+      "trajectory_group_id": "mix-01",
+      "signal_s": 1.5203333333333333,
+      "phase_frame": 45,
+      "assigned_red_subframes": 1,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-02",
+      "seed": 19354037,
+      "scene_seed": 19553963,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.687,
+        "y": -0.018,
+        "yaw": 0.009
+      },
+      "trajectory_group_id": "mix-02",
+      "signal_s": 1.4526666666666666,
+      "phase_frame": 43,
+      "assigned_red_subframes": 4,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-03",
+      "seed": 19354057,
+      "scene_seed": 19553987,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.726,
+        "y": 0.002,
+        "yaw": 0.006
+      },
+      "trajectory_group_id": "mix-03",
+      "signal_s": 1.5833333333333333,
+      "phase_frame": 47,
+      "assigned_red_subframes": 12,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-04",
+      "seed": 19354091,
+      "scene_seed": 19553999,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.695,
+        "y": 0.027,
+        "yaw": -0.011
+      },
+      "trajectory_group_id": "mix-04",
+      "signal_s": 1.3473333333333335,
+      "phase_frame": 40,
+      "assigned_red_subframes": 20,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    },
+    {
+      "clip_id": "mix-05",
+      "seed": 19354109,
+      "scene_seed": 19554007,
+      "surface": "flat",
+      "split": "independent-mixture-engineering-check",
+      "initial_pose": {
+        "x": -1.705,
+        "y": -0.009,
+        "yaw": 0.003
+      },
+      "trajectory_group_id": "mix-05",
+      "signal_s": 1.4703333333333335,
+      "phase_frame": 44,
+      "assigned_red_subframes": 24,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ],
+      "profile": "0.68 m/s flat walk, one registered switch or fixed GO"
+    }
+  ],
+  "arms": [
+    "standardstop",
+    "mixturestop",
+    "standardgo",
+    "mixturego",
+    "idealstop"
+  ],
+  "doses_ms": {
+    "standardstop": 0,
+    "mixturestop": 0,
+    "standardgo": 0,
+    "mixturego": 0,
+    "idealstop": 0
+  },
+  "order": [
+    [
+      "mix-03",
+      "standardgo"
+    ],
+    [
+      "mix-01",
+      "standardgo"
+    ],
+    [
+      "mix-04",
+      "idealstop"
+    ],
+    [
+      "mix-05",
+      "standardstop"
+    ],
+    [
+      "mix-02",
+      "standardstop"
+    ],
+    [
+      "mix-04",
+      "mixturego"
+    ],
+    [
+      "mix-04",
+      "standardgo"
+    ],
+    [
+      "mix-01",
+      "standardstop"
+    ],
+    [
+      "mix-05",
+      "mixturestop"
+    ],
+    [
+      "mix-04",
+      "mixturestop"
+    ],
+    [
+      "mix-02",
+      "standardgo"
+    ],
+    [
+      "mix-02",
+      "mixturestop"
+    ],
+    [
+      "mix-03",
+      "mixturego"
+    ],
+    [
+      "mix-03",
+      "mixturestop"
+    ],
+    [
+      "mix-05",
+      "standardgo"
+    ],
+    [
+      "mix-03",
+      "standardstop"
+    ],
+    [
+      "mix-05",
+      "mixturego"
+    ],
+    [
+      "mix-04",
+      "standardstop"
+    ],
+    [
+      "mix-01",
+      "mixturego"
+    ],
+    [
+      "mix-03",
+      "idealstop"
+    ],
+    [
+      "mix-02",
+      "mixturego"
+    ],
+    [
+      "mix-02",
+      "idealstop"
+    ],
+    [
+      "mix-01",
+      "idealstop"
+    ],
+    [
+      "mix-01",
+      "mixturestop"
+    ],
+    [
+      "mix-05",
+      "idealstop"
+    ]
+  ]
+}

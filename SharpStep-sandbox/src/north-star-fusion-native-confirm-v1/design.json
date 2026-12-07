@@ -1,0 +1,940 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "subframes": 24,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "assigned_frames": 60,
+  "rng_seeds": {
+    "physics": 76099031,
+    "world": 79301518,
+    "order": 50178007
+  },
+  "new_experiment": "one 0.8x rectilinear focal length, same angular reference and frozen feedback",
+  "original_fx_px": 276.0,
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "old_reference_u": 250.0,
+  "angular_reference_tangent": 0.21195652173913043,
+  "wide_reference_u": 238.3,
+  "original_hfov_deg": 69.64897831391359,
+  "wide_hfov_deg": 82.01817380314044,
+  "qual_area_px": 25,
+  "qual_error_px": 20.0,
+  "same_angle_error_wide_px": 16.0,
+  "n_primary": 60,
+  "source_motion": "north-star-moving-target-deadline-dev-v1",
+  "fov_decision": "fixed round 0.8x optical zoom; no grid search",
+  "primary_frames": 60,
+  "optics_phase_s": 0,
+  "pixel_metric_focal": 276.0,
+  "measurement_tolerance_pxwide": 16,
+  "history_source": "own applied 12D; prior published body yaw and 12 targets",
+  "engineering": [
+    "each p95 tick debt <=10ms",
+    "terminal debt<=20ms",
+    "RTF>=0.98",
+    "FPS>=29.4",
+    "center period p95<=45ms",
+    "72 full camera RGB delivered/retired, explicitly count displaced and missing; primary must have >=95% motor receipts"
+  ],
+  "angular_epe_factor": 0.625,
+  "conditions": "fixed 1000 electrons at 8 ms, original continuously orange target, zero phase",
+  "clips": [
+    {
+      "clip_id": "fusion-confirm-01",
+      "probe": -1,
+      "seed": 865528522,
+      "scene_seed": 519972548,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0888083426781295,
+        "y": 0.031022816502710895,
+        "yaw": 0.019125815027664826
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.22436030346481933,
+        0.16786174800464282,
+        -0.16591904167659777,
+        -0.002574098360231203
+      ],
+      "world_seed": 769883662,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-01",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-02",
+      "probe": -1,
+      "seed": 695195000,
+      "scene_seed": 138268727,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0756951732477997,
+        "y": 0.011446114609129587,
+        "yaw": -0.02142807895108664
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.37910967773940707,
+        -0.046183033045326005,
+        -0.3981841318281798,
+        0.012585694927190028
+      ],
+      "world_seed": 405617704,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-02",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-03",
+      "probe": -1,
+      "seed": 360297861,
+      "scene_seed": 670820381,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.11472458985266276,
+        "y": 0.0284709767904201,
+        "yaw": -0.00857276414548484
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.014653249553902237,
+        0.04203411047955685,
+        0.1953932045990996,
+        -0.27445954440848946
+      ],
+      "world_seed": 966315613,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-03",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-04",
+      "probe": -1,
+      "seed": 119932628,
+      "scene_seed": 794678659,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.057162338095655976,
+        "y": 0.011591536140394487,
+        "yaw": -0.02109272792249501
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.2800087521307639,
+        -0.24845155946224773,
+        0.11404740115707657,
+        -0.2983479570385966
+      ],
+      "world_seed": 723524199,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-04",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-05",
+      "probe": -1,
+      "seed": 753421713,
+      "scene_seed": 387982279,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.08101605027712191,
+        "y": -0.015581166895755377,
+        "yaw": 0.020691808560126583
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3480854080377931,
+        0.060379880532054675,
+        -0.45058622323144926,
+        -0.41478907695164835
+      ],
+      "world_seed": 770690650,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-05",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-06",
+      "probe": -1,
+      "seed": 884320408,
+      "scene_seed": 996489938,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.06651944385051695,
+        "y": -0.022993584218018684,
+        "yaw": -0.022816749112661808
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.43527303931656114,
+        0.46801637276175845,
+        -0.24200454255780157,
+        0.28545793649932216
+      ],
+      "world_seed": 802446157,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-06",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-07",
+      "probe": -1,
+      "seed": 169981241,
+      "scene_seed": 571501762,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.05037424658318625,
+        "y": -0.03017556545614322,
+        "yaw": 0.02341369708813299
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.38747209639587704,
+        0.4148553532928573,
+        0.44756672290677346,
+        0.0806692670671757
+      ],
+      "world_seed": 951311840,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-07",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-08",
+      "probe": -1,
+      "seed": 583547665,
+      "scene_seed": 114743273,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0835125614608129,
+        "y": -0.0186934234480827,
+        "yaw": -0.010665818447528104
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3221991079625413,
+        0.04133708423835003,
+        0.36097579803660496,
+        -0.10510942982920818
+      ],
+      "world_seed": 359157065,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-08",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-09",
+      "probe": -1,
+      "seed": 249288475,
+      "scene_seed": 619435229,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07452060038616706,
+        "y": 0.0051047000532858725,
+        "yaw": 0.013040240764469621
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.45232348246306103,
+        -0.30433615189551233,
+        -0.29444133928972915,
+        -0.37450154783702294
+      ],
+      "world_seed": 768125919,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-09",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-10",
+      "probe": -1,
+      "seed": 469965936,
+      "scene_seed": 184140202,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.06328084570706854,
+        "y": 0.01150062904975626,
+        "yaw": -0.016843136642442032
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.46506619798222865,
+        0.10798770123569024,
+        -0.3289837183582921,
+        0.4353596171501275
+      ],
+      "world_seed": 638453990,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-10",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-11",
+      "probe": -1,
+      "seed": 703008065,
+      "scene_seed": 840005678,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.11163689046512598,
+        "y": -0.022581446351986237,
+        "yaw": 0.016604891525505143
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.27330504984122117,
+        -0.265797128165948,
+        0.13196250567536372,
+        0.02027337134242868
+      ],
+      "world_seed": 502150249,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-11",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-12",
+      "probe": -1,
+      "seed": 826761869,
+      "scene_seed": 693717935,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.11628322875247359,
+        "y": -0.02616010257728804,
+        "yaw": -0.016522717723214835
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.003441093516906857,
+        -0.32203944614806157,
+        0.12123803388360621,
+        0.2786751848958404
+      ],
+      "world_seed": 254536660,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-12",
+      "repeat": false
+    },
+    {
+      "clip_id": "fusion-confirm-01-repeat",
+      "probe": -1,
+      "seed": 865528522,
+      "scene_seed": 519972548,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0888083426781295,
+        "y": 0.031022816502710895,
+        "yaw": 0.019125815027664826
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.22436030346481933,
+        0.16786174800464282,
+        -0.16591904167659777,
+        -0.002574098360231203
+      ],
+      "world_seed": 769883662,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "fusion-confirm-01",
+      "repeat": true
+    }
+  ],
+  "arms": [
+    "ready-lk",
+    "ready-affine",
+    "ready-fusion"
+  ],
+  "assignments": [
+    [
+      "fusion-confirm-08",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-04",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-11",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-03",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-07",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-08",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-02",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-01",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-10",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-12",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-10",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-07",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-08",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-06",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-06",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-12",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-04",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-12",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-05",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-02",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-05",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-03",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-11",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-11",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-01",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-02",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-05",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-07",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-09",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-04",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-01",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-06",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-09",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-03",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-09",
+      "ready-lk"
+    ],
+    [
+      "fusion-confirm-10",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-01-repeat",
+      "ready-fusion"
+    ],
+    [
+      "fusion-confirm-01-repeat",
+      "ready-affine"
+    ],
+    [
+      "fusion-confirm-01-repeat",
+      "ready-lk"
+    ]
+  ],
+  "order_seed": 5486260302,
+  "state_seed": 5486260301,
+  "bootstrap_seed": 5486260303
+}

@@ -1,0 +1,14 @@
+62a1a8cca01400ce1f3b630a46b394543cb8de3ffdd60d049247f9df8ed62c09  design.json
+27970d678d99e4f097fb4005f7b5daa9f75eb817a573f51829487e7941ab23df  PROTOCOL.md
+63833b257f093a8ed979c2481fe8ebff7b442845776c395ff782e6b9184c8fac  register.py
+b23ddc10ab182e56cec46df366c4cf0cc6905a96b61d59f8db81fd1c50344714  ../../gs20-estimated-motion-training-v1/mixed-6119.pt
+36b1a7f10bd218b12b5c0b59845e9072dd749e57e8ca9b0bb563df7f69a6a7d2  ../../gs20-estimated-motion-training-v1/strength.pkl
+5ba83856e4222e82fc84b1da1f02768169c1ee456703d1d7d6204752015adb27  ../../gs20-estimated-motion-training-v1/gate-validation.json
+1029e3f46e8f4aa1c6bac473a65f34cc3beea83b78ecd5cc139fe76d64a4336e  ../../gs20-estimated-motion-training-v1/restore_selective.py
+08bd8a709d158645a8715d0c927276197890b8894ee4554e19b69127f90f0ef8  ../../trajectory-wiener-cnn-v1/blind.pt
+11c8d2f6c8988cea95a42c284d319ac295922291db0affc7739d35bef887bf16  ../../trajectory-wiener-cnn-v1/strength.pkl
+bc491bc0b8e0e774fa97ccd132d7ac4e182db32304eec31455050051eb39a4e5  ../../trajectory-wiener-cnn-v1/calibrated.py
+03b4fead7c3f41d8cb2cbba5f75d43520b25a9e26c6985c1bd3fd500647eb88c  ../../north-star-motion-dev-v1/model-nominal-C_joint.npz
+10096160c091917c93a32f9362e3001108b671eaf1030bac87ec60b8e01b7e1d  ../../north-star-motion-dev-v1/model-nominal-S_joint.npz
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../../control_gs/render.py
+f2066693a05d1abbb8ac610c80d8301b8b2da08b58fe36a8979254acaf7fb7c3  ../../../control_gs/scene.cpp

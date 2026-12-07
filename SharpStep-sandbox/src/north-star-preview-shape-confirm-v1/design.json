@@ -1,0 +1,2155 @@
+{
+ "width": 384,
+ "height": 216,
+ "fps": 30,
+ "sample_hz": 200,
+ "control_hz": 50,
+ "warmup_s": 2,
+ "duration_s": 5,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "observer_transport_ms": 0,
+ "train_q75_px192": 1.9910740651307515,
+ "subframes": 48,
+ "light_electrons_per_white_8ms": 1000,
+ "frames": 150,
+ "master_seed": 26112684531,
+ "clips": [
+  {
+   "clip_id": "psf-confirm-01-keep",
+   "family": "psf-confirm-01",
+   "branch": "keep",
+   "seed": 8286249,
+   "scene_seed": 9286249,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.034496,
+    "y": 0.024499,
+    "yaw": -0.189865
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3448,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.2,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.55,
+     0.431,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.734
+   },
+   "prefix_yaw_rad_s": 0.734,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-01-zero",
+   "family": "psf-confirm-01",
+   "branch": "zero",
+   "seed": 8286249,
+   "scene_seed": 9286249,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.034496,
+    "y": 0.024499,
+    "yaw": -0.189865
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3448,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.2,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.55,
+     0.431,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.734,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-01-reverse",
+   "family": "psf-confirm-01",
+   "branch": "reverse",
+   "seed": 8286249,
+   "scene_seed": 9286249,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.034496,
+    "y": 0.024499,
+    "yaw": -0.189865
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3448,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.2,
+     0.431,
+     0,
+     0.734
+    ],
+    [
+     2.55,
+     0.431,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.734
+   },
+   "prefix_yaw_rad_s": 0.734,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-02-keep",
+   "family": "psf-confirm-02",
+   "branch": "keep",
+   "seed": 8399333,
+   "scene_seed": 9399333,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.236515,
+    "y": 0.113944,
+    "yaw": -0.015523
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3408,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.3,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.65,
+     0.426,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.784
+   },
+   "prefix_yaw_rad_s": -0.784,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-02-zero",
+   "family": "psf-confirm-02",
+   "branch": "zero",
+   "seed": 8399333,
+   "scene_seed": 9399333,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.236515,
+    "y": 0.113944,
+    "yaw": -0.015523
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3408,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.3,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.65,
+     0.426,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.784,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-02-reverse",
+   "family": "psf-confirm-02",
+   "branch": "reverse",
+   "seed": 8399333,
+   "scene_seed": 9399333,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.236515,
+    "y": 0.113944,
+    "yaw": -0.015523
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3408,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.3,
+     0.426,
+     0,
+     -0.784
+    ],
+    [
+     2.65,
+     0.426,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.784
+   },
+   "prefix_yaw_rad_s": -0.784,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-03-keep",
+   "family": "psf-confirm-03",
+   "branch": "keep",
+   "seed": 8252104,
+   "scene_seed": 9252104,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.224136,
+    "y": -0.190416,
+    "yaw": -0.068388
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.4,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.75,
+     0.367,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.831
+   },
+   "prefix_yaw_rad_s": 0.831,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-03-zero",
+   "family": "psf-confirm-03",
+   "branch": "zero",
+   "seed": 8252104,
+   "scene_seed": 9252104,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.224136,
+    "y": -0.190416,
+    "yaw": -0.068388
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.4,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.75,
+     0.367,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.831,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-03-reverse",
+   "family": "psf-confirm-03",
+   "branch": "reverse",
+   "seed": 8252104,
+   "scene_seed": 9252104,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.224136,
+    "y": -0.190416,
+    "yaw": -0.068388
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.4,
+     0.367,
+     0,
+     0.831
+    ],
+    [
+     2.75,
+     0.367,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.831
+   },
+   "prefix_yaw_rad_s": 0.831,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-04-keep",
+   "family": "psf-confirm-04",
+   "branch": "keep",
+   "seed": 8339072,
+   "scene_seed": 9339072,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.153724,
+    "y": 0.289631,
+    "yaw": 0.04333
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3104,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.3,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.65,
+     0.388,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.749
+   },
+   "prefix_yaw_rad_s": -0.749,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-04-zero",
+   "family": "psf-confirm-04",
+   "branch": "zero",
+   "seed": 8339072,
+   "scene_seed": 9339072,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.153724,
+    "y": 0.289631,
+    "yaw": 0.04333
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3104,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.3,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.65,
+     0.388,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.749,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-04-reverse",
+   "family": "psf-confirm-04",
+   "branch": "reverse",
+   "seed": 8339072,
+   "scene_seed": 9339072,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.153724,
+    "y": 0.289631,
+    "yaw": 0.04333
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3104,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.3,
+     0.388,
+     0,
+     -0.749
+    ],
+    [
+     2.65,
+     0.388,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.749
+   },
+   "prefix_yaw_rad_s": -0.749,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-05-keep",
+   "family": "psf-confirm-05",
+   "branch": "keep",
+   "seed": 8244271,
+   "scene_seed": 9244271,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.131966,
+    "y": -0.148034,
+    "yaw": -0.1222
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3312,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.414,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.737
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-05-zero",
+   "family": "psf-confirm-05",
+   "branch": "zero",
+   "seed": 8244271,
+   "scene_seed": 9244271,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.131966,
+    "y": -0.148034,
+    "yaw": -0.1222
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3312,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.414,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-05-reverse",
+   "family": "psf-confirm-05",
+   "branch": "reverse",
+   "seed": 8244271,
+   "scene_seed": 9244271,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.131966,
+    "y": -0.148034,
+    "yaw": -0.1222
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3312,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.414,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.414,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.737
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-06-keep",
+   "family": "psf-confirm-06",
+   "branch": "keep",
+   "seed": 8301433,
+   "scene_seed": 9301433,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.180609,
+    "y": -0.017871,
+    "yaw": 0.00512
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3512,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.2,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.55,
+     0.439,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.824
+   },
+   "prefix_yaw_rad_s": -0.824,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-06-zero",
+   "family": "psf-confirm-06",
+   "branch": "zero",
+   "seed": 8301433,
+   "scene_seed": 9301433,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.180609,
+    "y": -0.017871,
+    "yaw": 0.00512
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3512,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.2,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.55,
+     0.439,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.824,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-06-reverse",
+   "family": "psf-confirm-06",
+   "branch": "reverse",
+   "seed": 8301433,
+   "scene_seed": 9301433,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.180609,
+    "y": -0.017871,
+    "yaw": 0.00512
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3512,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.2,
+     0.439,
+     0,
+     -0.824
+    ],
+    [
+     2.55,
+     0.439,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.824
+   },
+   "prefix_yaw_rad_s": -0.824,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-07-keep",
+   "family": "psf-confirm-07",
+   "branch": "keep",
+   "seed": 8350396,
+   "scene_seed": 9350396,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.241305,
+    "y": -0.100282,
+    "yaw": -0.082582
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2984,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.373,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.737
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-07-zero",
+   "family": "psf-confirm-07",
+   "branch": "zero",
+   "seed": 8350396,
+   "scene_seed": 9350396,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.241305,
+    "y": -0.100282,
+    "yaw": -0.082582
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2984,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.373,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-07-reverse",
+   "family": "psf-confirm-07",
+   "branch": "reverse",
+   "seed": 8350396,
+   "scene_seed": 9350396,
+   "surface": "flat",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.241305,
+    "y": -0.100282,
+    "yaw": -0.082582
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.2984,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.4,
+     0.373,
+     0,
+     0.737
+    ],
+    [
+     2.75,
+     0.373,
+     0,
+     0
+    ],
+    [
+     3.25,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.737
+   },
+   "prefix_yaw_rad_s": 0.737,
+   "first_frame": 54
+  },
+  {
+   "clip_id": "psf-confirm-08-keep",
+   "family": "psf-confirm-08",
+   "branch": "keep",
+   "seed": 8277745,
+   "scene_seed": 9277745,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.092619,
+    "y": -0.019121,
+    "yaw": 0.07931
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3368,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.2,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.55,
+     0.421,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.711
+   },
+   "prefix_yaw_rad_s": -0.711,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-08-zero",
+   "family": "psf-confirm-08",
+   "branch": "zero",
+   "seed": 8277745,
+   "scene_seed": 9277745,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.092619,
+    "y": -0.019121,
+    "yaw": 0.07931
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3368,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.2,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.55,
+     0.421,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.711,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-08-reverse",
+   "family": "psf-confirm-08",
+   "branch": "reverse",
+   "seed": 8277745,
+   "scene_seed": 9277745,
+   "surface": "wave",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": -0.092619,
+    "y": -0.019121,
+    "yaw": 0.07931
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.3368,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.2,
+     0.421,
+     0,
+     -0.711
+    ],
+    [
+     2.55,
+     0.421,
+     0,
+     0
+    ],
+    [
+     3.05,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.711
+   },
+   "prefix_yaw_rad_s": -0.711,
+   "first_frame": 48
+  },
+  {
+   "clip_id": "psf-confirm-09-keep",
+   "family": "psf-confirm-09",
+   "branch": "keep",
+   "seed": 8389096,
+   "scene_seed": 9389096,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.240802,
+    "y": 0.135629,
+    "yaw": 0.154572
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.29760000000000003,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.3,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.65,
+     0.372,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.701
+   },
+   "prefix_yaw_rad_s": 0.701,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-09-zero",
+   "family": "psf-confirm-09",
+   "branch": "zero",
+   "seed": 8389096,
+   "scene_seed": 9389096,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.240802,
+    "y": 0.135629,
+    "yaw": 0.154572
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.29760000000000003,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.3,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.65,
+     0.372,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.701,
+   "first_frame": 51
+  },
+  {
+   "clip_id": "psf-confirm-09-reverse",
+   "family": "psf-confirm-09",
+   "branch": "reverse",
+   "seed": 8389096,
+   "scene_seed": 9389096,
+   "surface": "uneven",
+   "profile": "fast-turn-confirm",
+   "split": "prospective",
+   "initial_pose": {
+    "x": 0.240802,
+    "y": 0.135629,
+    "yaw": 0.154572
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.32,
+     0,
+     0,
+     0
+    ],
+    [
+     0.72,
+     0.29760000000000003,
+     0,
+     0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.3,
+     0.372,
+     0,
+     0.701
+    ],
+    [
+     2.65,
+     0.372,
+     0,
+     0
+    ],
+    [
+     3.15,
+     0,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0,
+     0
+    ]
+   ],
+   "heading_target": null,
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.701
+   },
+   "prefix_yaw_rad_s": 0.701,
+   "first_frame": 51
+  }
+ ],
+ "families": [
+  {
+   "family": "psf-confirm-01",
+   "seed": 8286249,
+   "terrain": "flat",
+   "first": 48,
+   "apply": 1.62,
+   "order": 1
+  },
+  {
+   "family": "psf-confirm-02",
+   "seed": 8399333,
+   "terrain": "wave",
+   "first": 51,
+   "apply": 1.72,
+   "order": 2
+  },
+  {
+   "family": "psf-confirm-03",
+   "seed": 8252104,
+   "terrain": "uneven",
+   "first": 54,
+   "apply": 1.82,
+   "order": 3
+  },
+  {
+   "family": "psf-confirm-04",
+   "seed": 8339072,
+   "terrain": "flat",
+   "first": 51,
+   "apply": 1.72,
+   "order": 4
+  },
+  {
+   "family": "psf-confirm-05",
+   "seed": 8244271,
+   "terrain": "wave",
+   "first": 54,
+   "apply": 1.82,
+   "order": 5
+  },
+  {
+   "family": "psf-confirm-06",
+   "seed": 8301433,
+   "terrain": "uneven",
+   "first": 48,
+   "apply": 1.62,
+   "order": 6
+  },
+  {
+   "family": "psf-confirm-07",
+   "seed": 8350396,
+   "terrain": "flat",
+   "first": 54,
+   "apply": 1.82,
+   "order": 7
+  },
+  {
+   "family": "psf-confirm-08",
+   "seed": 8277745,
+   "terrain": "wave",
+   "first": 48,
+   "apply": 1.62,
+   "order": 8
+  },
+  {
+   "family": "psf-confirm-09",
+   "seed": 8389096,
+   "terrain": "uneven",
+   "first": 51,
+   "apply": 1.72,
+   "order": 9
+  }
+ ],
+ "order": [
+  "psf-confirm-02-keep",
+  "psf-confirm-06-zero",
+  "psf-confirm-05-keep",
+  "psf-confirm-09-keep",
+  "psf-confirm-06-keep",
+  "psf-confirm-09-zero",
+  "psf-confirm-03-keep",
+  "psf-confirm-08-zero",
+  "psf-confirm-01-keep",
+  "psf-confirm-04-keep",
+  "psf-confirm-01-reverse",
+  "psf-confirm-02-zero",
+  "psf-confirm-03-reverse",
+  "psf-confirm-02-reverse",
+  "psf-confirm-07-keep",
+  "psf-confirm-08-keep",
+  "psf-confirm-05-reverse",
+  "psf-confirm-03-zero",
+  "psf-confirm-01-zero",
+  "psf-confirm-04-zero",
+  "psf-confirm-07-zero",
+  "psf-confirm-04-reverse",
+  "psf-confirm-07-reverse",
+  "psf-confirm-09-reverse",
+  "psf-confirm-06-reverse",
+  "psf-confirm-08-reverse",
+  "psf-confirm-05-zero"
+ ],
+ "physical_repeat": "psf-confirm-01-keep",
+ "exposures_ms": [
+  8,
+  20
+ ]
+}

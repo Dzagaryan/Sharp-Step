@@ -1,0 +1,10 @@
+b52cd068f64593ba1f865fd81f4034cdb84ceacddd4707f23ea232c1a0eda647  REGISTRATION.md
+501a2b3c9ccebcc984a2bb201daf6325f5b0a584cb63673b919f4bb6be5f8ef2  registered-utc.txt
+8d0bf92f63d3b0bc3ab5d57e17faf6f1489a5e01a14b91f9d5ad5e0bea544b65  register.py
+a20165ffa8b43a324fc5c21cb08ec3a27e78f0b06eff338318b6b580c41e7a74  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+6b9a3309888b071f0383c36bff9ad833e9f6597b4a722e99fdfbf357042d7cf9  ../north-star-photometric-gain-dev-v1/completed.sha256
+1568e4f13f1f5c7ec01a9c572d5efa65a372c6cc25c7d85282b6cfc1b3ac86a3  ../north-star-photometric-gain-dev-v1/calibration.json
+265d64ff5aed952275e945bea1e24dc2fea8acbb8282ab7db1004530861f5b7a  ../north-star-photometric-gain-dev-v1/gain.py
+7d631255d5831aed09f2931a8f8e8965ba5866be4d73b6ff45acff4e9786554e  ../north-star-light-switch-live-v1/doses.json
+b048f77168ce117e998036f74914ea181cd0778a0bccf25c2a599ffd5fa345b2  ../north-star-light-switch-live-v1/clock-records.sha256

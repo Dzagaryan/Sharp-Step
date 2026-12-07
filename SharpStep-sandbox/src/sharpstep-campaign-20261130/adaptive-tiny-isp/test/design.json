@@ -1,0 +1,1243 @@
+{
+ "sample_hz": 200,
+ "control_hz": 50,
+ "warmup_s": 2,
+ "duration_s": 1.68,
+ "observer_transport_ms": 0,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "frames": 50,
+ "subframes": 48,
+ "clips": [
+  {
+   "clip_id": "cfa-test-01",
+   "seed": 95411840,
+   "scene_seed": 95711840,
+   "surface": "flat",
+   "initial_pose": {
+    "x": 0.03742,
+    "y": -0.067255,
+    "yaw": 0.076762
+   },
+   "depth": 1.017978,
+   "bearing": -0.029054,
+   "phase": -1.95062,
+   "target_amplitude": 0.073914,
+   "frequency": 0.841743,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": -0.519945
+   }
+  },
+  {
+   "clip_id": "cfa-test-02",
+   "seed": 95411841,
+   "scene_seed": 95711841,
+   "surface": "wave",
+   "initial_pose": {
+    "x": 0.054005,
+    "y": -0.091521,
+    "yaw": 0.064067
+   },
+   "depth": 0.967223,
+   "bearing": -0.077957,
+   "phase": 0.55448,
+   "target_amplitude": 0.078316,
+   "frequency": 0.984608,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": 0.402798
+   }
+  },
+  {
+   "clip_id": "cfa-test-03",
+   "seed": 95411842,
+   "scene_seed": 95711842,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": -0.006849,
+    "y": -0.027869,
+    "yaw": 0.098349
+   },
+   "depth": 1.032805,
+   "bearing": 0.068122,
+   "phase": -1.940366,
+   "target_amplitude": 0.060347,
+   "frequency": 0.694265,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.482111
+   }
+  },
+  {
+   "clip_id": "cfa-test-04",
+   "seed": 95411843,
+   "scene_seed": 95711843,
+   "surface": "flat",
+   "initial_pose": {
+    "x": 0.105079,
+    "y": -0.102608,
+    "yaw": -0.009922
+   },
+   "depth": 0.842932,
+   "bearing": -0.089977,
+   "phase": 1.050495,
+   "target_amplitude": 0.054186,
+   "frequency": 0.708537,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": 0.533745
+   }
+  },
+  {
+   "clip_id": "cfa-test-05",
+   "seed": 95411844,
+   "scene_seed": 95711844,
+   "surface": "wave",
+   "initial_pose": {
+    "x": -0.07329,
+    "y": -0.01177,
+    "yaw": -0.001901
+   },
+   "depth": 0.796769,
+   "bearing": -0.06163,
+   "phase": 2.502445,
+   "target_amplitude": 0.077131,
+   "frequency": 0.753971,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": -0.4197
+   }
+  },
+  {
+   "clip_id": "cfa-test-06",
+   "seed": 95411845,
+   "scene_seed": 95711845,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": -0.123969,
+    "y": 0.10425,
+    "yaw": -0.064865
+   },
+   "depth": 0.945407,
+   "bearing": -0.052031,
+   "phase": 1.883427,
+   "target_amplitude": 0.075079,
+   "frequency": 1.030327,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.497541
+   }
+  },
+  {
+   "clip_id": "cfa-test-07",
+   "seed": 95411846,
+   "scene_seed": 95711846,
+   "surface": "flat",
+   "initial_pose": {
+    "x": -0.0914,
+    "y": -0.045697,
+    "yaw": -0.045788
+   },
+   "depth": 1.047164,
+   "bearing": 0.030828,
+   "phase": -1.258012,
+   "target_amplitude": 0.063018,
+   "frequency": 0.885961,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": -0.470586
+   }
+  },
+  {
+   "clip_id": "cfa-test-08",
+   "seed": 95411847,
+   "scene_seed": 95711847,
+   "surface": "wave",
+   "initial_pose": {
+    "x": -0.069872,
+    "y": 0.089964,
+    "yaw": -0.061743
+   },
+   "depth": 0.923221,
+   "bearing": 0.034627,
+   "phase": -2.31772,
+   "target_amplitude": 0.070503,
+   "frequency": 0.831195,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": 0.535779
+   }
+  },
+  {
+   "clip_id": "cfa-test-09",
+   "seed": 95411848,
+   "scene_seed": 95711848,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": 0.067025,
+    "y": -0.030914,
+    "yaw": -0.082168
+   },
+   "depth": 0.982649,
+   "bearing": -0.072507,
+   "phase": -2.72583,
+   "target_amplitude": 0.054861,
+   "frequency": 0.729375,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.429066
+   }
+  },
+  {
+   "clip_id": "cfa-test-10",
+   "seed": 95411849,
+   "scene_seed": 95711849,
+   "surface": "flat",
+   "initial_pose": {
+    "x": -0.104842,
+    "y": 0.017269,
+    "yaw": -0.023176
+   },
+   "depth": 1.035662,
+   "bearing": -0.093846,
+   "phase": 0.082824,
+   "target_amplitude": 0.072714,
+   "frequency": 0.817308,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": 0.401005
+   }
+  },
+  {
+   "clip_id": "cfa-test-11",
+   "seed": 95411850,
+   "scene_seed": 95711850,
+   "surface": "wave",
+   "initial_pose": {
+    "x": 0.070785,
+    "y": 0.029717,
+    "yaw": 0.077834
+   },
+   "depth": 0.785831,
+   "bearing": -0.038273,
+   "phase": -0.151071,
+   "target_amplitude": 0.061748,
+   "frequency": 0.683291,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": -0.436766
+   }
+  },
+  {
+   "clip_id": "cfa-test-12",
+   "seed": 95411851,
+   "scene_seed": 95711851,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": 0.0902,
+    "y": 0.078556,
+    "yaw": 0.062529
+   },
+   "depth": 0.873621,
+   "bearing": -0.037762,
+   "phase": 0.857809,
+   "target_amplitude": 0.072328,
+   "frequency": 0.701664,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.496863
+   }
+  },
+  {
+   "clip_id": "cfa-test-13",
+   "seed": 95411852,
+   "scene_seed": 95711852,
+   "surface": "flat",
+   "initial_pose": {
+    "x": -0.09778,
+    "y": 0.067178,
+    "yaw": -0.097485
+   },
+   "depth": 0.89352,
+   "bearing": -0.002481,
+   "phase": -0.456777,
+   "target_amplitude": 0.071306,
+   "frequency": 0.786408,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": -0.46462
+   }
+  },
+  {
+   "clip_id": "cfa-test-14",
+   "seed": 95411853,
+   "scene_seed": 95711853,
+   "surface": "wave",
+   "initial_pose": {
+    "x": 0.066844,
+    "y": -0.127406,
+    "yaw": -0.020862
+   },
+   "depth": 1.038012,
+   "bearing": -0.005949,
+   "phase": -3.003658,
+   "target_amplitude": 0.060639,
+   "frequency": 0.708359,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": 0.520038
+   }
+  },
+  {
+   "clip_id": "cfa-test-15",
+   "seed": 95411854,
+   "scene_seed": 95711854,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": -0.011675,
+    "y": 0.056942,
+    "yaw": 0.003632
+   },
+   "depth": 1.03799,
+   "bearing": -0.00168,
+   "phase": -0.293487,
+   "target_amplitude": 0.078981,
+   "frequency": 1.0312,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.475444
+   }
+  },
+  {
+   "clip_id": "cfa-test-16",
+   "seed": 95411855,
+   "scene_seed": 95711855,
+   "surface": "flat",
+   "initial_pose": {
+    "x": -0.053996,
+    "y": 0.116277,
+    "yaw": -0.023542
+   },
+   "depth": 1.047078,
+   "bearing": -0.016532,
+   "phase": 1.761834,
+   "target_amplitude": 0.062951,
+   "frequency": 0.75932,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": 0.541218
+   }
+  },
+  {
+   "clip_id": "cfa-test-17",
+   "seed": 95411856,
+   "scene_seed": 95711856,
+   "surface": "wave",
+   "initial_pose": {
+    "x": -0.091655,
+    "y": -0.098063,
+    "yaw": -0.01529
+   },
+   "depth": 0.80372,
+   "bearing": -0.031871,
+   "phase": -0.876468,
+   "target_amplitude": 0.061155,
+   "frequency": 0.758563,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": -0.478324
+   }
+  },
+  {
+   "clip_id": "cfa-test-18",
+   "seed": 95411857,
+   "scene_seed": 95711857,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": 0.017041,
+    "y": 0.006376,
+    "yaw": -0.068054
+   },
+   "depth": 0.967865,
+   "bearing": -0.054382,
+   "phase": -0.007308,
+   "target_amplitude": 0.078286,
+   "frequency": 0.90137,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.419282
+   }
+  },
+  {
+   "clip_id": "cfa-test-19",
+   "seed": 95411858,
+   "scene_seed": 95711858,
+   "surface": "flat",
+   "initial_pose": {
+    "x": -0.116126,
+    "y": -0.090447,
+    "yaw": -0.005001
+   },
+   "depth": 0.979231,
+   "bearing": -0.066491,
+   "phase": 0.262441,
+   "target_amplitude": 0.063353,
+   "frequency": 0.727748,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": -0.436962
+   }
+  },
+  {
+   "clip_id": "cfa-test-20",
+   "seed": 95411859,
+   "scene_seed": 95711859,
+   "surface": "wave",
+   "initial_pose": {
+    "x": 0.089037,
+    "y": -0.112572,
+    "yaw": 0.040577
+   },
+   "depth": 0.950144,
+   "bearing": -0.068588,
+   "phase": -0.427739,
+   "target_amplitude": 0.057237,
+   "frequency": 0.894595,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": 0.536477
+   }
+  },
+  {
+   "clip_id": "cfa-test-21",
+   "seed": 95411860,
+   "scene_seed": 95711860,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": 0.10428,
+    "y": 0.077706,
+    "yaw": 0.000364
+   },
+   "depth": 0.935432,
+   "bearing": 0.009204,
+   "phase": -2.20583,
+   "target_amplitude": 0.057238,
+   "frequency": 0.751469,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": -0.511936
+   }
+  },
+  {
+   "clip_id": "cfa-test-22",
+   "seed": 95411861,
+   "scene_seed": 95711861,
+   "surface": "flat",
+   "initial_pose": {
+    "x": 0.068261,
+    "y": -0.044444,
+    "yaw": 0.071267
+   },
+   "depth": 1.032709,
+   "bearing": -0.023966,
+   "phase": 0.131243,
+   "target_amplitude": 0.06158,
+   "frequency": 0.960416,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.7,
+    "start": 0.82,
+    "stop": 1.26,
+    "ramp": 0.04,
+    "vy": 0.493805
+   }
+  },
+  {
+   "clip_id": "cfa-test-23",
+   "seed": 95411862,
+   "scene_seed": 95711862,
+   "surface": "wave",
+   "initial_pose": {
+    "x": -0.097514,
+    "y": 0.064127,
+    "yaw": -0.105767
+   },
+   "depth": 0.881843,
+   "bearing": -0.042922,
+   "phase": 1.237019,
+   "target_amplitude": 0.050555,
+   "frequency": 1.01944,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.74,
+    "start": 0.86,
+    "stop": 1.3,
+    "ramp": 0.04,
+    "vy": -0.496022
+   }
+  },
+  {
+   "clip_id": "cfa-test-24",
+   "seed": 95411863,
+   "scene_seed": 95711863,
+   "surface": "uneven",
+   "initial_pose": {
+    "x": 0.024614,
+    "y": -0.018452,
+    "yaw": -0.069473
+   },
+   "depth": 0.940088,
+   "bearing": -0.055344,
+   "phase": -0.622377,
+   "target_amplitude": 0.068495,
+   "frequency": 0.71971,
+   "contrast": 0.37,
+   "profile": "moving-inspection",
+   "command_waypoints": [
+    [
+     -2,
+     0,
+     0,
+     0
+    ],
+    [
+     0.12,
+     0,
+     0,
+     0
+    ],
+    [
+     0.4,
+     0.17,
+     0,
+     0
+    ],
+    [
+     1.68,
+     0.17,
+     0,
+     0
+    ]
+   ],
+   "packet": {
+    "issue": 0.78,
+    "start": 0.9,
+    "stop": 1.34,
+    "ramp": 0.04,
+    "vy": 0.401476
+   }
+  }
+ ],
+ "arms": [
+  "mhc"
+ ]
+}

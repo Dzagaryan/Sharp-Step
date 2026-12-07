@@ -1,0 +1,10 @@
+{
+  "path-direction/protocol.txt": "b8bf541de7a473f5d55340d463247e3bc97fa1ba209598d38436f6626b2c9f78",
+  "path_direction.py": "96ff0459eb78d8ecf0e0028a48f0f2e2534a1bc06ae95764fa16b5af369ba194",
+  "optical_groups.py": "b6d98d72daa958ef267048c21e486634144b9fa6288ecb85b69006776a61e149",
+  "development_inputs.py": "2250fc1ec7fb948b5057fdc1de5a8cd667b4d891988c87de0f78d164df0e76f2",
+  "groups/maneuvers-development.csv": "9de31ac37c11893fe18df6a6cd601fed5a8051cc32f9af47ce6f8badefed6dd0",
+  "sharp-hypotheses/cache/validation/frames.csv": "0896bdf4da2cf933d866beff013a221e803f07998842f19ccc5241ed9747c734",
+  "calibration/fits/usr-path-6261201/best.pt": "9e6865b64b98b4224bfc417ea2adb95266d7811cb6225d85778880a685b95a4c",
+  "calibration/fits/usr-full-6261201/best.pt": "087742ba93c8181ba610eb883727ed68931f517014f1e2cc6f70b3f210d36d7f"
+}

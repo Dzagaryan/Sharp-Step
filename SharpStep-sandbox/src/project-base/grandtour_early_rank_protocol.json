@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "question": "Does choosing the best feasible start from a single early forecast enable joint or contact histories to reduce tail angular spread on previously unseen real missions?",
+  "revision": "af6b6dd6f91696f8ec8c98134e195514834911b2",
+  "train": {
+    "2024-11-04-13-07-13": "CYN-2",
+    "2024-11-18-16-59-23": "ARC-5",
+    "2024-12-03-13-26-40": "SBB-2"
+  },
+  "holdout": {
+    "2024-11-02-17-18-32": "SPX-2",
+    "2024-11-03-07-57-34": "SNOW-2",
+    "2024-11-11-16-14-23": "HAUS-1",
+    "2024-11-14-16-04-09": "KÄB-3",
+    "2024-11-15-16-41-14": "LEE-1"
+  },
+  "enrollment_note": "Before any scoring, replaced RIV-1 with SNOW-2 because the RIV-1 mission was absent from the pinned release (HTTP 404). Verified all five required SNOW-2 channel entries. Initial specification SHA-256 f4ce390ff298a8172c65d2e8659a2107816245d487be66d103abe9b55cf213ff.",
+  "timing": "Use the locked GrandTour scheduling replay's 120-slot episodes, five offsets, 11 ms exposure and 90–110 ms gaps at 10 Hz. The ranked models make one decision 5 ms before the earliest start and use past inputs stamped no later than 5 ms before the decision. The locked sequential gyro trigger evaluates each candidate separately using its later timestamp. The same opportunity set and endpoints apply.",
+  "objective": "Fit fixed-regularization ridge to a five-element vector of per-candidate excess above the training-only pooled empirical p95, minus the slot mean of those five excesses. All ranked variants use the same causal early snapshot. Input columns match the previous replay, including past constant-rate magnitude, except no later candidate histories enter. At each slot select the minimum predicted cost feasible under the cadence constraint and reachable final centre. On exact ties use the preferred order 25, 15, 35, 5, 45 ms.",
+  "primary": "Pooled empirical p95 angular spread versus the ranked IMU and command baseline. Also compare against learned gyro and command, the locked sequential constant-rate gyro and periodic capture. Report 5000 paired whole-mission bootstrap draws with the same seed as the prior replay. Separately report joints, estimated contacts, and the full model versus each addition.",
+  "secondary": "Report by-mission p95 and schedule disagreement in all interior slots. Descriptive motion subsets use available latest command at the early cutoff. Turning is abs(yaw rate) > 0.15 rad/s. Translation is abs(yaw rate) <= 0.15 and norm(planar velocity) > 0.20 m/s. Other eligible slots are reported as a third group. No threshold adjustment or multiple-testing interpretation for these subsets.",
+  "scope": "Gyroscope reference is real; candidate windows model the rotation during hypothetical middle-row exposures. This test does not vary a physical camera trigger or evaluate pixels from alternative exposures."
+}

@@ -1,0 +1,677 @@
+{
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "subframes": 24,
+  "lights": [
+    1000
+  ],
+  "scene": {
+    "frame": "world axes XYZ, metres; rotation identity, origin (0,0,0). All objects and surfaces are identical at every time and for every route.",
+    "bounds_min_m": [
+      -4.0,
+      -2.0,
+      0.0
+    ],
+    "bounds_max_m": [
+      5.0,
+      2.0,
+      2.0
+    ],
+    "wall_thickness_m": 0.1,
+    "objects": [
+      {
+        "id": 3,
+        "name": "heading_target",
+        "min_m": [
+          3.0,
+          -0.7,
+          0.25
+        ],
+        "max_m": [
+          3.12,
+          -0.1,
+          1.1
+        ]
+      },
+      {
+        "id": 4,
+        "name": "left_near_rail",
+        "min_m": [
+          -0.75,
+          0.46,
+          0.015
+        ],
+        "max_m": [
+          3.5,
+          0.55,
+          0.4
+        ]
+      },
+      {
+        "id": 5,
+        "name": "right_near_rail",
+        "min_m": [
+          -0.75,
+          -0.55,
+          0.015
+        ],
+        "max_m": [
+          3.5,
+          -0.46,
+          0.4
+        ]
+      }
+    ],
+    "graphics": "Neutral grayscale textures for all unlabelled surfaces; only distant target #3 orange, old target texture and original detector. Textured rails and floor provide the <=1m tracking plane. Original RGBA camera radiometry, warmed robot but cold camera, 24 subframes.",
+    "physics": "Native flat terrain; two rails, far target, four walls and ceiling static colliders. No RGB/depth/ID or simulator state delivered to the existing RGB detector or visual estimator."
+  },
+  "duration_s": 3.24,
+  "frames": 90,
+  "format": "sharpstep-prospective-gs8-preview-mechanism-1",
+  "scope": "Independent prospective flat-scene confirmation of one specific fixed-GS8, frame-36 pre-exposure prediction. Three siblings per route; no latency comparison.",
+  "preview": {
+    "issued_s": 1.14,
+    "onset_s": 1.2,
+    "end_s": 1.8,
+    "yaw_magnitudes_rad_s": {
+      "positive": 0.85,
+      "negative": -0.85,
+      "hold": 0.0
+    },
+    "transport": "Two independent nonblocking kernel pipes (one atomic write per recipient, below PIPE_BUF); actual bytes for authoritative motor scheduler and camera observer. Sensor-only model gets no packet or sign.",
+    "registered_index": 36,
+    "window_start_frame_ids": [
+      30,
+      36
+    ],
+    "window_length": 12,
+    "actual_shutters": {
+      "default_ms": 8,
+      "first_post_onset_turn_ms": 8,
+      "first_post_onset_hold_ms": 8
+    },
+    "light_e8ms": 1000,
+    "causal_sensor_hz_delay": {
+      "imu": [
+        10,
+        20
+      ],
+      "joint": [
+        50,
+        20
+      ],
+      "stance": [
+        100,
+        5
+      ]
+    },
+    "precheck": "Byte-identical native camera pose, IMU, joints, contacts, executed targets and rendered noisy RGB before native execution (timestamps on host need not coincide). No visual control before frame36; requested forward 0.06 m/s and yaw 0 for all branches until onset.",
+    "motion": "Step signal at motor policy input is exactly signed level at each tick in [1.20,1.80) s. Preserve all raw actor writes, measured base gyro and quaternion differential in addition to the input.",
+    "task": "From frame 36 the delivered enhanced target controls lateral speed clip(-(u-250)/276*0.10,-.08,.08) m/s at commanded ticks. Before frame36 camera is a read-only observer. Yaw is solely the actual separately transmitted command. No search, no GT in control.",
+    "applicability": "Primary: one real 8ms exposure at center 36.5/30 on each of the 36 physical histories; no visual restoration gain inferred."
+  },
+  "order": [
+    [
+      "confirm-01",
+      "hold"
+    ],
+    [
+      "confirm-01",
+      "positive"
+    ],
+    [
+      "confirm-01",
+      "negative"
+    ],
+    [
+      "confirm-02",
+      "negative"
+    ],
+    [
+      "confirm-02",
+      "hold"
+    ],
+    [
+      "confirm-02",
+      "positive"
+    ],
+    [
+      "confirm-03",
+      "positive"
+    ],
+    [
+      "confirm-03",
+      "hold"
+    ],
+    [
+      "confirm-03",
+      "negative"
+    ],
+    [
+      "confirm-04",
+      "negative"
+    ],
+    [
+      "confirm-04",
+      "positive"
+    ],
+    [
+      "confirm-04",
+      "hold"
+    ],
+    [
+      "confirm-05",
+      "negative"
+    ],
+    [
+      "confirm-05",
+      "hold"
+    ],
+    [
+      "confirm-05",
+      "positive"
+    ],
+    [
+      "confirm-06",
+      "hold"
+    ],
+    [
+      "confirm-06",
+      "negative"
+    ],
+    [
+      "confirm-06",
+      "positive"
+    ],
+    [
+      "confirm-07",
+      "positive"
+    ],
+    [
+      "confirm-07",
+      "negative"
+    ],
+    [
+      "confirm-07",
+      "hold"
+    ],
+    [
+      "confirm-08",
+      "positive"
+    ],
+    [
+      "confirm-08",
+      "hold"
+    ],
+    [
+      "confirm-08",
+      "negative"
+    ],
+    [
+      "confirm-09",
+      "hold"
+    ],
+    [
+      "confirm-09",
+      "negative"
+    ],
+    [
+      "confirm-09",
+      "positive"
+    ],
+    [
+      "confirm-10",
+      "positive"
+    ],
+    [
+      "confirm-10",
+      "negative"
+    ],
+    [
+      "confirm-10",
+      "hold"
+    ],
+    [
+      "confirm-11",
+      "hold"
+    ],
+    [
+      "confirm-11",
+      "positive"
+    ],
+    [
+      "confirm-11",
+      "negative"
+    ],
+    [
+      "confirm-12",
+      "negative"
+    ],
+    [
+      "confirm-12",
+      "positive"
+    ],
+    [
+      "confirm-12",
+      "hold"
+    ]
+  ],
+  "clips": [
+    {
+      "clip_id": "confirm-01",
+      "seed": 94327136,
+      "scene_seed": 95625493,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-01",
+      "initial_pose": {
+        "x": -0.016132322418730468,
+        "y": -0.02689465346287254,
+        "yaw": -0.038613788862149716
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-02",
+      "seed": 94812984,
+      "scene_seed": 95606333,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-02",
+      "initial_pose": {
+        "x": 0.024492065121698096,
+        "y": 0.019345689872589802,
+        "yaw": 0.04545224702785973
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-03",
+      "seed": 94573800,
+      "scene_seed": 95520585,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-03",
+      "initial_pose": {
+        "x": -0.013394281859250848,
+        "y": -0.022287330967739948,
+        "yaw": 0.018839208364729756
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-04",
+      "seed": 94997420,
+      "scene_seed": 95737646,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-04",
+      "initial_pose": {
+        "x": -0.036257734047050454,
+        "y": 0.023333929939423233,
+        "yaw": -0.06239381700487552
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-05",
+      "seed": 94180918,
+      "scene_seed": 95843335,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-05",
+      "initial_pose": {
+        "x": -0.030371255272344334,
+        "y": 0.015365812062335952,
+        "yaw": -0.0421179871233541
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-06",
+      "seed": 94914399,
+      "scene_seed": 96125638,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-06",
+      "initial_pose": {
+        "x": -0.003209771561356399,
+        "y": 0.005603924947346083,
+        "yaw": 0.07626314872893149
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-07",
+      "seed": 94367298,
+      "scene_seed": 95898790,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-07",
+      "initial_pose": {
+        "x": 0.01558585467181562,
+        "y": 0.021381775350195514,
+        "yaw": 0.024593595640189994
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-08",
+      "seed": 94739478,
+      "scene_seed": 96444086,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-08",
+      "initial_pose": {
+        "x": -0.007789486450811324,
+        "y": -0.00797118295552647,
+        "yaw": -0.057284437543464684
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-09",
+      "seed": 94452261,
+      "scene_seed": 96422842,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-09",
+      "initial_pose": {
+        "x": 0.005656486323065521,
+        "y": -0.015219991746326886,
+        "yaw": -0.0798496421554933
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-10",
+      "seed": 94123631,
+      "scene_seed": 95570042,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-10",
+      "initial_pose": {
+        "x": 0.03882955393341405,
+        "y": 0.003481516647016073,
+        "yaw": 0.050237414846931214
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-11",
+      "seed": 94377747,
+      "scene_seed": 96044990,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-11",
+      "initial_pose": {
+        "x": -0.02670756958589953,
+        "y": -0.02480486191549375,
+        "yaw": 0.0696424923584127
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "confirm-12",
+      "seed": 94558215,
+      "scene_seed": 96441474,
+      "surface": "flat",
+      "split": "prospective-12",
+      "trajectory_group_id": "confirm-12",
+      "initial_pose": {
+        "x": -0.023086786210844947,
+        "y": -0.014422720732733067,
+        "yaw": -0.06268621585672335
+      },
+      "profile": "Straight common forward approach, executed yaw step and post-onset real image-driven lateral correction.",
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        [
+          3.24,
+          0.06,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

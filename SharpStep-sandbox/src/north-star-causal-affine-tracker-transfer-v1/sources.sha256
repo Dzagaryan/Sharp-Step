@@ -1,0 +1,6 @@
+7ed97c00221f88f100cecb3cdb16685cd295368d3a09258ab653b4f1726617e8  ../north-star-shutter-schedule-transfer-v1/render_geometry.py
+a01ed211a77aef563bdc047a69aaefa1b13c6e8af10b9e139207610a6c225785  ../north-star-shutter-schedule-transfer-v1/metrics.py
+15466fe64a02ac133bf3a0590a0c231245f785ceabda31726a848ef7bc9f73cd  ../north-star-common-landmark-optics-dev-v1/score_board.py
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py
+d93c0f28418b40d892e0ccb0d63e8ebd1ec684e51a2d7f63c0ec2e99d60fc2a0  ../north-star-shutter-schedule-transfer-v1/natural/natural-support.json
+384552a94d472fb78ce906561aaca5978f8eebfb2157fd38ccd9e3489a71d6e1  ../north-star-shutter-schedule-transfer-v1/board/board-support.json

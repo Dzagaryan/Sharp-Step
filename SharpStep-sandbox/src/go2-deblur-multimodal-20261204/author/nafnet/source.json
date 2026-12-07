@@ -1,0 +1,12 @@
+{
+  "repository": "megvii-research/NAFNet",
+  "revision": "2b4af71ebe098a92a75910c233a3965a3e93ede4",
+  "files": [
+    "basicsr/models/archs/NAFNet_arch.py",
+    "basicsr/models/archs/arch_util.py",
+    "basicsr/models/archs/local_arch.py",
+    "options/test/GoPro/NAFNet-width64.yml",
+    "LICENSE"
+  ],
+  "drive_id": "1S0PVRbyTakYY9a82kujgZLbMihfNBLfC"
+}

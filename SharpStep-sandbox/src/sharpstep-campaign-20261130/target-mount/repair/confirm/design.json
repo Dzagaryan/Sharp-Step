@@ -1,0 +1,5643 @@
+{
+ "width": 384,
+ "height": 216,
+ "fps": 30,
+ "sample_hz": 200,
+ "control_hz": 50,
+ "warmup_s": 2,
+ "duration_s": 5,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "observer_transport_ms": 0,
+ "train_q75_px192": 1.9910740651307515,
+ "subframes": 48,
+ "light_electrons_per_white_8ms": 1000,
+ "frames": 150,
+ "master_seed": 904150,
+ "clips": [
+  {
+   "clip_id": "mount-fork-01-keep",
+   "family": "mount-fork-01",
+   "seed": 99319401,
+   "scene_seed": 101319401,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.182871,
+    "y": 0.083092,
+    "yaw": -0.033499
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.24,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.59,
+     0.38,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.656
+   },
+   "prefix_yaw_rad_s": 0.656
+  },
+  {
+   "clip_id": "mount-fork-01-zero",
+   "family": "mount-fork-01",
+   "seed": 99319401,
+   "scene_seed": 101319401,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.182871,
+    "y": 0.083092,
+    "yaw": -0.033499
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.24,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.59,
+     0.38,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.656
+  },
+  {
+   "clip_id": "mount-fork-01-reverse",
+   "family": "mount-fork-01",
+   "seed": 99319401,
+   "scene_seed": 101319401,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.182871,
+    "y": 0.083092,
+    "yaw": -0.033499
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.24,
+     0.38,
+     0,
+     0.656
+    ],
+    [
+     2.59,
+     0.38,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.656
+   },
+   "prefix_yaw_rad_s": 0.656
+  },
+  {
+   "clip_id": "mount-fork-02-keep",
+   "family": "mount-fork-02",
+   "seed": 99319402,
+   "scene_seed": 101319402,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.053537,
+    "y": -0.181637,
+    "yaw": -0.10805
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.46,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.81,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.611
+   },
+   "prefix_yaw_rad_s": -0.611
+  },
+  {
+   "clip_id": "mount-fork-02-zero",
+   "family": "mount-fork-02",
+   "seed": 99319402,
+   "scene_seed": 101319402,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.053537,
+    "y": -0.181637,
+    "yaw": -0.10805
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.46,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.81,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.611
+  },
+  {
+   "clip_id": "mount-fork-02-reverse",
+   "family": "mount-fork-02",
+   "seed": 99319402,
+   "scene_seed": 101319402,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.053537,
+    "y": -0.181637,
+    "yaw": -0.10805
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.46,
+     0.369,
+     0,
+     -0.611
+    ],
+    [
+     2.81,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.611
+   },
+   "prefix_yaw_rad_s": -0.611
+  },
+  {
+   "clip_id": "mount-fork-03-keep",
+   "family": "mount-fork-03",
+   "seed": 99319403,
+   "scene_seed": 101319403,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.182286,
+    "y": -0.099423,
+    "yaw": 0.070919
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.3,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.65,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.686
+   },
+   "prefix_yaw_rad_s": 0.686
+  },
+  {
+   "clip_id": "mount-fork-03-zero",
+   "family": "mount-fork-03",
+   "seed": 99319403,
+   "scene_seed": 101319403,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.182286,
+    "y": -0.099423,
+    "yaw": 0.070919
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.3,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.65,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.686
+  },
+  {
+   "clip_id": "mount-fork-03-reverse",
+   "family": "mount-fork-03",
+   "seed": 99319403,
+   "scene_seed": 101319403,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.182286,
+    "y": -0.099423,
+    "yaw": 0.070919
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.3,
+     0.371,
+     0,
+     0.686
+    ],
+    [
+     2.65,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.686
+   },
+   "prefix_yaw_rad_s": 0.686
+  },
+  {
+   "clip_id": "mount-fork-04-keep",
+   "family": "mount-fork-04",
+   "seed": 99319404,
+   "scene_seed": 101319404,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.130765,
+    "y": -0.112885,
+    "yaw": -0.034204
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3584,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.2,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.55,
+     0.448,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.942
+   },
+   "prefix_yaw_rad_s": -0.942
+  },
+  {
+   "clip_id": "mount-fork-04-zero",
+   "family": "mount-fork-04",
+   "seed": 99319404,
+   "scene_seed": 101319404,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.130765,
+    "y": -0.112885,
+    "yaw": -0.034204
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3584,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.2,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.55,
+     0.448,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.942
+  },
+  {
+   "clip_id": "mount-fork-04-reverse",
+   "family": "mount-fork-04",
+   "seed": 99319404,
+   "scene_seed": 101319404,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.130765,
+    "y": -0.112885,
+    "yaw": -0.034204
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3584,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.2,
+     0.448,
+     0,
+     -0.942
+    ],
+    [
+     2.55,
+     0.448,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.942
+   },
+   "prefix_yaw_rad_s": -0.942
+  },
+  {
+   "clip_id": "mount-fork-05-keep",
+   "family": "mount-fork-05",
+   "seed": 99319405,
+   "scene_seed": 101319405,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.042658,
+    "y": -0.107777,
+    "yaw": -0.055265
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3528,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.44,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.79,
+     0.441,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.591
+   },
+   "prefix_yaw_rad_s": 0.591
+  },
+  {
+   "clip_id": "mount-fork-05-zero",
+   "family": "mount-fork-05",
+   "seed": 99319405,
+   "scene_seed": 101319405,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.042658,
+    "y": -0.107777,
+    "yaw": -0.055265
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3528,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.44,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.79,
+     0.441,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.591
+  },
+  {
+   "clip_id": "mount-fork-05-reverse",
+   "family": "mount-fork-05",
+   "seed": 99319405,
+   "scene_seed": 101319405,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.042658,
+    "y": -0.107777,
+    "yaw": -0.055265
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3528,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.44,
+     0.441,
+     0,
+     0.591
+    ],
+    [
+     2.79,
+     0.441,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.591
+   },
+   "prefix_yaw_rad_s": 0.591
+  },
+  {
+   "clip_id": "mount-fork-06-keep",
+   "family": "mount-fork-06",
+   "seed": 99319406,
+   "scene_seed": 101319406,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.190649,
+    "y": 0.031283,
+    "yaw": -0.135356
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3096,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.36,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.71,
+     0.387,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.88
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "mount-fork-06-zero",
+   "family": "mount-fork-06",
+   "seed": 99319406,
+   "scene_seed": 101319406,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.190649,
+    "y": 0.031283,
+    "yaw": -0.135356
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3096,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.36,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.71,
+     0.387,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "mount-fork-06-reverse",
+   "family": "mount-fork-06",
+   "seed": 99319406,
+   "scene_seed": 101319406,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.190649,
+    "y": 0.031283,
+    "yaw": -0.135356
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3096,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.36,
+     0.387,
+     0,
+     -0.88
+    ],
+    [
+     2.71,
+     0.387,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.88
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "mount-fork-07-keep",
+   "family": "mount-fork-07",
+   "seed": 99319407,
+   "scene_seed": 101319407,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.172188,
+    "y": 0.009685,
+    "yaw": -0.152143
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.26,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.61,
+     0.36,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.718
+   },
+   "prefix_yaw_rad_s": 0.718
+  },
+  {
+   "clip_id": "mount-fork-07-zero",
+   "family": "mount-fork-07",
+   "seed": 99319407,
+   "scene_seed": 101319407,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.172188,
+    "y": 0.009685,
+    "yaw": -0.152143
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.26,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.61,
+     0.36,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.718
+  },
+  {
+   "clip_id": "mount-fork-07-reverse",
+   "family": "mount-fork-07",
+   "seed": 99319407,
+   "scene_seed": 101319407,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.172188,
+    "y": 0.009685,
+    "yaw": -0.152143
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.26,
+     0.36,
+     0,
+     0.718
+    ],
+    [
+     2.61,
+     0.36,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.718
+   },
+   "prefix_yaw_rad_s": 0.718
+  },
+  {
+   "clip_id": "mount-fork-08-keep",
+   "family": "mount-fork-08",
+   "seed": 99319408,
+   "scene_seed": 101319408,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108301,
+    "y": -0.022852,
+    "yaw": -0.127794
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2776,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.4,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.75,
+     0.347,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.726
+   },
+   "prefix_yaw_rad_s": -0.726
+  },
+  {
+   "clip_id": "mount-fork-08-zero",
+   "family": "mount-fork-08",
+   "seed": 99319408,
+   "scene_seed": 101319408,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108301,
+    "y": -0.022852,
+    "yaw": -0.127794
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2776,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.4,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.75,
+     0.347,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.726
+  },
+  {
+   "clip_id": "mount-fork-08-reverse",
+   "family": "mount-fork-08",
+   "seed": 99319408,
+   "scene_seed": 101319408,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108301,
+    "y": -0.022852,
+    "yaw": -0.127794
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2776,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.4,
+     0.347,
+     0,
+     -0.726
+    ],
+    [
+     2.75,
+     0.347,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.726
+   },
+   "prefix_yaw_rad_s": -0.726
+  },
+  {
+   "clip_id": "mount-fork-09-keep",
+   "family": "mount-fork-09",
+   "seed": 99319409,
+   "scene_seed": 101319409,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.079102,
+    "y": -0.05933,
+    "yaw": 0.091772
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.312,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.34,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.69,
+     0.39,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.951
+   },
+   "prefix_yaw_rad_s": 0.951
+  },
+  {
+   "clip_id": "mount-fork-09-zero",
+   "family": "mount-fork-09",
+   "seed": 99319409,
+   "scene_seed": 101319409,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.079102,
+    "y": -0.05933,
+    "yaw": 0.091772
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.312,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.34,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.69,
+     0.39,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.951
+  },
+  {
+   "clip_id": "mount-fork-09-reverse",
+   "family": "mount-fork-09",
+   "seed": 99319409,
+   "scene_seed": 101319409,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.079102,
+    "y": -0.05933,
+    "yaw": 0.091772
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.312,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.34,
+     0.39,
+     0,
+     0.951
+    ],
+    [
+     2.69,
+     0.39,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.951
+   },
+   "prefix_yaw_rad_s": 0.951
+  },
+  {
+   "clip_id": "mount-fork-10-keep",
+   "family": "mount-fork-10",
+   "seed": 99319410,
+   "scene_seed": 101319410,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.116452,
+    "y": 0.054935,
+    "yaw": 0.027862
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.34,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.69,
+     0.37,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.676
+   },
+   "prefix_yaw_rad_s": -0.676
+  },
+  {
+   "clip_id": "mount-fork-10-zero",
+   "family": "mount-fork-10",
+   "seed": 99319410,
+   "scene_seed": 101319410,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.116452,
+    "y": 0.054935,
+    "yaw": 0.027862
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.34,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.69,
+     0.37,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.676
+  },
+  {
+   "clip_id": "mount-fork-10-reverse",
+   "family": "mount-fork-10",
+   "seed": 99319410,
+   "scene_seed": 101319410,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.116452,
+    "y": 0.054935,
+    "yaw": 0.027862
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.34,
+     0.37,
+     0,
+     -0.676
+    ],
+    [
+     2.69,
+     0.37,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.676
+   },
+   "prefix_yaw_rad_s": -0.676
+  },
+  {
+   "clip_id": "mount-fork-11-keep",
+   "family": "mount-fork-11",
+   "seed": 99319411,
+   "scene_seed": 101319411,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.246708,
+    "y": -0.048232,
+    "yaw": -0.127957
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.26,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.61,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.719
+   },
+   "prefix_yaw_rad_s": 0.719
+  },
+  {
+   "clip_id": "mount-fork-11-zero",
+   "family": "mount-fork-11",
+   "seed": 99319411,
+   "scene_seed": 101319411,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.246708,
+    "y": -0.048232,
+    "yaw": -0.127957
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.26,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.61,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.719
+  },
+  {
+   "clip_id": "mount-fork-11-reverse",
+   "family": "mount-fork-11",
+   "seed": 99319411,
+   "scene_seed": 101319411,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.246708,
+    "y": -0.048232,
+    "yaw": -0.127957
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.26,
+     0.445,
+     0,
+     0.719
+    ],
+    [
+     2.61,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.719
+   },
+   "prefix_yaw_rad_s": 0.719
+  },
+  {
+   "clip_id": "mount-fork-12-keep",
+   "family": "mount-fork-12",
+   "seed": 99319412,
+   "scene_seed": 101319412,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.140425,
+    "y": -0.01674,
+    "yaw": -0.089126
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2992,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.4,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.75,
+     0.374,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.863
+   },
+   "prefix_yaw_rad_s": -0.863
+  },
+  {
+   "clip_id": "mount-fork-12-zero",
+   "family": "mount-fork-12",
+   "seed": 99319412,
+   "scene_seed": 101319412,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.140425,
+    "y": -0.01674,
+    "yaw": -0.089126
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2992,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.4,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.75,
+     0.374,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.863
+  },
+  {
+   "clip_id": "mount-fork-12-reverse",
+   "family": "mount-fork-12",
+   "seed": 99319412,
+   "scene_seed": 101319412,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.140425,
+    "y": -0.01674,
+    "yaw": -0.089126
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2992,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.4,
+     0.374,
+     0,
+     -0.863
+    ],
+    [
+     2.75,
+     0.374,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.863
+   },
+   "prefix_yaw_rad_s": -0.863
+  },
+  {
+   "clip_id": "mount-fork-13-keep",
+   "family": "mount-fork-13",
+   "seed": 99319413,
+   "scene_seed": 101319413,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.150729,
+    "y": -0.062075,
+    "yaw": -0.1791
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.3,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.65,
+     0.418,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.841
+   },
+   "prefix_yaw_rad_s": 0.841
+  },
+  {
+   "clip_id": "mount-fork-13-zero",
+   "family": "mount-fork-13",
+   "seed": 99319413,
+   "scene_seed": 101319413,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.150729,
+    "y": -0.062075,
+    "yaw": -0.1791
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.3,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.65,
+     0.418,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.841
+  },
+  {
+   "clip_id": "mount-fork-13-reverse",
+   "family": "mount-fork-13",
+   "seed": 99319413,
+   "scene_seed": 101319413,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.150729,
+    "y": -0.062075,
+    "yaw": -0.1791
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.3,
+     0.418,
+     0,
+     0.841
+    ],
+    [
+     2.65,
+     0.418,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.841
+   },
+   "prefix_yaw_rad_s": 0.841
+  },
+  {
+   "clip_id": "mount-fork-14-keep",
+   "family": "mount-fork-14",
+   "seed": 99319414,
+   "scene_seed": 101319414,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127346,
+    "y": 0.108978,
+    "yaw": 0.111405
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.24,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.59,
+     0.425,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.803
+   },
+   "prefix_yaw_rad_s": -0.803
+  },
+  {
+   "clip_id": "mount-fork-14-zero",
+   "family": "mount-fork-14",
+   "seed": 99319414,
+   "scene_seed": 101319414,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127346,
+    "y": 0.108978,
+    "yaw": 0.111405
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.24,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.59,
+     0.425,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.803
+  },
+  {
+   "clip_id": "mount-fork-14-reverse",
+   "family": "mount-fork-14",
+   "seed": 99319414,
+   "scene_seed": 101319414,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127346,
+    "y": 0.108978,
+    "yaw": 0.111405
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.24,
+     0.425,
+     0,
+     -0.803
+    ],
+    [
+     2.59,
+     0.425,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.803
+   },
+   "prefix_yaw_rad_s": -0.803
+  },
+  {
+   "clip_id": "mount-fork-15-keep",
+   "family": "mount-fork-15",
+   "seed": 99319415,
+   "scene_seed": 101319415,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.125517,
+    "y": -0.133128,
+    "yaw": 0.063428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2896,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.46,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.81,
+     0.362,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.742
+   },
+   "prefix_yaw_rad_s": 0.742
+  },
+  {
+   "clip_id": "mount-fork-15-zero",
+   "family": "mount-fork-15",
+   "seed": 99319415,
+   "scene_seed": 101319415,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.125517,
+    "y": -0.133128,
+    "yaw": 0.063428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2896,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.46,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.81,
+     0.362,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.742
+  },
+  {
+   "clip_id": "mount-fork-15-reverse",
+   "family": "mount-fork-15",
+   "seed": 99319415,
+   "scene_seed": 101319415,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.125517,
+    "y": -0.133128,
+    "yaw": 0.063428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2896,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.46,
+     0.362,
+     0,
+     0.742
+    ],
+    [
+     2.81,
+     0.362,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.742
+   },
+   "prefix_yaw_rad_s": 0.742
+  },
+  {
+   "clip_id": "mount-fork-16-keep",
+   "family": "mount-fork-16",
+   "seed": 99319416,
+   "scene_seed": 101319416,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.001047,
+    "y": -0.09929,
+    "yaw": -0.116458
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.36,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.71,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.69
+   },
+   "prefix_yaw_rad_s": -0.69
+  },
+  {
+   "clip_id": "mount-fork-16-zero",
+   "family": "mount-fork-16",
+   "seed": 99319416,
+   "scene_seed": 101319416,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.001047,
+    "y": -0.09929,
+    "yaw": -0.116458
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.36,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.71,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.69
+  },
+  {
+   "clip_id": "mount-fork-16-reverse",
+   "family": "mount-fork-16",
+   "seed": 99319416,
+   "scene_seed": 101319416,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.001047,
+    "y": -0.09929,
+    "yaw": -0.116458
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.36,
+     0.435,
+     0,
+     -0.69
+    ],
+    [
+     2.71,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.69
+   },
+   "prefix_yaw_rad_s": -0.69
+  },
+  {
+   "clip_id": "mount-fork-17-keep",
+   "family": "mount-fork-17",
+   "seed": 99319417,
+   "scene_seed": 101319417,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.154561,
+    "y": -0.180663,
+    "yaw": 0.093831
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.2,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.55,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.674
+   },
+   "prefix_yaw_rad_s": 0.674
+  },
+  {
+   "clip_id": "mount-fork-17-zero",
+   "family": "mount-fork-17",
+   "seed": 99319417,
+   "scene_seed": 101319417,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.154561,
+    "y": -0.180663,
+    "yaw": 0.093831
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.2,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.55,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.674
+  },
+  {
+   "clip_id": "mount-fork-17-reverse",
+   "family": "mount-fork-17",
+   "seed": 99319417,
+   "scene_seed": 101319417,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.154561,
+    "y": -0.180663,
+    "yaw": 0.093831
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2952,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.2,
+     0.369,
+     0,
+     0.674
+    ],
+    [
+     2.55,
+     0.369,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.674
+   },
+   "prefix_yaw_rad_s": 0.674
+  },
+  {
+   "clip_id": "mount-fork-18-keep",
+   "family": "mount-fork-18",
+   "seed": 99319418,
+   "scene_seed": 101319418,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.152696,
+    "y": -0.114617,
+    "yaw": -0.067468
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.44,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.79,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.96
+   },
+   "prefix_yaw_rad_s": -0.96
+  },
+  {
+   "clip_id": "mount-fork-18-zero",
+   "family": "mount-fork-18",
+   "seed": 99319418,
+   "scene_seed": 101319418,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.152696,
+    "y": -0.114617,
+    "yaw": -0.067468
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.44,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.79,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.96
+  },
+  {
+   "clip_id": "mount-fork-18-reverse",
+   "family": "mount-fork-18",
+   "seed": 99319418,
+   "scene_seed": 101319418,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.152696,
+    "y": -0.114617,
+    "yaw": -0.067468
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.44,
+     0.352,
+     0,
+     -0.96
+    ],
+    [
+     2.79,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.96
+   },
+   "prefix_yaw_rad_s": -0.96
+  },
+  {
+   "clip_id": "mount-fork-19-keep",
+   "family": "mount-fork-19",
+   "seed": 99319419,
+   "scene_seed": 101319419,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.033159,
+    "y": 0.157614,
+    "yaw": -0.072967
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2976,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.24,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.59,
+     0.372,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.801
+   },
+   "prefix_yaw_rad_s": 0.801
+  },
+  {
+   "clip_id": "mount-fork-19-zero",
+   "family": "mount-fork-19",
+   "seed": 99319419,
+   "scene_seed": 101319419,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.033159,
+    "y": 0.157614,
+    "yaw": -0.072967
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2976,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.24,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.59,
+     0.372,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.801
+  },
+  {
+   "clip_id": "mount-fork-19-reverse",
+   "family": "mount-fork-19",
+   "seed": 99319419,
+   "scene_seed": 101319419,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.033159,
+    "y": 0.157614,
+    "yaw": -0.072967
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2976,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.24,
+     0.372,
+     0,
+     0.801
+    ],
+    [
+     2.59,
+     0.372,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.801
+   },
+   "prefix_yaw_rad_s": 0.801
+  },
+  {
+   "clip_id": "mount-fork-20-keep",
+   "family": "mount-fork-20",
+   "seed": 99319420,
+   "scene_seed": 101319420,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032484,
+    "y": -0.025717,
+    "yaw": -0.080618
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3136,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.46,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.81,
+     0.392,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.723
+   },
+   "prefix_yaw_rad_s": -0.723
+  },
+  {
+   "clip_id": "mount-fork-20-zero",
+   "family": "mount-fork-20",
+   "seed": 99319420,
+   "scene_seed": 101319420,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032484,
+    "y": -0.025717,
+    "yaw": -0.080618
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3136,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.46,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.81,
+     0.392,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.723
+  },
+  {
+   "clip_id": "mount-fork-20-reverse",
+   "family": "mount-fork-20",
+   "seed": 99319420,
+   "scene_seed": 101319420,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032484,
+    "y": -0.025717,
+    "yaw": -0.080618
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3136,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.46,
+     0.392,
+     0,
+     -0.723
+    ],
+    [
+     2.81,
+     0.392,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.723
+   },
+   "prefix_yaw_rad_s": -0.723
+  },
+  {
+   "clip_id": "mount-fork-21-keep",
+   "family": "mount-fork-21",
+   "seed": 99319421,
+   "scene_seed": 101319421,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.022172,
+    "y": -0.029768,
+    "yaw": -0.150116
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.3,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.65,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.601
+   },
+   "prefix_yaw_rad_s": 0.601
+  },
+  {
+   "clip_id": "mount-fork-21-zero",
+   "family": "mount-fork-21",
+   "seed": 99319421,
+   "scene_seed": 101319421,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.022172,
+    "y": -0.029768,
+    "yaw": -0.150116
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.3,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.65,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.601
+  },
+  {
+   "clip_id": "mount-fork-21-reverse",
+   "family": "mount-fork-21",
+   "seed": 99319421,
+   "scene_seed": 101319421,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.022172,
+    "y": -0.029768,
+    "yaw": -0.150116
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.356,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.3,
+     0.445,
+     0,
+     0.601
+    ],
+    [
+     2.65,
+     0.445,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.601
+   },
+   "prefix_yaw_rad_s": 0.601
+  },
+  {
+   "clip_id": "mount-fork-22-keep",
+   "family": "mount-fork-22",
+   "seed": 99319422,
+   "scene_seed": 101319422,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.185327,
+    "y": -0.107466,
+    "yaw": -0.198898
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3192,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.2,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.55,
+     0.399,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.577
+   },
+   "prefix_yaw_rad_s": -0.577
+  },
+  {
+   "clip_id": "mount-fork-22-zero",
+   "family": "mount-fork-22",
+   "seed": 99319422,
+   "scene_seed": 101319422,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.185327,
+    "y": -0.107466,
+    "yaw": -0.198898
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3192,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.2,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.55,
+     0.399,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.577
+  },
+  {
+   "clip_id": "mount-fork-22-reverse",
+   "family": "mount-fork-22",
+   "seed": 99319422,
+   "scene_seed": 101319422,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.185327,
+    "y": -0.107466,
+    "yaw": -0.198898
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3192,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.2,
+     0.399,
+     0,
+     -0.577
+    ],
+    [
+     2.55,
+     0.399,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.577
+   },
+   "prefix_yaw_rad_s": -0.577
+  },
+  {
+   "clip_id": "mount-fork-23-keep",
+   "family": "mount-fork-23",
+   "seed": 99319423,
+   "scene_seed": 101319423,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108475,
+    "y": 0.178548,
+    "yaw": 0.137423
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.44,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.79,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.714
+   },
+   "prefix_yaw_rad_s": 0.714
+  },
+  {
+   "clip_id": "mount-fork-23-zero",
+   "family": "mount-fork-23",
+   "seed": 99319423,
+   "scene_seed": 101319423,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108475,
+    "y": 0.178548,
+    "yaw": 0.137423
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.44,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.79,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.714
+  },
+  {
+   "clip_id": "mount-fork-23-reverse",
+   "family": "mount-fork-23",
+   "seed": 99319423,
+   "scene_seed": 101319423,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.108475,
+    "y": 0.178548,
+    "yaw": 0.137423
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.44,
+     0.43,
+     0,
+     0.714
+    ],
+    [
+     2.79,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.714
+   },
+   "prefix_yaw_rad_s": 0.714
+  },
+  {
+   "clip_id": "mount-fork-24-keep",
+   "family": "mount-fork-24",
+   "seed": 99319424,
+   "scene_seed": 101319424,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.048256,
+    "y": -0.031777,
+    "yaw": -0.064201
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.36,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.71,
+     0.367,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.851
+   },
+   "prefix_yaw_rad_s": -0.851
+  },
+  {
+   "clip_id": "mount-fork-24-zero",
+   "family": "mount-fork-24",
+   "seed": 99319424,
+   "scene_seed": 101319424,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.048256,
+    "y": -0.031777,
+    "yaw": -0.064201
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.36,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.71,
+     0.367,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.851
+  },
+  {
+   "clip_id": "mount-fork-24-reverse",
+   "family": "mount-fork-24",
+   "seed": 99319424,
+   "scene_seed": 101319424,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "fresh-target-mount",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.048256,
+    "y": -0.031777,
+    "yaw": -0.064201
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2936,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.36,
+     0.367,
+     0,
+     -0.851
+    ],
+    [
+     2.71,
+     0.367,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.851
+   },
+   "prefix_yaw_rad_s": -0.851
+  }
+ ],
+ "families": [
+  {
+   "family": "mount-fork-01",
+   "surface": "flat",
+   "seed": 99319401,
+   "example": "visual-fork-01"
+  },
+  {
+   "family": "mount-fork-02",
+   "surface": "uneven",
+   "seed": 99319402,
+   "example": "visual-fork-03"
+  },
+  {
+   "family": "mount-fork-03",
+   "surface": "wave",
+   "seed": 99319403,
+   "example": "visual-fork-02"
+  },
+  {
+   "family": "mount-fork-04",
+   "surface": "flat",
+   "seed": 99319404,
+   "example": "visual-fork-04"
+  },
+  {
+   "family": "mount-fork-05",
+   "surface": "uneven",
+   "seed": 99319405,
+   "example": "visual-fork-06"
+  },
+  {
+   "family": "mount-fork-06",
+   "surface": "wave",
+   "seed": 99319406,
+   "example": "visual-fork-05"
+  },
+  {
+   "family": "mount-fork-07",
+   "surface": "flat",
+   "seed": 99319407,
+   "example": "visual-fork-07"
+  },
+  {
+   "family": "mount-fork-08",
+   "surface": "uneven",
+   "seed": 99319408,
+   "example": "visual-fork-09"
+  },
+  {
+   "family": "mount-fork-09",
+   "surface": "wave",
+   "seed": 99319409,
+   "example": "visual-fork-08"
+  },
+  {
+   "family": "mount-fork-10",
+   "surface": "flat",
+   "seed": 99319410,
+   "example": "visual-fork-10"
+  },
+  {
+   "family": "mount-fork-11",
+   "surface": "uneven",
+   "seed": 99319411,
+   "example": "visual-fork-12"
+  },
+  {
+   "family": "mount-fork-12",
+   "surface": "wave",
+   "seed": 99319412,
+   "example": "visual-fork-11"
+  },
+  {
+   "family": "mount-fork-13",
+   "surface": "flat",
+   "seed": 99319413,
+   "example": "visual-fork-13"
+  },
+  {
+   "family": "mount-fork-14",
+   "surface": "uneven",
+   "seed": 99319414,
+   "example": "visual-fork-15"
+  },
+  {
+   "family": "mount-fork-15",
+   "surface": "wave",
+   "seed": 99319415,
+   "example": "visual-fork-14"
+  },
+  {
+   "family": "mount-fork-16",
+   "surface": "flat",
+   "seed": 99319416,
+   "example": "visual-fork-16"
+  },
+  {
+   "family": "mount-fork-17",
+   "surface": "uneven",
+   "seed": 99319417,
+   "example": "visual-fork-18"
+  },
+  {
+   "family": "mount-fork-18",
+   "surface": "wave",
+   "seed": 99319418,
+   "example": "visual-fork-17"
+  },
+  {
+   "family": "mount-fork-19",
+   "surface": "flat",
+   "seed": 99319419,
+   "example": "visual-fork-19"
+  },
+  {
+   "family": "mount-fork-20",
+   "surface": "uneven",
+   "seed": 99319420,
+   "example": "visual-fork-21"
+  },
+  {
+   "family": "mount-fork-21",
+   "surface": "wave",
+   "seed": 99319421,
+   "example": "visual-fork-20"
+  },
+  {
+   "family": "mount-fork-22",
+   "surface": "flat",
+   "seed": 99319422,
+   "example": "visual-fork-22"
+  },
+  {
+   "family": "mount-fork-23",
+   "surface": "uneven",
+   "seed": 99319423,
+   "example": "visual-fork-24"
+  },
+  {
+   "family": "mount-fork-24",
+   "surface": "wave",
+   "seed": 99319424,
+   "example": "visual-fork-23"
+  }
+ ],
+ "order": [
+  "mount-fork-24-reverse",
+  "mount-fork-07-reverse",
+  "mount-fork-12-zero",
+  "mount-fork-21-zero",
+  "mount-fork-23-reverse",
+  "mount-fork-13-zero",
+  "mount-fork-19-reverse",
+  "mount-fork-15-keep",
+  "mount-fork-22-reverse",
+  "mount-fork-02-reverse",
+  "mount-fork-08-keep",
+  "mount-fork-09-reverse",
+  "mount-fork-22-keep",
+  "mount-fork-03-zero",
+  "mount-fork-16-keep",
+  "mount-fork-14-zero",
+  "mount-fork-12-keep",
+  "mount-fork-13-keep",
+  "mount-fork-07-keep",
+  "mount-fork-06-keep",
+  "mount-fork-16-zero",
+  "mount-fork-03-reverse",
+  "mount-fork-05-zero",
+  "mount-fork-23-zero",
+  "mount-fork-19-keep",
+  "mount-fork-04-zero",
+  "mount-fork-19-zero",
+  "mount-fork-18-keep",
+  "mount-fork-11-reverse",
+  "mount-fork-04-reverse",
+  "mount-fork-01-keep",
+  "mount-fork-09-keep",
+  "mount-fork-04-keep",
+  "mount-fork-13-reverse",
+  "mount-fork-03-keep",
+  "mount-fork-01-reverse",
+  "mount-fork-05-reverse",
+  "mount-fork-08-reverse",
+  "mount-fork-06-zero",
+  "mount-fork-20-reverse",
+  "mount-fork-09-zero",
+  "mount-fork-23-keep",
+  "mount-fork-22-zero",
+  "mount-fork-17-keep",
+  "mount-fork-21-reverse",
+  "mount-fork-11-zero",
+  "mount-fork-20-keep",
+  "mount-fork-16-reverse",
+  "mount-fork-06-reverse",
+  "mount-fork-07-zero",
+  "mount-fork-15-zero",
+  "mount-fork-18-zero",
+  "mount-fork-17-zero",
+  "mount-fork-02-keep",
+  "mount-fork-15-reverse",
+  "mount-fork-11-keep",
+  "mount-fork-12-reverse",
+  "mount-fork-24-keep",
+  "mount-fork-24-zero",
+  "mount-fork-10-reverse",
+  "mount-fork-18-reverse",
+  "mount-fork-14-keep",
+  "mount-fork-08-zero",
+  "mount-fork-02-zero",
+  "mount-fork-17-reverse",
+  "mount-fork-05-keep",
+  "mount-fork-20-zero",
+  "mount-fork-21-keep",
+  "mount-fork-10-zero",
+  "mount-fork-14-reverse",
+  "mount-fork-01-zero",
+  "mount-fork-10-keep"
+ ],
+ "repeat": "mount-fork-01-keep"
+}

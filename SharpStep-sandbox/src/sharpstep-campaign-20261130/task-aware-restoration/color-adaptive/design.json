@@ -1,0 +1,22 @@
+{
+ "hdr": {
+  "dikhololo_night_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/dikhololo_night_1k.hdr",
+  "empty_warehouse_01_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/empty_warehouse_01_1k.hdr",
+  "forest_slope_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/forest_slope_1k.hdr",
+  "kiara_1_dawn_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/kiara_1_dawn_1k.hdr",
+  "lebombo_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/lebombo_1k.hdr",
+  "potsdamer_platz_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/potsdamer_platz_1k.hdr",
+  "rooitou_park_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/rooitou_park_1k.hdr",
+  "st_fagans_interior_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/st_fagans_interior_1k.hdr",
+  "studio_small_03_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/studio_small_03_1k.hdr",
+  "venice_sunset_1k": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/viser/client/public/hdri/venice_sunset_1k.hdr"
+ },
+ "photographs": {
+  "Clouds_by_Tibor_Mokanszki": "/usr/share/backgrounds/Clouds_by_Tibor_Mokanszki.jpg",
+  "Monument_valley_by_orbitelambda": "/usr/share/backgrounds/Monument_valley_by_orbitelambda.jpg",
+  "Province_of_the_south_of_france_by_orbitelambda": "/usr/share/backgrounds/Province_of_the_south_of_france_by_orbitelambda.jpg",
+  "china": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/sklearn/datasets/images/china.jpg",
+  "flower": "/home/robotics/dojo-robodojo/miniconda3/envs/robodojo/lib/python3.11/site-packages/sklearn/datasets/images/flower.jpg"
+ },
+ "date": "2026-11-30T17:15:34.727503+00:00"
+}

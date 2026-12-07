@@ -1,0 +1,16 @@
+e3098c539abdb0a35362d4b38e36d276948307eb7750db9336da1f8c9220d9d0  ../four-stage-rates-optics-v1/acquisitions/51.npz
+45078143864b5447ab50f3731af2cc2cbe1cda9afd424bff0ae647bb15348970  ../four-stage-rates-optics-v1/acquisitions/52.npz
+e601449b912538723451ced7ff405d4e2355b434a0ad5bdad166c1cde67fd227  ../four-stage-rates-optics-v1/acquisitions/53.npz
+9d1d2bd81480bbe848bfbb994d1fce0b8e1b82ddf39e76a0d37284f289db760a  ../four-stage-rates-optics-v1/acquisitions/54.npz
+7df1bd960206ea168bd1e93da77b4c11d7dbf84933ebc429160804494cea69b9  ../four-stage-rates-optics-v1/acquisitions/55.npz
+b9f9dc2910adc35d3858546f1b7146c5ed5358fa8397711da14d7b2001b5c5af  ../four-stage-rates-optics-v1/acquisitions/56.npz
+a0e1ba7ed7da578919f083e57165db7db64c3c7a468468313bcd2247aee5c233  ../four-stage-rates-optics-v1/acquisitions/57.npz
+14103c8870cb1360fa839e48d88241238c8f7bac39b55019e19e43eab00b16d0  ../four-stage-rates-optics-v1/acquisitions/58.npz
+d048ba357f86152a72a91e1df6db26bade6362f9483fb71e5832282eceaa87e2  ../four-stage-rates-optics-v1/acquisitions/59.npz
+82814c3f460ef19c1872b4580bc2e75adc56a9943a034e6fd8b3106db7a3dde7  ../four-stage-rates-optics-v1/acquisitions/60.npz
+5b20b65285e4c1edc1a5e8b285c989ca347e989fef3d81d8d78c31a7dd46cdcd  ../four-stage-rates-optics-v1/run.py
+b2844d99d1a6b30bdef716075639315d4aa5721c687bca25d9336742aa67fce5  ../four-stage-rates-optics-v1/pipeline.py
+7e1409885fcef1f0efca5e5910194b2b99a2568586d1d4d34596953ca4fcc1c0  ../four-stage-rates-optics-v1/summary.py
+2b06a397a008a79b9b6d6fcd55bf44dec492dccfd3eaffa933c2b85967e8d364  ../four-stage-short-control-v1/results.json
+2383e85172e645ee495c410b4c87232d56b76ceb9f0be543bb11b7b4e78f6c96  ../four-stage-sensor-streams-v1/streams.py
+ffbc5c848fcb48c2bf4f09142c664f1a6e2b6e7a3ea9aa88d28ffcc147e70a73  ../four-stage-sensor-streams-v1/weights.npz

@@ -1,0 +1,504 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "subframes": 24,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "assigned_frames": 60,
+  "rng_seeds": {
+    "physics": 76099031,
+    "world": 79301518,
+    "order": 50178007
+  },
+  "new_experiment": "one 0.8x rectilinear focal length, same angular reference and frozen feedback",
+  "original_fx_px": 276.0,
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "old_reference_u": 250.0,
+  "angular_reference_tangent": 0.21195652173913043,
+  "wide_reference_u": 238.3,
+  "original_hfov_deg": 69.64897831391359,
+  "wide_hfov_deg": 82.01817380314044,
+  "qual_area_px": 25,
+  "qual_error_px": 20.0,
+  "same_angle_error_wide_px": 16.0,
+  "n_primary": 60,
+  "source_motion": "north-star-moving-target-deadline-dev-v1",
+  "fov_decision": "fixed round 0.8x optical zoom; no grid search",
+  "primary_frames": 60,
+  "optics_phase_s": 0,
+  "pixel_metric_focal": 276.0,
+  "measurement_tolerance_pxwide": 16,
+  "history_source": "own applied 12D; prior published body yaw and 12 targets",
+  "engineering": [
+    "each p95 tick debt <=10ms",
+    "terminal debt<=20ms",
+    "RTF>=0.98",
+    "FPS>=29.4",
+    "center period p95<=45ms",
+    "72 full camera RGB delivered/retired, explicitly count displaced and missing; primary must have >=95% motor receipts"
+  ],
+  "angular_epe_factor": 0.625,
+  "conditions": "fixed 1000 electrons at 8 ms, original continuously orange target, zero phase",
+  "clips": [
+    {
+      "clip_id": "transfer-01",
+      "probe": -1,
+      "seed": 112850513,
+      "scene_seed": 418608051,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0662023827617298,
+        "y": -0.020096926846008514,
+        "yaw": 0.011864071486559533
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.13682696274070427,
+        -0.4250780142581567,
+        0.10714754099360024,
+        0.16151274401807625
+      ],
+      "world_seed": 517259498,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-01",
+      "repeat": false
+    },
+    {
+      "clip_id": "transfer-02",
+      "probe": -1,
+      "seed": 565455920,
+      "scene_seed": 237756292,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10584671535367038,
+        "y": -0.005355622515525665,
+        "yaw": -0.0096275676533784
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.15502464529082727,
+        -0.3331486082423779,
+        0.28930382591907944,
+        -0.13190215297314423
+      ],
+      "world_seed": 641075606,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-02",
+      "repeat": false
+    },
+    {
+      "clip_id": "transfer-03",
+      "probe": -1,
+      "seed": 221282838,
+      "scene_seed": 757118802,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.056013422714816685,
+        "y": 0.00548421834805627,
+        "yaw": 0.002522532987413246
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.3265857349791008,
+        0.1757792657720072,
+        -0.18763036286316026,
+        0.3213907118302316
+      ],
+      "world_seed": 409571428,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-03",
+      "repeat": false
+    },
+    {
+      "clip_id": "transfer-04",
+      "probe": -1,
+      "seed": 654528882,
+      "scene_seed": 588079844,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.09492001838752814,
+        "y": -0.015330561559777214,
+        "yaw": 0.0030438671196912695
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.13374781397405294,
+        0.3093758455403872,
+        -0.3047732845789378,
+        -0.4666749830891671
+      ],
+      "world_seed": 539169536,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-04",
+      "repeat": false
+    },
+    {
+      "clip_id": "transfer-05",
+      "probe": -1,
+      "seed": 792459937,
+      "scene_seed": 686819367,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.07410367150273049,
+        "y": -0.002528595635725016,
+        "yaw": 0.018527678011406805
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.0048061279100266585,
+        -0.15021397838026312,
+        -0.3112189935041923,
+        0.2571923906640502
+      ],
+      "world_seed": 693948512,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-05",
+      "repeat": false
+    },
+    {
+      "clip_id": "transfer-06",
+      "probe": -1,
+      "seed": 521472952,
+      "scene_seed": 781923833,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.0730533353748058,
+        "y": 0.011781814538571786,
+        "yaw": 0.021699447913876867
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1712752683950195,
+        -0.3017323009117583,
+        0.21745615916050476,
+        -0.2730154430782654
+      ],
+      "world_seed": 253421086,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "transfer-06",
+      "repeat": false
+    }
+  ],
+  "arms": [
+    "ready-old_lk",
+    "ready-old_affine",
+    "ready-new_lk",
+    "ready-new_affine"
+  ],
+  "assignments": [
+    [
+      "transfer-01",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-01",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-05",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-01",
+      "ready-new_lk"
+    ],
+    [
+      "transfer-04",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-02",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-03",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-05",
+      "ready-new_lk"
+    ],
+    [
+      "transfer-05",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-06",
+      "ready-new_lk"
+    ],
+    [
+      "transfer-03",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-06",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-05",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-04",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-01",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-06",
+      "ready-new_affine"
+    ],
+    [
+      "transfer-03",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-02",
+      "ready-old_affine"
+    ],
+    [
+      "transfer-02",
+      "ready-new_lk"
+    ],
+    [
+      "transfer-02",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-03",
+      "ready-new_lk"
+    ],
+    [
+      "transfer-04",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-06",
+      "ready-old_lk"
+    ],
+    [
+      "transfer-04",
+      "ready-new_lk"
+    ]
+  ],
+  "order_seed": 2681136102,
+  "state_seed": 2681136101,
+  "bootstrap_seed": 2681136103,
+  "cone_deg": 8.0
+}

@@ -1,0 +1,12 @@
+2b79e84c3c414ef696b7325e66b8a34b92ca5d4b97d93ea99a2480101f778e71  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-01/native-events.npz
+3bda98f1db043045f73e690e9b09b3be5cee517b673abcca6cd1d2d10f0c9c54  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-02/native-events.npz
+cfdff3e38d9c3b3cdd815a3a2920f05c1758524f124583b8777c8e5a5dfec8bf  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-03/native-events.npz
+289215ffe8297a7d2e03dbeca3f7932070fb98a70a846e37ed4e7decf4016c22  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-04/native-events.npz
+e43048327a95e392698c38daa1ba767a7f666ed8d7bda9b710a326b772e76206  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-01/physics/trajectory.npz
+1967bc4b4fc43100172886fdbec2c867f88e3d1957c29dff92f631943f8b4fbc  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-02/physics/trajectory.npz
+d803439b60d11b2b4f2a86dcb5a8f7994d6476f4e00ed525869ab91626b44538  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-03/physics/trajectory.npz
+5f9942cb656346f1041a2f11b9e55a262a85b699644d6a03577b2b537109575e  ../north-star-fresh-gs20-motion-dev-v1/physical/bridge-04/physics/trajectory.npz
+45625774393c6c52b4a2b9ebfd0b0aa0058cfdb8e6fe4d1c92be78994576446e  ../north-star-fresh-gs20-motion-dev-v1/images/bridge-01/frame-clock.npz
+6202f3af5b04a10755237a70bfa043dc3628a7b8b67ceb1de19c5285e255c488  ../north-star-fresh-gs20-motion-dev-v1/images/bridge-02/frame-clock.npz
+2b48678bedba9daaa0a5e3d89c4c6ff782705dea67394d441961b65c0ecc1312  ../north-star-fresh-gs20-motion-dev-v1/images/bridge-03/frame-clock.npz
+0cfb462461766692bbdbb27726ad3bbc06af7b038f45f115690fe20b15f3fd7f  ../north-star-fresh-gs20-motion-dev-v1/images/bridge-04/frame-clock.npz

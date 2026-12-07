@@ -1,0 +1,10 @@
+bb80f13dfe68f984a111fd1f639fdeebc070762a9f699923d7cec796cf85ffa3  build.py
+a848ae4e30fa81270c4a052ccd3a20f54db5ec68e337fa6cff08e90a6a8044b7  camera.py
+ec462d8884db5986a28675c5f20e91b9166af550b587370a44aab4411411ad10  native.py
+8cfa5c0e79524ee4ea94e1c6b891ec155617d94eed68d2ac0bc96e6a9da7a80c  launch.py
+6bcfc35c13d8348bea8ba8b99f9b280ad1e3a302f24a231da7b02274be9c2414  phased_collector.py
+0aeb0240bfd6847cc5c2b2cf35bb70e10cb4220442e1c393e74db56ff36ec803  material.py
+f22bb68a5f8e52d75633a7beb82153628bf38de5cd56812bfe63a2cbdced0f3c  ../north-star-wide-material-freshness-dev-v1/event_override.py
+fb9926c66760bc6dba73717ac614a788b9e7763ea69c39e2d3186bf492678231  ../north-star-wide-adc-servo-integration-dev-v1/camera.py
+441a8556ec91c748a18cc9dac94715ab3e46fdb875f3e4358f5020fd44d3bd6c  ../north-star-wide-adc-servo-integration-dev-v1/moving.so
+22d238d276aa82fac939aef371d0db60a60f222da3a9448ff1b65512020a9c44  ../north-star-wide-adc-servo-integration-dev-v1/completed.sha256

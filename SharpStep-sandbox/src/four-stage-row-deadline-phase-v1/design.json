@@ -1,0 +1,704 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "angular_reference_tangent": 0.21195652173913043,
+  "readout_ms": 12,
+  "subframes": 8,
+  "primary_frame_ids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "sensor_profiles": {
+    "fast": [
+      [
+        50,
+        50,
+        50
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "clip_id": "budget01-p00",
+      "probe": -1,
+      "seed": 374878899,
+      "scene_seed": 1068222563,
+      "split": "development",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.10854516472098968,
+        "y": -0.014771239063477642,
+        "yaw": 0.008868652187580452
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.47394010346608517,
+        0.061149026593270595,
+        0.1897548382163199,
+        0.06622465650638798
+      ],
+      "world_seed": 679078310,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget01-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget01",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "budget01-p19",
+      "probe": -1,
+      "seed": 374878899,
+      "scene_seed": 1068222563,
+      "split": "development",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.10854516472098968,
+        "y": -0.014771239063477642,
+        "yaw": 0.008868652187580452
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.12,
+          0.0,
+          0.0
+        ],
+        [
+          2.48,
+          0.12,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.47394010346608517,
+        0.061149026593270595,
+        0.1897548382163199,
+        0.06622465650638798
+      ],
+      "world_seed": 679078310,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget01-p19",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget01",
+      "camera_phase_ms": 19
+    },
+    {
+      "clip_id": "budget02-p00",
+      "probe": -1,
+      "seed": 257248461,
+      "scene_seed": 857212820,
+      "split": "development",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.07715476845964395,
+        "y": -0.00522324097732596,
+        "yaw": -0.013761875657220453
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1617730195937176,
+        0.32337031744715783,
+        -0.1339713718171801,
+        0.36834652541859736
+      ],
+      "world_seed": 466847659,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget02-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget02",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "budget02-p19",
+      "probe": -1,
+      "seed": 257248461,
+      "scene_seed": 857212820,
+      "split": "development",
+      "surface": "wave",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.07715476845964395,
+        "y": -0.00522324097732596,
+        "yaw": -0.013761875657220453
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.32,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.16,
+          0.025,
+          0.0
+        ],
+        [
+          2.48,
+          0.32,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.1617730195937176,
+        0.32337031744715783,
+        -0.1339713718171801,
+        0.36834652541859736
+      ],
+      "world_seed": 466847659,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget02-p19",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget02",
+      "camera_phase_ms": 19
+    },
+    {
+      "clip_id": "budget03-p00",
+      "probe": -1,
+      "seed": 141594975,
+      "scene_seed": 191929416,
+      "split": "development",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.07925288722736237,
+        "y": 0.006255933211866866,
+        "yaw": -0.0036774578807751267
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.4729726147366083,
+        0.1935533031393205,
+        0.158454712540271,
+        -0.1302557865487906
+      ],
+      "world_seed": 778031258,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget03-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget03",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "budget03-p19",
+      "probe": -1,
+      "seed": 141594975,
+      "scene_seed": 191929416,
+      "split": "development",
+      "surface": "uneven",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.07925288722736237,
+        "y": 0.006255933211866866,
+        "yaw": -0.0036774578807751267
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.24,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.24,
+          0.05,
+          0.0
+        ],
+        [
+          2.48,
+          0.24,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.4729726147366083,
+        0.1935533031393205,
+        0.158454712540271,
+        -0.1302557865487906
+      ],
+      "world_seed": 778031258,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget03-p19",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget03",
+      "camera_phase_ms": 19
+    },
+    {
+      "clip_id": "budget04-p00",
+      "probe": -1,
+      "seed": 669172943,
+      "scene_seed": 467809182,
+      "split": "development",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.06253204523972491,
+        "y": -0.013889341044402701,
+        "yaw": 0.009968407760103715
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.31368431461839735,
+        -0.27606143457091525,
+        0.09872461579278402,
+        -0.18652327160839655
+      ],
+      "world_seed": 864604600,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget04-p00",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget04",
+      "camera_phase_ms": 0
+    },
+    {
+      "clip_id": "budget04-p19",
+      "probe": -1,
+      "seed": 669172943,
+      "scene_seed": 467809182,
+      "split": "development",
+      "surface": "flat",
+      "profile": "moving marker yaw under live optical feedback",
+      "initial_pose": {
+        "x": -0.06253204523972491,
+        "y": -0.013889341044402701,
+        "yaw": 0.009968407760103715
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.4,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.55,
+          0.0,
+          0.0
+        ],
+        [
+          1.1,
+          0.275,
+          0.07500000000000001,
+          0.0
+        ],
+        [
+          2.48,
+          0.55,
+          0.0,
+          0.0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.31368431461839735,
+        -0.27606143457091525,
+        0.09872461579278402,
+        -0.18652327160839655
+      ],
+      "world_seed": 864604600,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "budget04-p19",
+      "repeat": false,
+      "phase": 0,
+      "paired_start": "budget04",
+      "camera_phase_ms": 19
+    }
+  ],
+  "assignments": [
+    [
+      "budget01-p19",
+      "B-rows"
+    ],
+    [
+      "budget01-p00",
+      "B-rows"
+    ],
+    [
+      "budget03-p19",
+      "B-rows"
+    ],
+    [
+      "budget03-p00",
+      "B-rows"
+    ],
+    [
+      "budget02-p00",
+      "B-rows"
+    ],
+    [
+      "budget02-p19",
+      "B-rows"
+    ],
+    [
+      "budget04-p00",
+      "B-rows"
+    ],
+    [
+      "budget04-p19",
+      "B-rows"
+    ]
+  ],
+  "source": "rolling-row scheduler native experiment",
+  "fixed_ms": 8
+}

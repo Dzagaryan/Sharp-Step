@@ -1,0 +1,11 @@
+{
+  "purpose": "Separate pre-opening availability from post-exposure sample availability in GS20 motion prediction.",
+  "status": "Exploratory extension, registered after nominal validation geometry but before evaluating this estimand. No test scored.",
+  "train": "Same six archived seeds, both archived branches, frames after 0.50 seconds, fixed standardized ridge 0.03. Train a separate fixed model at each decision time.",
+  "validation": "All 10 new GS validation seeds and all 150 reference frames per seed. First frames lacking complete matched histories get zero motion for all estimators.",
+  "cutoffs_ms_relative_to_center": [-10, 10],
+  "sensor_regime": "IMU 10Hz+20ms, contacts 100Hz+5ms, joint encoders 50Hz+20ms; delivered published body and joint targets only.",
+  "arms": {"body_only": "published 3-vector body-command history and differences; zero prior", "actuation_only": "body command and histories/differences of 12 published actuator targets; zero prior", "sensors": "Identical S_joint with last-gyro prior", "all": "Identical C_joint with last-gyro prior"},
+  "endpoint": "Full-clip 1 m projection RMSE in px at native 384x216; secondary z/roll/pitch errors. Aggregate equal seed weight. Physical clocks zero additional imaging/transport after exposure. No frame-rate or latency system claim. Low-level targets are products of an upstream feedback locomotion policy; distinguish them from pure high-level command.",
+  "causality_audit": "Truncate all raw input streams at two frame decisions in each condition and validation sequence; all features and priors must be byte-equal."
+}

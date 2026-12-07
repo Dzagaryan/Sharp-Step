@@ -1,0 +1,16 @@
+903bd8baf578426665422d8be7f2bed3d0f5b07dc44b5d2e9ceb46352df71aca  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Pm6-stop/identity.json
+8bb678f76e0c866c4190d2171972c79d0c47232b6eba3a399955c3007efb0872  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Pm6-stop/physics/trajectory.npz
+89d4d13a2524114c4b23161ac81aefa7a0fb07cedcad0a419a20370e94af3d95  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Pm6-stop/vision/camera.json
+3fa6f0f93de265bcb9e4d37ddcea2f6bcd40978541fbca3f118f7ab0acd8b461  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Pm6-stop/vision/camera.npz
+0a1b05ff9852d8df7ad9c3eeb85eb0246dae44b449726912978275a93e750c8c  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Sm6-stop/identity.json
+8bb678f76e0c866c4190d2171972c79d0c47232b6eba3a399955c3007efb0872  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Sm6-stop/physics/trajectory.npz
+84ea3d94c1c326d4505b062c6c4bbddaced85a409461cfd9f4debaf7d628945f  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Sm6-stop/vision/camera.json
+b78694d76bc1d6051e74af713a427b72013bc5e4c40767e0571f338927ce5cd0  ../north-star-readout-live-dev-v1/cases/edge-confirm-02-right-Sm6-stop/vision/camera.npz
+feb9cbe0c3daa20bc4126d8028e621cbdd7caf8f2966a2a133b44a0b7631cdc4  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Pm6-stop/identity.json
+617314c196e934aabb626883e23ecc07036f1c1613cce7288c2e3394d3295325  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Pm6-stop/physics/trajectory.npz
+5ff0b03c665ad66aa9c7e8d36d1a66b1b10f403b957ba3ab43adae80c6dd6760  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Pm6-stop/vision/camera.json
+ee1f51ce9e98b0287ab1f48cc86a34bbf3db92156dd2ec59ab890d768c027f8c  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Pm6-stop/vision/camera.npz
+24eebe4ff7717d5c25f17747c4204ffbe0037c8ceeb22b9bc2cac3510c450660  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Sm6-stop/identity.json
+617314c196e934aabb626883e23ecc07036f1c1613cce7288c2e3394d3295325  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Sm6-stop/physics/trajectory.npz
+82e872ee03da2ea7e117cc8a8998ae0bfd83806eda7cd6a3cb73650a19597b3c  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Sm6-stop/vision/camera.json
+7e7a57f0c486b894bede335cc51edeea048d6bddf9448f1fa510dc84c21c4610  ../north-star-readout-live-dev-v1/cases/edge-confirm-04-left-Sm6-stop/vision/camera.npz

@@ -1,0 +1,8 @@
+d97ebf7e93b1aa6c3cb22e694a7c9ca1703d621dd187eddd38350521a481b5bc  ../north-star-visual-stop-dev-v1/optical.py
+e32e2813966b9e0a0b1436122047be3db31dd0246724b0185ea08f169af7015e  ../north-star-visual-stop-live-v1/live_optics.py
+047b73ecf970d1138ce77931458b23484f2f9c4336346e6150ca35517e6ed0c1  ../north-star-window-live-v1/system.py
+efdb892d583a17d195037d94f41d2440f807c2e13f940380c5aea34e744abca2  ../north-star-wall-clock-v1/gather_launcher.py
+91fe4b19f74c305c5ff88ca1efc8bc41f3d2fd404a0c05e2af1b5e7d3a30a8e7  ../north-star-wall-clock-v1/scene_avx2_gather.cpp
+19f51ce3a2296c24b42a08cb9c44ee8add287331201162b34cad7b077ea18e26  ../north-star-wall-clock-v1/tile_noise.py
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+756b1434187c8e3d51e370f50c942490aaef570819e65bd733c6558c32767d7c  ../../control_gs/concurrent_camera.py

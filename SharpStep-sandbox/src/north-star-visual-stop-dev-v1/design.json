@@ -1,0 +1,240 @@
+{
+  "duration_s": 3.4,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "fps": 30,
+  "exposure_ms": 8,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "doses_ms": {
+    "d0": 0,
+    "d20": 20,
+    "d60": 60,
+    "d100": 100,
+    "d200": 200,
+    "skip": null,
+    "go": 0
+  },
+  "order": [
+    [
+      "stop-03",
+      "d200"
+    ],
+    [
+      "stop-02",
+      "d200"
+    ],
+    [
+      "stop-01",
+      "skip"
+    ],
+    [
+      "stop-01",
+      "d20"
+    ],
+    [
+      "stop-01",
+      "d60"
+    ],
+    [
+      "stop-02",
+      "d60"
+    ],
+    [
+      "stop-03",
+      "d20"
+    ],
+    [
+      "stop-01",
+      "d200"
+    ],
+    [
+      "stop-03",
+      "d0"
+    ],
+    [
+      "stop-02",
+      "d20"
+    ],
+    [
+      "stop-02",
+      "skip"
+    ],
+    [
+      "stop-01",
+      "d0"
+    ],
+    [
+      "stop-03",
+      "go"
+    ],
+    [
+      "stop-02",
+      "d0"
+    ],
+    [
+      "stop-02",
+      "d100"
+    ],
+    [
+      "stop-01",
+      "d100"
+    ],
+    [
+      "stop-03",
+      "d60"
+    ],
+    [
+      "stop-03",
+      "skip"
+    ],
+    [
+      "stop-01",
+      "go"
+    ],
+    [
+      "stop-02",
+      "go"
+    ],
+    [
+      "stop-03",
+      "d100"
+    ]
+  ],
+  "clips": [
+    {
+      "clip_id": "stop-01",
+      "seed": 16479031,
+      "scene_seed": 17479031,
+      "surface": "flat",
+      "split": "new-visual-stop-development",
+      "initial_pose": {
+        "x": -1.72,
+        "y": -0.025,
+        "yaw": 0.012
+      },
+      "trajectory_group_id": "stop-01",
+      "profile": "Straight walk at 0.68 m/s and optional external visual stop during flight of 30 Hz camera.",
+      "signal_s": 1.4156666666666669,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "stop-02",
+      "seed": 16479067,
+      "scene_seed": 17479067,
+      "surface": "flat",
+      "split": "new-visual-stop-development",
+      "initial_pose": {
+        "x": -1.7,
+        "y": 0.006,
+        "yaw": -0.008
+      },
+      "trajectory_group_id": "stop-02",
+      "profile": "Straight walk at 0.68 m/s and optional external visual stop during flight of 30 Hz camera.",
+      "signal_s": 1.4186666666666667,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "stop-03",
+      "seed": 16479093,
+      "scene_seed": 17479093,
+      "surface": "flat",
+      "split": "new-visual-stop-development",
+      "initial_pose": {
+        "x": -1.68,
+        "y": 0.021,
+        "yaw": 0.004
+      },
+      "trajectory_group_id": "stop-03",
+      "profile": "Straight walk at 0.68 m/s and optional external visual stop during flight of 30 Hz camera.",
+      "signal_s": 1.4,
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.68,
+          0.0,
+          0.0
+        ],
+        [
+          3.4,
+          0.68,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

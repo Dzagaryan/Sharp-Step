@@ -1,0 +1,221 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "subframes": 24,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "assigned_frames": 60,
+  "rng_seeds": {
+    "physics": 76099031,
+    "world": 79301518,
+    "order": 50178007
+  },
+  "new_experiment": "one 0.8x rectilinear focal length, same angular reference and frozen feedback",
+  "original_fx_px": 276.0,
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "old_reference_u": 250.0,
+  "angular_reference_tangent": 0.21195652173913043,
+  "wide_reference_u": 238.3,
+  "original_hfov_deg": 69.64897831391359,
+  "wide_hfov_deg": 82.01817380314044,
+  "qual_area_px": 25,
+  "qual_error_px": 20.0,
+  "same_angle_error_wide_px": 16.0,
+  "n_primary": 60,
+  "source_motion": "north-star-moving-target-deadline-dev-v1",
+  "fov_decision": "fixed round 0.8x optical zoom; no grid search",
+  "primary_frames": 60,
+  "optics_phase_s": 0,
+  "pixel_metric_focal": 276.0,
+  "measurement_tolerance_pxwide": 16,
+  "history_source": "own applied 12D; prior published body yaw and 12 targets",
+  "engineering": [
+    "each p95 tick debt <=10ms",
+    "terminal debt<=20ms",
+    "RTF>=0.98",
+    "FPS>=29.4",
+    "center period p95<=45ms",
+    "72 full camera RGB delivered/retired, explicitly count displaced and missing; primary must have >=95% motor receipts"
+  ],
+  "angular_epe_factor": 0.625,
+  "conditions": "fixed GS8, 1000 electrons at 8ms, unchanged absolute smooth target trajectory, actual camera schedule phase",
+  "clips": [
+    {
+      "clip_id": "clock-phase-prospect-01",
+      "probe": -1,
+      "seed": 634645938,
+      "scene_seed": 918059219,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.06020075380315871,
+        "y": 0.003295983769808851,
+        "yaw": 0.012359165668527267
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0,
+        -0.3327337948614382,
+        -0.28216444518960493,
+        -0.2509893556652736,
+        -0.4719188241450111
+      ],
+      "world_seed": 484207979,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0
+    },
+    {
+      "clip_id": "clock-phase-prospect-02",
+      "probe": -1,
+      "seed": 953431781,
+      "scene_seed": 603168139,
+      "split": "prospective",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.06059357511457509,
+        "y": 0.02017253436416961,
+        "yaw": 0.007382421142114341
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0,
+        0.08437831775048343,
+        -0.12932024643487866,
+        0.4314269535193669,
+        0.4085993540059435
+      ],
+      "world_seed": 127474242,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 40,
+      "switch_s": 1.0
+    }
+  ],
+  "arms": [
+    "hold0",
+    "linear0",
+    "holdp",
+    "linearp"
+  ],
+  "assignments": [
+    [
+      "clock-phase-prospect-02",
+      "linearp"
+    ],
+    [
+      "clock-phase-prospect-01",
+      "linear0"
+    ],
+    [
+      "clock-phase-prospect-02",
+      "hold0"
+    ],
+    [
+      "clock-phase-prospect-02",
+      "linear0"
+    ],
+    [
+      "clock-phase-prospect-01",
+      "holdp"
+    ],
+    [
+      "clock-phase-prospect-01",
+      "hold0"
+    ],
+    [
+      "clock-phase-prospect-01",
+      "linearp"
+    ],
+    [
+      "clock-phase-prospect-02",
+      "holdp"
+    ]
+  ],
+  "order_seed": 416830277,
+  "phase_seconds": {
+    "0": 0.0,
+    "p": 0.00925
+  }
+}

@@ -1,0 +1,649 @@
+{
+  "duration_s": 2.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 72,
+  "fps": 30,
+  "subframes": 24,
+  "light": 1000,
+  "anchor": [
+    2.75,
+    -0.5,
+    0.62
+  ],
+  "size": [
+    0.12,
+    0.32,
+    0.54
+  ],
+  "knot_s": 0.6,
+  "amplitude": 0.48,
+  "target_rgb": [
+    230,
+    140,
+    30
+  ],
+  "clips": [
+    {
+      "clip_id": "roi-01-L",
+      "probe": -1,
+      "seed": 419632280,
+      "scene_seed": 714281743,
+      "split": "prospective-fixed-policy-dev",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.05823800635267848,
+        "y": -0.033339492977631724,
+        "yaw": 0.006678142849545397
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3175241546387948,
+        -0.3215992908421572,
+        0.2783095400718276,
+        0.28927009845852936
+      ],
+      "world_seed": 203976940,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "roi-01-L",
+      "repeat": false,
+      "packets": [
+        {
+          "seq": 0,
+          "issue": 0.24,
+          "apply": 0.36,
+          "end": 0.6,
+          "yaw": 0.65
+        },
+        {
+          "seq": 1,
+          "issue": 0.48,
+          "apply": 0.6,
+          "end": 0.84,
+          "yaw": -0.65
+        },
+        {
+          "seq": 2,
+          "issue": 0.72,
+          "apply": 0.84,
+          "end": 1.08,
+          "yaw": 0.65
+        },
+        {
+          "seq": 3,
+          "issue": 0.96,
+          "apply": 1.08,
+          "end": 1.32,
+          "yaw": 0.0
+        },
+        {
+          "seq": 4,
+          "issue": 1.2,
+          "apply": 1.32,
+          "end": 1.56,
+          "yaw": -0.65
+        },
+        {
+          "seq": 5,
+          "issue": 1.44,
+          "apply": 1.56,
+          "end": 1.8,
+          "yaw": 0.65
+        },
+        {
+          "seq": 6,
+          "issue": 1.68,
+          "apply": 1.8,
+          "end": 2.04,
+          "yaw": -0.65
+        },
+        {
+          "seq": 7,
+          "issue": 1.92,
+          "apply": 2.04,
+          "end": 2.28,
+          "yaw": 0.0
+        }
+      ]
+    },
+    {
+      "clip_id": "roi-01-R",
+      "probe": -1,
+      "seed": 419632280,
+      "scene_seed": 714281743,
+      "split": "prospective-fixed-policy-dev",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.05823800635267848,
+        "y": -0.033339492977631724,
+        "yaw": 0.006678142849545397
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        -0.3175241546387948,
+        -0.3215992908421572,
+        0.2783095400718276,
+        0.28927009845852936
+      ],
+      "world_seed": 203976940,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 31,
+      "switch_s": 1.0,
+      "route": "roi-01-R",
+      "repeat": false,
+      "packets": [
+        {
+          "seq": 0,
+          "issue": 0.24,
+          "apply": 0.36,
+          "end": 0.6,
+          "yaw": -0.65
+        },
+        {
+          "seq": 1,
+          "issue": 0.48,
+          "apply": 0.6,
+          "end": 0.84,
+          "yaw": 0.65
+        },
+        {
+          "seq": 2,
+          "issue": 0.72,
+          "apply": 0.84,
+          "end": 1.08,
+          "yaw": -0.65
+        },
+        {
+          "seq": 3,
+          "issue": 0.96,
+          "apply": 1.08,
+          "end": 1.32,
+          "yaw": -0.0
+        },
+        {
+          "seq": 4,
+          "issue": 1.2,
+          "apply": 1.32,
+          "end": 1.56,
+          "yaw": 0.65
+        },
+        {
+          "seq": 5,
+          "issue": 1.44,
+          "apply": 1.56,
+          "end": 1.8,
+          "yaw": -0.65
+        },
+        {
+          "seq": 6,
+          "issue": 1.68,
+          "apply": 1.8,
+          "end": 2.04,
+          "yaw": 0.65
+        },
+        {
+          "seq": 7,
+          "issue": 1.92,
+          "apply": 2.04,
+          "end": 2.28,
+          "yaw": -0.0
+        }
+      ]
+    },
+    {
+      "clip_id": "roi-02-L",
+      "probe": -1,
+      "seed": 575580212,
+      "scene_seed": 332326457,
+      "split": "prospective-fixed-policy-dev",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10919600880780857,
+        "y": -0.003465002158369694,
+        "yaw": -0.0026065098611574022
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.28659655064177925,
+        -0.019996082925929304,
+        -0.27359087323909065,
+        -0.20453805167143657
+      ],
+      "world_seed": 405587198,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 40,
+      "switch_s": 1.0,
+      "route": "roi-02-L",
+      "repeat": false,
+      "packets": [
+        {
+          "seq": 0,
+          "issue": 0.24,
+          "apply": 0.36,
+          "end": 0.6,
+          "yaw": 0.65
+        },
+        {
+          "seq": 1,
+          "issue": 0.48,
+          "apply": 0.6,
+          "end": 0.84,
+          "yaw": -0.65
+        },
+        {
+          "seq": 2,
+          "issue": 0.72,
+          "apply": 0.84,
+          "end": 1.08,
+          "yaw": 0.65
+        },
+        {
+          "seq": 3,
+          "issue": 0.96,
+          "apply": 1.08,
+          "end": 1.32,
+          "yaw": 0.0
+        },
+        {
+          "seq": 4,
+          "issue": 1.2,
+          "apply": 1.32,
+          "end": 1.56,
+          "yaw": -0.65
+        },
+        {
+          "seq": 5,
+          "issue": 1.44,
+          "apply": 1.56,
+          "end": 1.8,
+          "yaw": 0.65
+        },
+        {
+          "seq": 6,
+          "issue": 1.68,
+          "apply": 1.8,
+          "end": 2.04,
+          "yaw": -0.65
+        },
+        {
+          "seq": 7,
+          "issue": 1.92,
+          "apply": 2.04,
+          "end": 2.28,
+          "yaw": 0.0
+        }
+      ]
+    },
+    {
+      "clip_id": "roi-02-R",
+      "probe": -1,
+      "seed": 575580212,
+      "scene_seed": 332326457,
+      "split": "prospective-fixed-policy-dev",
+      "surface": "flat",
+      "profile": "Independent smooth motion, single spatial target",
+      "initial_pose": {
+        "x": -0.10919600880780857,
+        "y": -0.003465002158369694,
+        "yaw": -0.0026065098611574022
+      },
+      "command_waypoints": [
+        [
+          -2.0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          2.48,
+          0.12,
+          0,
+          0
+        ]
+      ],
+      "offsets": [
+        0.0,
+        0.28659655064177925,
+        -0.019996082925929304,
+        -0.27359087323909065,
+        -0.20453805167143657
+      ],
+      "world_seed": 405587198,
+      "before": 1000,
+      "after": 1000,
+      "switch_frame": 40,
+      "switch_s": 1.0,
+      "route": "roi-02-R",
+      "repeat": false,
+      "packets": [
+        {
+          "seq": 0,
+          "issue": 0.24,
+          "apply": 0.36,
+          "end": 0.6,
+          "yaw": -0.65
+        },
+        {
+          "seq": 1,
+          "issue": 0.48,
+          "apply": 0.6,
+          "end": 0.84,
+          "yaw": 0.65
+        },
+        {
+          "seq": 2,
+          "issue": 0.72,
+          "apply": 0.84,
+          "end": 1.08,
+          "yaw": -0.65
+        },
+        {
+          "seq": 3,
+          "issue": 0.96,
+          "apply": 1.08,
+          "end": 1.32,
+          "yaw": -0.0
+        },
+        {
+          "seq": 4,
+          "issue": 1.2,
+          "apply": 1.32,
+          "end": 1.56,
+          "yaw": 0.65
+        },
+        {
+          "seq": 5,
+          "issue": 1.44,
+          "apply": 1.56,
+          "end": 1.8,
+          "yaw": -0.65
+        },
+        {
+          "seq": 6,
+          "issue": 1.68,
+          "apply": 1.8,
+          "end": 2.04,
+          "yaw": 0.65
+        },
+        {
+          "seq": 7,
+          "issue": 1.92,
+          "apply": 2.04,
+          "end": 2.28,
+          "yaw": -0.0
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    [
+      "roi-02-L",
+      "F"
+    ],
+    [
+      "roi-02-R",
+      "C"
+    ],
+    [
+      "roi-02-R",
+      "F"
+    ],
+    [
+      "roi-02-L",
+      "S"
+    ],
+    [
+      "roi-01-L",
+      "C"
+    ],
+    [
+      "roi-02-L",
+      "C"
+    ],
+    [
+      "roi-01-R",
+      "C"
+    ],
+    [
+      "roi-02-R",
+      "P"
+    ],
+    [
+      "roi-01-R",
+      "F"
+    ],
+    [
+      "roi-01-L",
+      "P"
+    ],
+    [
+      "roi-02-R",
+      "S"
+    ],
+    [
+      "roi-01-L",
+      "S"
+    ],
+    [
+      "roi-02-L",
+      "P"
+    ],
+    [
+      "roi-01-R",
+      "S"
+    ],
+    [
+      "roi-01-L",
+      "F"
+    ],
+    [
+      "roi-01-R",
+      "P"
+    ]
+  ],
+  "assigned_frames": 60,
+  "rng_seeds": {
+    "physics": 76099031,
+    "world": 79301518,
+    "order": 50178007
+  },
+  "new_experiment": "one 0.8x rectilinear focal length, same angular reference and frozen feedback",
+  "original_fx_px": 276.0,
+  "wide_fx_px": 220.8,
+  "cx_px": 191.5,
+  "cy_px": 107.5,
+  "old_reference_u": 250.0,
+  "angular_reference_tangent": 0.21195652173913043,
+  "wide_reference_u": 238.3,
+  "original_hfov_deg": 69.64897831391359,
+  "wide_hfov_deg": 82.01817380314044,
+  "qual_area_px": 25,
+  "qual_error_px": 20.0,
+  "same_angle_error_wide_px": 16.0,
+  "n_primary": 60,
+  "source_motion": "north-star-moving-target-deadline-dev-v1",
+  "fov_decision": "fixed round 0.8x optical zoom; no grid search",
+  "verification_repeats": [
+    [
+      "anticipate-01",
+      "C"
+    ]
+  ],
+  "arms": [
+    "F",
+    "S",
+    "P",
+    "C"
+  ],
+  "primary_frames": 60,
+  "pilot": [
+    [
+      "anticipate-01",
+      "S8"
+    ],
+    [
+      "anticipate-01",
+      "C8"
+    ]
+  ],
+  "main_order": [
+    [
+      "anticipate-02",
+      "LS"
+    ],
+    [
+      "anticipate-01",
+      "base8"
+    ],
+    [
+      "anticipate-04",
+      "S8"
+    ],
+    [
+      "anticipate-04",
+      "C8"
+    ],
+    [
+      "anticipate-02",
+      "C8"
+    ],
+    [
+      "anticipate-04",
+      "LS"
+    ],
+    [
+      "anticipate-02",
+      "base8"
+    ],
+    [
+      "anticipate-04",
+      "base8"
+    ],
+    [
+      "anticipate-02",
+      "S8"
+    ],
+    [
+      "anticipate-01",
+      "LS"
+    ]
+  ],
+  "optics_phase_s": 0,
+  "pixel_metric_focal": 276.0,
+  "measurement_tolerance_pxwide": 16,
+  "history_source": "own applied 12D; prior published body yaw and 12 targets",
+  "engineering": [
+    "each p95 tick debt <=10ms",
+    "terminal debt<=20ms",
+    "RTF>=0.98",
+    "FPS>=29.4",
+    "center period p95<=45ms",
+    "72 full camera RGB delivered/retired, explicitly count displaced and missing; primary must have >=95% motor receipts"
+  ],
+  "angular_epe_factor": 0.625
+}

@@ -1,0 +1,1984 @@
+{
+  "sample_hz": 200,
+  "control_hz": 50,
+  "warmup_s": 2,
+  "duration_s": 1.8,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "observer_transport_ms": 0,
+  "clips": [
+    {
+      "family": "validation-001",
+      "clip_id": "validation-001-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089001,
+      "initial_pose": {
+        "x": 0.09513,
+        "y": -0.08715,
+        "yaw": 0.18132
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47908,
+          -0.06787,
+          -0.31169
+        ],
+        [
+          1.8,
+          0.47908,
+          -0.06787,
+          -0.31169
+        ]
+      ]
+    },
+    {
+      "family": "validation-001",
+      "clip_id": "validation-001-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089001,
+      "initial_pose": {
+        "x": 0.09513,
+        "y": -0.08715,
+        "yaw": 0.18132
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47908,
+          -0.06787,
+          -0.31169
+        ],
+        [
+          1.8,
+          0.47908,
+          -0.06787,
+          -0.31169
+        ]
+      ]
+    },
+    {
+      "family": "validation-002",
+      "clip_id": "validation-002-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089002,
+      "initial_pose": {
+        "x": -0.11342,
+        "y": -0.03517,
+        "yaw": -0.05796
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52585,
+          0.02609,
+          0.06012
+        ],
+        [
+          1.8,
+          0.52585,
+          0.02609,
+          0.06012
+        ]
+      ]
+    },
+    {
+      "family": "validation-002",
+      "clip_id": "validation-002-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089002,
+      "initial_pose": {
+        "x": -0.11342,
+        "y": -0.03517,
+        "yaw": -0.05796
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.52585,
+          0.02609,
+          0.06012
+        ],
+        [
+          1.8,
+          0.52585,
+          0.02609,
+          0.06012
+        ]
+      ]
+    },
+    {
+      "family": "validation-003",
+      "clip_id": "validation-003-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089003,
+      "initial_pose": {
+        "x": 0.05577,
+        "y": -0.04516,
+        "yaw": 0.13879
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4728,
+          -0.06048,
+          0.29406
+        ],
+        [
+          1.8,
+          0.4728,
+          -0.06048,
+          0.29406
+        ]
+      ]
+    },
+    {
+      "family": "validation-003",
+      "clip_id": "validation-003-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089003,
+      "initial_pose": {
+        "x": 0.05577,
+        "y": -0.04516,
+        "yaw": 0.13879
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4728,
+          -0.06048,
+          0.29406
+        ],
+        [
+          1.8,
+          0.4728,
+          -0.06048,
+          0.29406
+        ]
+      ]
+    },
+    {
+      "family": "validation-004",
+      "clip_id": "validation-004-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089004,
+      "initial_pose": {
+        "x": 0.14584,
+        "y": 0.133,
+        "yaw": 0.16588
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50675,
+          0.0037,
+          0.33648
+        ],
+        [
+          1.8,
+          0.50675,
+          0.0037,
+          0.33648
+        ]
+      ]
+    },
+    {
+      "family": "validation-004",
+      "clip_id": "validation-004-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089004,
+      "initial_pose": {
+        "x": 0.14584,
+        "y": 0.133,
+        "yaw": 0.16588
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.50675,
+          0.0037,
+          0.33648
+        ],
+        [
+          1.8,
+          0.50675,
+          0.0037,
+          0.33648
+        ]
+      ]
+    },
+    {
+      "family": "validation-005",
+      "clip_id": "validation-005-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089005,
+      "initial_pose": {
+        "x": 0.11013,
+        "y": -0.09597,
+        "yaw": -0.08917
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51902,
+          -0.00734,
+          0.06125
+        ],
+        [
+          1.8,
+          0.51902,
+          -0.00734,
+          0.06125
+        ]
+      ]
+    },
+    {
+      "family": "validation-005",
+      "clip_id": "validation-005-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089005,
+      "initial_pose": {
+        "x": 0.11013,
+        "y": -0.09597,
+        "yaw": -0.08917
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.51902,
+          -0.00734,
+          0.06125
+        ],
+        [
+          1.8,
+          0.51902,
+          -0.00734,
+          0.06125
+        ]
+      ]
+    },
+    {
+      "family": "validation-006",
+      "clip_id": "validation-006-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089006,
+      "initial_pose": {
+        "x": 0.10402,
+        "y": -0.05609,
+        "yaw": -0.04141
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49327,
+          0.01604,
+          0.07172
+        ],
+        [
+          1.8,
+          0.49327,
+          0.01604,
+          0.07172
+        ]
+      ]
+    },
+    {
+      "family": "validation-006",
+      "clip_id": "validation-006-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089006,
+      "initial_pose": {
+        "x": 0.10402,
+        "y": -0.05609,
+        "yaw": -0.04141
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49327,
+          0.01604,
+          0.07172
+        ],
+        [
+          1.8,
+          0.49327,
+          0.01604,
+          0.07172
+        ]
+      ]
+    },
+    {
+      "family": "validation-007",
+      "clip_id": "validation-007-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089007,
+      "initial_pose": {
+        "x": -0.13812,
+        "y": 0.12442,
+        "yaw": -0.12237
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40265,
+          0.0255,
+          -0.28006
+        ],
+        [
+          1.8,
+          0.40265,
+          0.0255,
+          -0.28006
+        ]
+      ]
+    },
+    {
+      "family": "validation-007",
+      "clip_id": "validation-007-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089007,
+      "initial_pose": {
+        "x": -0.13812,
+        "y": 0.12442,
+        "yaw": -0.12237
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40265,
+          0.0255,
+          -0.28006
+        ],
+        [
+          1.8,
+          0.40265,
+          0.0255,
+          -0.28006
+        ]
+      ]
+    },
+    {
+      "family": "validation-008",
+      "clip_id": "validation-008-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089008,
+      "initial_pose": {
+        "x": 0.04535,
+        "y": -0.02502,
+        "yaw": -0.10608
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30163,
+          0.01905,
+          0.16574
+        ],
+        [
+          1.8,
+          0.30163,
+          0.01905,
+          0.16574
+        ]
+      ]
+    },
+    {
+      "family": "validation-008",
+      "clip_id": "validation-008-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089008,
+      "initial_pose": {
+        "x": 0.04535,
+        "y": -0.02502,
+        "yaw": -0.10608
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30163,
+          0.01905,
+          0.16574
+        ],
+        [
+          1.8,
+          0.30163,
+          0.01905,
+          0.16574
+        ]
+      ]
+    },
+    {
+      "family": "validation-009",
+      "clip_id": "validation-009-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089009,
+      "initial_pose": {
+        "x": 0.05272,
+        "y": 0.08365,
+        "yaw": -0.00064
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36219,
+          -0.06721,
+          -0.40814
+        ],
+        [
+          1.8,
+          0.36219,
+          -0.06721,
+          -0.40814
+        ]
+      ]
+    },
+    {
+      "family": "validation-009",
+      "clip_id": "validation-009-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089009,
+      "initial_pose": {
+        "x": 0.05272,
+        "y": 0.08365,
+        "yaw": -0.00064
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.36219,
+          -0.06721,
+          -0.40814
+        ],
+        [
+          1.8,
+          0.36219,
+          -0.06721,
+          -0.40814
+        ]
+      ]
+    },
+    {
+      "family": "validation-010",
+      "clip_id": "validation-010-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089010,
+      "initial_pose": {
+        "x": -0.06128,
+        "y": -0.08019,
+        "yaw": 0.08894
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.31606,
+          -0.03905,
+          0.21581
+        ],
+        [
+          1.8,
+          0.31606,
+          -0.03905,
+          0.21581
+        ]
+      ]
+    },
+    {
+      "family": "validation-010",
+      "clip_id": "validation-010-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089010,
+      "initial_pose": {
+        "x": -0.06128,
+        "y": -0.08019,
+        "yaw": 0.08894
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.31606,
+          -0.03905,
+          0.21581
+        ],
+        [
+          1.8,
+          0.31606,
+          -0.03905,
+          0.21581
+        ]
+      ]
+    },
+    {
+      "family": "validation-011",
+      "clip_id": "validation-011-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089011,
+      "initial_pose": {
+        "x": -0.00873,
+        "y": -0.05783,
+        "yaw": 0.14057
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40893,
+          0.04645,
+          0.34118
+        ],
+        [
+          1.8,
+          0.40893,
+          0.04645,
+          0.34118
+        ]
+      ]
+    },
+    {
+      "family": "validation-011",
+      "clip_id": "validation-011-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089011,
+      "initial_pose": {
+        "x": -0.00873,
+        "y": -0.05783,
+        "yaw": 0.14057
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40893,
+          0.04645,
+          0.34118
+        ],
+        [
+          1.8,
+          0.40893,
+          0.04645,
+          0.34118
+        ]
+      ]
+    },
+    {
+      "family": "validation-012",
+      "clip_id": "validation-012-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089012,
+      "initial_pose": {
+        "x": -0.04642,
+        "y": -0.08627,
+        "yaw": 0.14345
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.5434,
+          0.02665,
+          0.15865
+        ],
+        [
+          1.8,
+          0.5434,
+          0.02665,
+          0.15865
+        ]
+      ]
+    },
+    {
+      "family": "validation-012",
+      "clip_id": "validation-012-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089012,
+      "initial_pose": {
+        "x": -0.04642,
+        "y": -0.08627,
+        "yaw": 0.14345
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.5434,
+          0.02665,
+          0.15865
+        ],
+        [
+          1.8,
+          0.5434,
+          0.02665,
+          0.15865
+        ]
+      ]
+    },
+    {
+      "family": "validation-013",
+      "clip_id": "validation-013-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089013,
+      "initial_pose": {
+        "x": 0.09416,
+        "y": -0.02006,
+        "yaw": -0.02503
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48524,
+          0.01446,
+          -0.41328
+        ],
+        [
+          1.8,
+          0.48524,
+          0.01446,
+          -0.41328
+        ]
+      ]
+    },
+    {
+      "family": "validation-013",
+      "clip_id": "validation-013-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089013,
+      "initial_pose": {
+        "x": 0.09416,
+        "y": -0.02006,
+        "yaw": -0.02503
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48524,
+          0.01446,
+          -0.41328
+        ],
+        [
+          1.8,
+          0.48524,
+          0.01446,
+          -0.41328
+        ]
+      ]
+    },
+    {
+      "family": "validation-014",
+      "clip_id": "validation-014-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089014,
+      "initial_pose": {
+        "x": 0.11076,
+        "y": -0.0586,
+        "yaw": -0.04751
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54348,
+          -0.08673,
+          0.13513
+        ],
+        [
+          1.8,
+          0.54348,
+          -0.08673,
+          0.13513
+        ]
+      ]
+    },
+    {
+      "family": "validation-014",
+      "clip_id": "validation-014-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089014,
+      "initial_pose": {
+        "x": 0.11076,
+        "y": -0.0586,
+        "yaw": -0.04751
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54348,
+          -0.08673,
+          0.13513
+        ],
+        [
+          1.8,
+          0.54348,
+          -0.08673,
+          0.13513
+        ]
+      ]
+    },
+    {
+      "family": "validation-015",
+      "clip_id": "validation-015-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089015,
+      "initial_pose": {
+        "x": 0.13162,
+        "y": 0.00366,
+        "yaw": 0.13088
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32104,
+          -0.07612,
+          -0.09022
+        ],
+        [
+          1.8,
+          0.32104,
+          -0.07612,
+          -0.09022
+        ]
+      ]
+    },
+    {
+      "family": "validation-015",
+      "clip_id": "validation-015-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089015,
+      "initial_pose": {
+        "x": 0.13162,
+        "y": 0.00366,
+        "yaw": 0.13088
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32104,
+          -0.07612,
+          -0.09022
+        ],
+        [
+          1.8,
+          0.32104,
+          -0.07612,
+          -0.09022
+        ]
+      ]
+    },
+    {
+      "family": "validation-016",
+      "clip_id": "validation-016-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089016,
+      "initial_pose": {
+        "x": 0.00429,
+        "y": -0.14234,
+        "yaw": -0.03042
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28313,
+          0.07401,
+          0.43832
+        ],
+        [
+          1.8,
+          0.28313,
+          0.07401,
+          0.43832
+        ]
+      ]
+    },
+    {
+      "family": "validation-016",
+      "clip_id": "validation-016-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089016,
+      "initial_pose": {
+        "x": 0.00429,
+        "y": -0.14234,
+        "yaw": -0.03042
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28313,
+          0.07401,
+          0.43832
+        ],
+        [
+          1.8,
+          0.28313,
+          0.07401,
+          0.43832
+        ]
+      ]
+    },
+    {
+      "family": "validation-017",
+      "clip_id": "validation-017-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089017,
+      "initial_pose": {
+        "x": -0.1489,
+        "y": -0.0266,
+        "yaw": -0.00737
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29247,
+          -0.03403,
+          0.05695
+        ],
+        [
+          1.8,
+          0.29247,
+          -0.03403,
+          0.05695
+        ]
+      ]
+    },
+    {
+      "family": "validation-017",
+      "clip_id": "validation-017-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089017,
+      "initial_pose": {
+        "x": -0.1489,
+        "y": -0.0266,
+        "yaw": -0.00737
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29247,
+          -0.03403,
+          0.05695
+        ],
+        [
+          1.8,
+          0.29247,
+          -0.03403,
+          0.05695
+        ]
+      ]
+    },
+    {
+      "family": "validation-018",
+      "clip_id": "validation-018-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089018,
+      "initial_pose": {
+        "x": -0.12269,
+        "y": 0.04534,
+        "yaw": 0.17861
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.5483,
+          0.08551,
+          0.05185
+        ],
+        [
+          1.8,
+          0.5483,
+          0.08551,
+          0.05185
+        ]
+      ]
+    },
+    {
+      "family": "validation-018",
+      "clip_id": "validation-018-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089018,
+      "initial_pose": {
+        "x": -0.12269,
+        "y": 0.04534,
+        "yaw": 0.17861
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.5483,
+          0.08551,
+          0.05185
+        ],
+        [
+          1.8,
+          0.5483,
+          0.08551,
+          0.05185
+        ]
+      ]
+    },
+    {
+      "family": "validation-019",
+      "clip_id": "validation-019-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089019,
+      "initial_pose": {
+        "x": -0.05359,
+        "y": 0.01731,
+        "yaw": -0.09573
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3334,
+          0.00918,
+          -0.39819
+        ],
+        [
+          1.8,
+          0.3334,
+          0.00918,
+          -0.39819
+        ]
+      ]
+    },
+    {
+      "family": "validation-019",
+      "clip_id": "validation-019-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089019,
+      "initial_pose": {
+        "x": -0.05359,
+        "y": 0.01731,
+        "yaw": -0.09573
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3334,
+          0.00918,
+          -0.39819
+        ],
+        [
+          1.8,
+          0.3334,
+          0.00918,
+          -0.39819
+        ]
+      ]
+    },
+    {
+      "family": "validation-020",
+      "clip_id": "validation-020-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089020,
+      "initial_pose": {
+        "x": -0.10393,
+        "y": -0.00358,
+        "yaw": -0.21024
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32951,
+          0.09884,
+          -0.09897
+        ],
+        [
+          1.8,
+          0.32951,
+          0.09884,
+          -0.09897
+        ]
+      ]
+    },
+    {
+      "family": "validation-020",
+      "clip_id": "validation-020-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089020,
+      "initial_pose": {
+        "x": -0.10393,
+        "y": -0.00358,
+        "yaw": -0.21024
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32951,
+          0.09884,
+          -0.09897
+        ],
+        [
+          1.8,
+          0.32951,
+          0.09884,
+          -0.09897
+        ]
+      ]
+    },
+    {
+      "family": "validation-021",
+      "clip_id": "validation-021-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089021,
+      "initial_pose": {
+        "x": -0.136,
+        "y": 0.13654,
+        "yaw": 0.09843
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39859,
+          -0.07378,
+          -0.46458
+        ],
+        [
+          1.8,
+          0.39859,
+          -0.07378,
+          -0.46458
+        ]
+      ]
+    },
+    {
+      "family": "validation-021",
+      "clip_id": "validation-021-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089021,
+      "initial_pose": {
+        "x": -0.136,
+        "y": 0.13654,
+        "yaw": 0.09843
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39859,
+          -0.07378,
+          -0.46458
+        ],
+        [
+          1.8,
+          0.39859,
+          -0.07378,
+          -0.46458
+        ]
+      ]
+    },
+    {
+      "family": "validation-022",
+      "clip_id": "validation-022-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110089022,
+      "initial_pose": {
+        "x": 0.004,
+        "y": -0.0761,
+        "yaw": -0.17197
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3264,
+          0.05864,
+          0.32779
+        ],
+        [
+          1.8,
+          0.3264,
+          0.05864,
+          0.32779
+        ]
+      ]
+    },
+    {
+      "family": "validation-022",
+      "clip_id": "validation-022-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110089022,
+      "initial_pose": {
+        "x": 0.004,
+        "y": -0.0761,
+        "yaw": -0.17197
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.3264,
+          0.05864,
+          0.32779
+        ],
+        [
+          1.8,
+          0.3264,
+          0.05864,
+          0.32779
+        ]
+      ]
+    },
+    {
+      "family": "validation-023",
+      "clip_id": "validation-023-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110089023,
+      "initial_pose": {
+        "x": 0.06954,
+        "y": -0.07647,
+        "yaw": -0.17702
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.44964,
+          -0.10837,
+          -0.083
+        ],
+        [
+          1.8,
+          0.44964,
+          -0.10837,
+          -0.083
+        ]
+      ]
+    },
+    {
+      "family": "validation-023",
+      "clip_id": "validation-023-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110089023,
+      "initial_pose": {
+        "x": 0.06954,
+        "y": -0.07647,
+        "yaw": -0.17702
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.44964,
+          -0.10837,
+          -0.083
+        ],
+        [
+          1.8,
+          0.44964,
+          -0.10837,
+          -0.083
+        ]
+      ]
+    },
+    {
+      "family": "validation-024",
+      "clip_id": "validation-024-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110089024,
+      "initial_pose": {
+        "x": 0.01938,
+        "y": -0.0342,
+        "yaw": -0.13318
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49477,
+          0.00824,
+          0.18832
+        ],
+        [
+          1.8,
+          0.49477,
+          0.00824,
+          0.18832
+        ]
+      ]
+    },
+    {
+      "family": "validation-024",
+      "clip_id": "validation-024-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110089024,
+      "initial_pose": {
+        "x": 0.01938,
+        "y": -0.0342,
+        "yaw": -0.13318
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.49477,
+          0.00824,
+          0.18832
+        ],
+        [
+          1.8,
+          0.49477,
+          0.00824,
+          0.18832
+        ]
+      ]
+    }
+  ],
+  "order": [
+    "validation-001-policy",
+    "validation-003-policy",
+    "validation-014-hold",
+    "validation-007-policy",
+    "validation-021-hold",
+    "validation-017-hold",
+    "validation-021-policy",
+    "validation-004-hold",
+    "validation-003-hold",
+    "validation-023-hold",
+    "validation-006-hold",
+    "validation-011-policy",
+    "validation-009-hold",
+    "validation-005-hold",
+    "validation-016-hold",
+    "validation-005-policy",
+    "validation-012-hold",
+    "validation-001-hold",
+    "validation-012-policy",
+    "validation-022-policy",
+    "validation-006-policy",
+    "validation-024-hold",
+    "validation-011-hold",
+    "validation-007-hold",
+    "validation-009-policy",
+    "validation-018-policy",
+    "validation-022-hold",
+    "validation-002-hold",
+    "validation-017-policy",
+    "validation-010-hold",
+    "validation-020-hold",
+    "validation-023-policy",
+    "validation-015-hold",
+    "validation-004-policy",
+    "validation-013-hold",
+    "validation-008-hold",
+    "validation-020-policy",
+    "validation-019-policy",
+    "validation-024-policy",
+    "validation-016-policy",
+    "validation-015-policy",
+    "validation-008-policy",
+    "validation-018-hold",
+    "validation-013-policy",
+    "validation-010-policy",
+    "validation-014-policy",
+    "validation-019-hold",
+    "validation-002-policy"
+  ]
+}

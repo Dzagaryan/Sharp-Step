@@ -1,0 +1,427 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "Sx",
+    "F2x",
+    "F8x",
+    "R2x",
+    "R8x"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "acquisition-confirm-01",
+      "seed": 324919033,
+      "scene_seed": 325981447,
+      "surface": "flat",
+      "split": "prospective-common-acquisition",
+      "trajectory_group_id": "acquisition-confirm-01",
+      "speed": 0.34,
+      "signal_s": 1.8041666666666667,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": -12.5,
+      "phase_bin": 1,
+      "initial_pose": {
+        "x": -1.629707906590767,
+        "y": 0.021220540532753705,
+        "yaw": -0.014278385028934283
+      },
+      "profile": "Common commanded turn; independent world STOP phase or green control",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "acquisition-confirm-02",
+      "seed": 324919310,
+      "scene_seed": 325981814,
+      "surface": "flat",
+      "split": "prospective-common-acquisition",
+      "trajectory_group_id": "acquisition-confirm-02",
+      "speed": 0.34,
+      "signal_s": 1.8430555555555557,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": -6.944444444444445,
+      "phase_bin": 3,
+      "initial_pose": {
+        "x": -1.6323061916345378,
+        "y": -0.01897962412344386,
+        "yaw": -0.03764741766090701
+      },
+      "profile": "Common commanded turn; independent world STOP phase or green control",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "acquisition-confirm-01",
+      "left",
+      "F8x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "R2x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "R8x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "R8x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "F2x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "F8x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "F8x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "R2x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "F8x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "Sx",
+      "go"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "R8x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "Sx",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "F2x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "R2x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "F2x",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "R8x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "Sx",
+      "go"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "R2x",
+      "go"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "Sx",
+      "stop"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "F2x",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "acquisition-confirm-01",
+      "left",
+      80
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      180
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      60
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      200
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      200
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      160
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      140
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      0
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      100
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      40
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      180
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      20
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      60
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      "omit"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      100
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      120
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      20
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      160
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      "omit"
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      40
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      120
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      0
+    ],
+    [
+      "acquisition-confirm-01",
+      "left",
+      140
+    ],
+    [
+      "acquisition-confirm-02",
+      "left",
+      80
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "acquisition-confirm-01",
+      "left"
+    ],
+    [
+      "acquisition-confirm-02",
+      "left"
+    ]
+  ],
+  "camera_phase_s": {
+    "Sx": -0.006,
+    "F2x": -0.006,
+    "F8x": -0.006,
+    "R2x": -0.006,
+    "R8x": -0.006
+  },
+  "development_anchor": null,
+  "calibration_source": "north-star-acquisition-confirm-v1",
+  "exposure_ms": {
+    "Sx": null,
+    "F2x": 2,
+    "F8x": 8,
+    "R2x": 2,
+    "R8x": 8
+  },
+  "raw_arms": [
+    "R2x",
+    "R8x"
+  ]
+}

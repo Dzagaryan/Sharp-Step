@@ -1,0 +1,30 @@
+{
+  "status": "development only",
+  "width": 192,
+  "height": 108,
+  "fps": 30,
+  "clip_reference_start_s": 1.5,
+  "clip_reference_stop_s": 7.5,
+  "exposure_ms": 20,
+  "readout_ms": 10,
+  "quadrature_samples": 7,
+  "profiles": [
+    "steady",
+    "speed_change",
+    "turn",
+    "combined"
+  ],
+  "scenes": [
+    "open",
+    "obstacles"
+  ],
+  "seed_split": {
+    "7401": "train",
+    "7411": "train",
+    "7421": "train",
+    "7402": "validation",
+    "7412": "validation",
+    "7422": "validation"
+  },
+  "notes": "Development only. Logs include the applied joint targets and leg geometry for matched controls. Do not use any of these seeds for independent confirmation."
+}

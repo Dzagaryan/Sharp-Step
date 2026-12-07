@@ -1,0 +1,9 @@
+a65bcde767c2b4d0bd2ef808ce10bdf70eab0de73d849d05e70796da74c405b6  register.py
+b5ff43d11b88cf4ebf643612cac311f0a73c5f627df82d0dbc8e82e52893419b  design.json
+1755e0a9998e6017350336df4a8d161e4347c684d2442a3c77690cc574a3062b  REGISTRATION.md
+1fb8802d96285e72f3bdd52f46d8ab6dfb18946231052ed9c5e0ffea136e04c2  qualify.py
+c083b3c45baad074be66f874d380360989ea72921a242cbcaad40af7d7b9eac6  ../north-star-light-switch-live-v1/completed.sha256
+059e7fe94ed0fc8e46d9076764079e023e535837a18c932880790afce66a7260  ../north-star-variable-light-command-optics-v1/completed.sha256
+8e80f6cc8ab9c8b5f0555cd4ecf62169d52ffc28cfeb7236aa26d069dd2e59c5  ../north-star-variable-light-command-optics-v1/weights.npz
+d54acdfe6f7a81d7ff78770147babe13346907c6339ed60588f303cf6585f758  ../north-star-observed-light-pre-v1/model.json
+8340a2559b2386ec5ea8f5f909448f50c9fc1c08e943c57a04058207e35f10f3  ../north-star-observed-light-pre-v1/light_policy.py

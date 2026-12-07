@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "question": "Can a forecast learned as a correction to constant angular rate use joints and contacts to improve causal capture scheduling on real ANYmal camera-mount motion?",
+  "revision": "af6b6dd6f91696f8ec8c98134e195514834911b2",
+  "train": {
+    "2024-11-04-13-07-13": "CYN-2",
+    "2024-11-18-16-59-23": "ARC-5",
+    "2024-12-03-13-26-40": "SBB-2"
+  },
+  "validation": {
+    "2024-11-15-12-06-03": "ALB-3",
+    "2024-11-03-13-59-54": "EIG-2"
+  },
+  "holdout": {
+    "2024-11-04-16-05-00": "HIL-1",
+    "2024-11-11-14-29-44": "ROOT-1",
+    "2024-11-14-11-17-02": "HÖB-1",
+    "2024-11-14-13-45-37": "HEAP-1",
+    "2024-11-15-10-16-35": "TRIM-1"
+  },
+  "timing": {
+    "episode_slots": 120,
+    "first_nominal_middle_row_start_s": 2,
+    "slot_ms": 100,
+    "exposure_ms": 11,
+    "offset_ms": [5, 15, 25, 35, 45],
+    "gap_ms": [90, 110],
+    "endpoint_offset_ms": 25,
+    "decision_lead_ms": 5,
+    "recorded_timestamp_guard_ms": 5,
+    "history_ms": [-100, -80, -60, -40, -20, 0],
+    "imu_max_age_ms": 10,
+    "robot_max_age_ms": 20,
+    "command_max_age_ms": 200,
+    "reference_max_bracket_ms": 6
+  },
+  "enrollment": "The HDR stream establishes the recording span and time origin. Analyze full non-overlapping 12 s episodes on an exact 100 ms time grid. Start the first episode so its nominal central exposure starts at 2 s. Drop an entire episode, for all modes, if any candidate lacks input or reference coverage. Include a shared availability mask for velocity commands.",
+  "reference": "Integrate independent 500 Hz STIM320 gyro over each hypothetical 11 ms middle-row exposure to measure angular RMS in degrees. The alternate starts have no corresponding captured image. Rolling-shutter effects away from the middle row, translation and frame usability are outside this test.",
+  "model": "Estimate constant-rate angular RMS from the latest eligible robot gyro. Fit fixed L2 0.015 ridge to the residual to this estimate on training mission candidate windows. Compare the standalone constant-rate gyro, learned gyro plus command, learned IMU plus command, and IMU plus command with joints, estimated contacts, or both. Share the constant-rate estimate and its history across trained variants. Clip predicted costs below zero.",
+  "policy": "Check each cadence-feasible candidate in time order at 5 ms before its start. Only samples stamped no later than 5 ms before that decision are eligible. Choose the first score below or equal to the method's calibrated threshold, otherwise use the last feasible option. Use common fixed centre endpoints and enforce reachability of the final slot. Compare periodic capture at the same budget as a reference.",
+  "calibration": "Fit coefficients from train only. Use validation to select a threshold separately for each forecast from its candidate-score quantiles [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]. Pick minimum validation pooled p95, preferring the lower quantile on equality. Lock protocol, sources and weights before scoring held-out missions.",
+  "evaluation": "Report non-interpolated empirical p95 and paired 5000-resample whole-mission intervals (seed 6150). Compare full with learned IMU plus command and constant-rate gyro. Report separate sensor additions versus IMU plus command and versus the other sensor's model, and the learned gyro plus command and periodic references. Show per-mission results, valid frame counts and exclusions. Treat five-cluster intervals as descriptive. No move-and-capture policy is run on the robot."
+}

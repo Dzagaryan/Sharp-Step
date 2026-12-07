@@ -1,0 +1,5 @@
+981bf92b742d2fb89b434abfab887b851417d0562e8c7e22c3128b3f91bacefa  compact-live/paced-refine/PROTOCOL.md
+c4dce430e38132c88379dabfdbf08c39e08d0d643d41698d6aee46b82b8fa60d  compact-live/paced-host/replay.py
+57df76ca75f8b6ec3de697d6dd168e2c93a50a99550876b432635075ce246f09  compact-live/paced-host/io_process.py
+8dd5e8439a3f06c8c8d3895fe196a8b52e4dca0d782fe00012520f0367e4eb82  compact-live/order.tsv
+de886d881efd15d3a9053ac2f8f40559eade93f0f81f9a33b5d7c3884b8cd429  compact-live/paced-host/summary.json

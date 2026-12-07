@@ -10,6 +10,7 @@ from interventions import record
 from pipeline import Pipeline
 from evaluate_study import metrics
 from summary_stats import save_rows
+from publish_results import ARCH, INPUTS
 
 @torch.inference_mode()
 def evaluate(split):
@@ -64,7 +65,14 @@ def summarize():
                 low,high=np.percentile(100*(1-x[ix].mean(1)/y[ix].mean(1)),[2.5,97.5])
                 cols[tag+"_gain"]=100*(1-x.mean()/y.mean());cols[tag+"_low"]=low;cols[tag+"_high"]=high
             mse,psnr,ssim=old.mean(0)
-            rows.append(dict(split=split,model=name,checkpoint=key,frames=len(frames),families=len(old),mse=mse,psnr=psnr,ssim=ssim,best_new_arm=best,**cols))
+            kind, arm, _ = older["candidates"][key]["config"]
+            family = {"blind":"DeepBlind", "naf":"NAFNet", "gyro":"GyroDeblurNet", "wiener":"SharpStep", "end":"Сквозная сеть"}[kind]
+            inputs = "Картинка + датчики + команды" if kind=="end" else INPUTS["ABCD"[arm-1]]
+            rows.append(dict(split=split,model=name,checkpoint=key,frames=len(frames),families=len(old),
+                mse=mse,psnr=psnr,ssim=ssim,best_new_arm=best,**cols,archived_model=family,
+                archived_inputs=inputs,best_new_model="DeepBlind",best_new_inputs=INPUTS[best],
+                best_new_architecture=ARCH[lock["selected"][best]],full_new_inputs=INPUTS["D"],
+                full_new_architecture=ARCH[lock["selected"]["D"]]))
     save_rows(ROOT/"results"/"archived-comparison.csv",rows)
 if __name__=="__main__":
     if sys.argv[1]=="summarize":summarize()

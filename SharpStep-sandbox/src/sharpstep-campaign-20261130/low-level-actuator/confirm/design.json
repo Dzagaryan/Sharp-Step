@@ -1,0 +1,2968 @@
+{
+  "sample_hz": 200,
+  "control_hz": 50,
+  "warmup_s": 2,
+  "duration_s": 1.8,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "observer_transport_ms": 0,
+  "clips": [
+    {
+      "family": "confirm-001",
+      "clip_id": "confirm-001-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069001,
+      "initial_pose": {
+        "x": 0.0724,
+        "y": 0.03119,
+        "yaw": 0.04955
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28113,
+          -0.07981,
+          -0.42386
+        ],
+        [
+          1.8,
+          0.28113,
+          -0.07981,
+          -0.42386
+        ]
+      ]
+    },
+    {
+      "family": "confirm-001",
+      "clip_id": "confirm-001-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069001,
+      "initial_pose": {
+        "x": 0.0724,
+        "y": 0.03119,
+        "yaw": 0.04955
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28113,
+          -0.07981,
+          -0.42386
+        ],
+        [
+          1.8,
+          0.28113,
+          -0.07981,
+          -0.42386
+        ]
+      ]
+    },
+    {
+      "family": "confirm-002",
+      "clip_id": "confirm-002-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069002,
+      "initial_pose": {
+        "x": -0.06644,
+        "y": -0.14408,
+        "yaw": -0.12755
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47832,
+          -0.02215,
+          -0.09865
+        ],
+        [
+          1.8,
+          0.47832,
+          -0.02215,
+          -0.09865
+        ]
+      ]
+    },
+    {
+      "family": "confirm-002",
+      "clip_id": "confirm-002-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069002,
+      "initial_pose": {
+        "x": -0.06644,
+        "y": -0.14408,
+        "yaw": -0.12755
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47832,
+          -0.02215,
+          -0.09865
+        ],
+        [
+          1.8,
+          0.47832,
+          -0.02215,
+          -0.09865
+        ]
+      ]
+    },
+    {
+      "family": "confirm-003",
+      "clip_id": "confirm-003-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069003,
+      "initial_pose": {
+        "x": -0.12927,
+        "y": -0.13111,
+        "yaw": 0.20451
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48308,
+          -0.01026,
+          0.18349
+        ],
+        [
+          1.8,
+          0.48308,
+          -0.01026,
+          0.18349
+        ]
+      ]
+    },
+    {
+      "family": "confirm-003",
+      "clip_id": "confirm-003-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069003,
+      "initial_pose": {
+        "x": -0.12927,
+        "y": -0.13111,
+        "yaw": 0.20451
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.48308,
+          -0.01026,
+          0.18349
+        ],
+        [
+          1.8,
+          0.48308,
+          -0.01026,
+          0.18349
+        ]
+      ]
+    },
+    {
+      "family": "confirm-004",
+      "clip_id": "confirm-004-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069004,
+      "initial_pose": {
+        "x": 0.12346,
+        "y": -0.14837,
+        "yaw": 0.15514
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38039,
+          -0.03961,
+          -0.17589
+        ],
+        [
+          1.8,
+          0.38039,
+          -0.03961,
+          -0.17589
+        ]
+      ]
+    },
+    {
+      "family": "confirm-004",
+      "clip_id": "confirm-004-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069004,
+      "initial_pose": {
+        "x": 0.12346,
+        "y": -0.14837,
+        "yaw": 0.15514
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38039,
+          -0.03961,
+          -0.17589
+        ],
+        [
+          1.8,
+          0.38039,
+          -0.03961,
+          -0.17589
+        ]
+      ]
+    },
+    {
+      "family": "confirm-005",
+      "clip_id": "confirm-005-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069005,
+      "initial_pose": {
+        "x": 0.06985,
+        "y": 0.06997,
+        "yaw": 0.08894
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34753,
+          -0.05743,
+          -0.04463
+        ],
+        [
+          1.8,
+          0.34753,
+          -0.05743,
+          -0.04463
+        ]
+      ]
+    },
+    {
+      "family": "confirm-005",
+      "clip_id": "confirm-005-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069005,
+      "initial_pose": {
+        "x": 0.06985,
+        "y": 0.06997,
+        "yaw": 0.08894
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34753,
+          -0.05743,
+          -0.04463
+        ],
+        [
+          1.8,
+          0.34753,
+          -0.05743,
+          -0.04463
+        ]
+      ]
+    },
+    {
+      "family": "confirm-006",
+      "clip_id": "confirm-006-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069006,
+      "initial_pose": {
+        "x": 0.09499,
+        "y": -0.11866,
+        "yaw": -0.10552
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40917,
+          0.04844,
+          -0.21211
+        ],
+        [
+          1.8,
+          0.40917,
+          0.04844,
+          -0.21211
+        ]
+      ]
+    },
+    {
+      "family": "confirm-006",
+      "clip_id": "confirm-006-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069006,
+      "initial_pose": {
+        "x": 0.09499,
+        "y": -0.11866,
+        "yaw": -0.10552
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40917,
+          0.04844,
+          -0.21211
+        ],
+        [
+          1.8,
+          0.40917,
+          0.04844,
+          -0.21211
+        ]
+      ]
+    },
+    {
+      "family": "confirm-007",
+      "clip_id": "confirm-007-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069007,
+      "initial_pose": {
+        "x": 0.08334,
+        "y": -0.07417,
+        "yaw": -0.20348
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24482,
+          -0.07151,
+          -0.26525
+        ],
+        [
+          1.8,
+          0.24482,
+          -0.07151,
+          -0.26525
+        ]
+      ]
+    },
+    {
+      "family": "confirm-007",
+      "clip_id": "confirm-007-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069007,
+      "initial_pose": {
+        "x": 0.08334,
+        "y": -0.07417,
+        "yaw": -0.20348
+      },
+      "profile": "steady twist",
+      "fork": 1.14,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24482,
+          -0.07151,
+          -0.26525
+        ],
+        [
+          1.8,
+          0.24482,
+          -0.07151,
+          -0.26525
+        ]
+      ]
+    },
+    {
+      "family": "confirm-008",
+      "clip_id": "confirm-008-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069008,
+      "initial_pose": {
+        "x": -0.10975,
+        "y": 0.14325,
+        "yaw": -0.08266
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45902,
+          -0.03627,
+          0.40529
+        ],
+        [
+          1.8,
+          0.45902,
+          -0.03627,
+          0.40529
+        ]
+      ]
+    },
+    {
+      "family": "confirm-008",
+      "clip_id": "confirm-008-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069008,
+      "initial_pose": {
+        "x": -0.10975,
+        "y": 0.14325,
+        "yaw": -0.08266
+      },
+      "profile": "steady twist",
+      "fork": 1.28,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45902,
+          -0.03627,
+          0.40529
+        ],
+        [
+          1.8,
+          0.45902,
+          -0.03627,
+          0.40529
+        ]
+      ]
+    },
+    {
+      "family": "confirm-009",
+      "clip_id": "confirm-009-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069009,
+      "initial_pose": {
+        "x": -0.02928,
+        "y": 0.00138,
+        "yaw": 0.15688
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30804,
+          0.0801,
+          0.09009
+        ],
+        [
+          1.8,
+          0.30804,
+          0.0801,
+          0.09009
+        ]
+      ]
+    },
+    {
+      "family": "confirm-009",
+      "clip_id": "confirm-009-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069009,
+      "initial_pose": {
+        "x": -0.02928,
+        "y": 0.00138,
+        "yaw": 0.15688
+      },
+      "profile": "steady twist",
+      "fork": 1.42,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.30804,
+          0.0801,
+          0.09009
+        ],
+        [
+          1.8,
+          0.30804,
+          0.0801,
+          0.09009
+        ]
+      ]
+    },
+    {
+      "family": "confirm-010",
+      "clip_id": "confirm-010-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069010,
+      "initial_pose": {
+        "x": -0.08659,
+        "y": -0.07633,
+        "yaw": -0.03296
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45139,
+          -0.10715,
+          0.46121
+        ],
+        [
+          1.8,
+          0.45139,
+          -0.10715,
+          0.46121
+        ]
+      ]
+    },
+    {
+      "family": "confirm-010",
+      "clip_id": "confirm-010-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069010,
+      "initial_pose": {
+        "x": -0.08659,
+        "y": -0.07633,
+        "yaw": -0.03296
+      },
+      "profile": "steady twist",
+      "fork": 0.96,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.45139,
+          -0.10715,
+          0.46121
+        ],
+        [
+          1.8,
+          0.45139,
+          -0.10715,
+          0.46121
+        ]
+      ]
+    },
+    {
+      "family": "confirm-011",
+      "clip_id": "confirm-011-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069011,
+      "initial_pose": {
+        "x": -0.05041,
+        "y": -0.0629,
+        "yaw": 0.07662
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34769,
+          0.0713,
+          0.21813
+        ],
+        [
+          1.8,
+          0.34769,
+          0.0713,
+          0.21813
+        ]
+      ]
+    },
+    {
+      "family": "confirm-011",
+      "clip_id": "confirm-011-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069011,
+      "initial_pose": {
+        "x": -0.05041,
+        "y": -0.0629,
+        "yaw": 0.07662
+      },
+      "profile": "steady twist",
+      "fork": 1.1,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.34769,
+          0.0713,
+          0.21813
+        ],
+        [
+          1.8,
+          0.34769,
+          0.0713,
+          0.21813
+        ]
+      ]
+    },
+    {
+      "family": "confirm-012",
+      "clip_id": "confirm-012-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069012,
+      "initial_pose": {
+        "x": -0.10734,
+        "y": 0.00362,
+        "yaw": -0.15264
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40256,
+          0.00345,
+          0.08644
+        ],
+        [
+          1.8,
+          0.40256,
+          0.00345,
+          0.08644
+        ]
+      ]
+    },
+    {
+      "family": "confirm-012",
+      "clip_id": "confirm-012-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069012,
+      "initial_pose": {
+        "x": -0.10734,
+        "y": 0.00362,
+        "yaw": -0.15264
+      },
+      "profile": "steady twist",
+      "fork": 1.24,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40256,
+          0.00345,
+          0.08644
+        ],
+        [
+          1.8,
+          0.40256,
+          0.00345,
+          0.08644
+        ]
+      ]
+    },
+    {
+      "family": "confirm-013",
+      "clip_id": "confirm-013-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069013,
+      "initial_pose": {
+        "x": 0.12555,
+        "y": 0.01756,
+        "yaw": -0.0249
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29683,
+          0.10346,
+          0.46965
+        ],
+        [
+          1.8,
+          0.29683,
+          0.10346,
+          0.46965
+        ]
+      ]
+    },
+    {
+      "family": "confirm-013",
+      "clip_id": "confirm-013-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069013,
+      "initial_pose": {
+        "x": 0.12555,
+        "y": 0.01756,
+        "yaw": -0.0249
+      },
+      "profile": "steady twist",
+      "fork": 1.38,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.29683,
+          0.10346,
+          0.46965
+        ],
+        [
+          1.8,
+          0.29683,
+          0.10346,
+          0.46965
+        ]
+      ]
+    },
+    {
+      "family": "confirm-014",
+      "clip_id": "confirm-014-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069014,
+      "initial_pose": {
+        "x": -0.00703,
+        "y": -0.03069,
+        "yaw": 0.06072
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28285,
+          -0.00735,
+          -0.11758
+        ],
+        [
+          1.8,
+          0.28285,
+          -0.00735,
+          -0.11758
+        ]
+      ]
+    },
+    {
+      "family": "confirm-014",
+      "clip_id": "confirm-014-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069014,
+      "initial_pose": {
+        "x": -0.00703,
+        "y": -0.03069,
+        "yaw": 0.06072
+      },
+      "profile": "steady twist",
+      "fork": 0.92,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28285,
+          -0.00735,
+          -0.11758
+        ],
+        [
+          1.8,
+          0.28285,
+          -0.00735,
+          -0.11758
+        ]
+      ]
+    },
+    {
+      "family": "confirm-015",
+      "clip_id": "confirm-015-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069015,
+      "initial_pose": {
+        "x": 0.03656,
+        "y": 0.09072,
+        "yaw": 0.00482
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24922,
+          -0.07395,
+          -0.27179
+        ],
+        [
+          1.8,
+          0.24922,
+          -0.07395,
+          -0.27179
+        ]
+      ]
+    },
+    {
+      "family": "confirm-015",
+      "clip_id": "confirm-015-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069015,
+      "initial_pose": {
+        "x": 0.03656,
+        "y": 0.09072,
+        "yaw": 0.00482
+      },
+      "profile": "steady twist",
+      "fork": 1.06,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.24922,
+          -0.07395,
+          -0.27179
+        ],
+        [
+          1.8,
+          0.24922,
+          -0.07395,
+          -0.27179
+        ]
+      ]
+    },
+    {
+      "family": "confirm-016",
+      "clip_id": "confirm-016-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069016,
+      "initial_pose": {
+        "x": 0.09183,
+        "y": -0.12867,
+        "yaw": 0.067
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40653,
+          -0.0629,
+          0.02995
+        ],
+        [
+          1.8,
+          0.40653,
+          -0.0629,
+          0.02995
+        ]
+      ]
+    },
+    {
+      "family": "confirm-016",
+      "clip_id": "confirm-016-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069016,
+      "initial_pose": {
+        "x": 0.09183,
+        "y": -0.12867,
+        "yaw": 0.067
+      },
+      "profile": "steady twist",
+      "fork": 1.2,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.40653,
+          -0.0629,
+          0.02995
+        ],
+        [
+          1.8,
+          0.40653,
+          -0.0629,
+          0.02995
+        ]
+      ]
+    },
+    {
+      "family": "confirm-017",
+      "clip_id": "confirm-017-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069017,
+      "initial_pose": {
+        "x": -0.03362,
+        "y": -0.12503,
+        "yaw": -0.08786
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38412,
+          -0.07586,
+          -0.33468
+        ],
+        [
+          1.8,
+          0.38412,
+          -0.07586,
+          -0.33468
+        ]
+      ]
+    },
+    {
+      "family": "confirm-017",
+      "clip_id": "confirm-017-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069017,
+      "initial_pose": {
+        "x": -0.03362,
+        "y": -0.12503,
+        "yaw": -0.08786
+      },
+      "profile": "steady twist",
+      "fork": 1.34,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.38412,
+          -0.07586,
+          -0.33468
+        ],
+        [
+          1.8,
+          0.38412,
+          -0.07586,
+          -0.33468
+        ]
+      ]
+    },
+    {
+      "family": "confirm-018",
+      "clip_id": "confirm-018-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069018,
+      "initial_pose": {
+        "x": 0.00039,
+        "y": 0.01635,
+        "yaw": 0.20517
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26806,
+          -0.06571,
+          0.33345
+        ],
+        [
+          1.8,
+          0.26806,
+          -0.06571,
+          0.33345
+        ]
+      ]
+    },
+    {
+      "family": "confirm-018",
+      "clip_id": "confirm-018-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069018,
+      "initial_pose": {
+        "x": 0.00039,
+        "y": 0.01635,
+        "yaw": 0.20517
+      },
+      "profile": "steady twist",
+      "fork": 1.48,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26806,
+          -0.06571,
+          0.33345
+        ],
+        [
+          1.8,
+          0.26806,
+          -0.06571,
+          0.33345
+        ]
+      ]
+    },
+    {
+      "family": "confirm-019",
+      "clip_id": "confirm-019-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069019,
+      "initial_pose": {
+        "x": 0.07664,
+        "y": -0.11042,
+        "yaw": -0.03689
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54294,
+          0.07006,
+          -0.06439
+        ],
+        [
+          1.8,
+          0.54294,
+          0.07006,
+          -0.06439
+        ]
+      ]
+    },
+    {
+      "family": "confirm-019",
+      "clip_id": "confirm-019-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069019,
+      "initial_pose": {
+        "x": 0.07664,
+        "y": -0.11042,
+        "yaw": -0.03689
+      },
+      "profile": "steady twist",
+      "fork": 1.02,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54294,
+          0.07006,
+          -0.06439
+        ],
+        [
+          1.8,
+          0.54294,
+          0.07006,
+          -0.06439
+        ]
+      ]
+    },
+    {
+      "family": "confirm-020",
+      "clip_id": "confirm-020-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069020,
+      "initial_pose": {
+        "x": 0.13138,
+        "y": -0.09785,
+        "yaw": -0.08984
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.37267,
+          0.00304,
+          0.45776
+        ],
+        [
+          1.8,
+          0.37267,
+          0.00304,
+          0.45776
+        ]
+      ]
+    },
+    {
+      "family": "confirm-020",
+      "clip_id": "confirm-020-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069020,
+      "initial_pose": {
+        "x": 0.13138,
+        "y": -0.09785,
+        "yaw": -0.08984
+      },
+      "profile": "steady twist",
+      "fork": 1.16,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.37267,
+          0.00304,
+          0.45776
+        ],
+        [
+          1.8,
+          0.37267,
+          0.00304,
+          0.45776
+        ]
+      ]
+    },
+    {
+      "family": "confirm-021",
+      "clip_id": "confirm-021-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069021,
+      "initial_pose": {
+        "x": -0.06254,
+        "y": -0.146,
+        "yaw": -0.11775
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53272,
+          0.00805,
+          0.37938
+        ],
+        [
+          1.8,
+          0.53272,
+          0.00805,
+          0.37938
+        ]
+      ]
+    },
+    {
+      "family": "confirm-021",
+      "clip_id": "confirm-021-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069021,
+      "initial_pose": {
+        "x": -0.06254,
+        "y": -0.146,
+        "yaw": -0.11775
+      },
+      "profile": "steady twist",
+      "fork": 1.3,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.53272,
+          0.00805,
+          0.37938
+        ],
+        [
+          1.8,
+          0.53272,
+          0.00805,
+          0.37938
+        ]
+      ]
+    },
+    {
+      "family": "confirm-022",
+      "clip_id": "confirm-022-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069022,
+      "initial_pose": {
+        "x": -0.09188,
+        "y": 0.1331,
+        "yaw": -0.10991
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27991,
+          0.02454,
+          0.31224
+        ],
+        [
+          1.8,
+          0.27991,
+          0.02454,
+          0.31224
+        ]
+      ]
+    },
+    {
+      "family": "confirm-022",
+      "clip_id": "confirm-022-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069022,
+      "initial_pose": {
+        "x": -0.09188,
+        "y": 0.1331,
+        "yaw": -0.10991
+      },
+      "profile": "steady twist",
+      "fork": 1.44,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.27991,
+          0.02454,
+          0.31224
+        ],
+        [
+          1.8,
+          0.27991,
+          0.02454,
+          0.31224
+        ]
+      ]
+    },
+    {
+      "family": "confirm-023",
+      "clip_id": "confirm-023-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069023,
+      "initial_pose": {
+        "x": 0.09591,
+        "y": 0.08727,
+        "yaw": 0.07859
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46606,
+          0.05423,
+          -0.35796
+        ],
+        [
+          1.8,
+          0.46606,
+          0.05423,
+          -0.35796
+        ]
+      ]
+    },
+    {
+      "family": "confirm-023",
+      "clip_id": "confirm-023-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069023,
+      "initial_pose": {
+        "x": 0.09591,
+        "y": 0.08727,
+        "yaw": 0.07859
+      },
+      "profile": "steady twist",
+      "fork": 0.98,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46606,
+          0.05423,
+          -0.35796
+        ],
+        [
+          1.8,
+          0.46606,
+          0.05423,
+          -0.35796
+        ]
+      ]
+    },
+    {
+      "family": "confirm-024",
+      "clip_id": "confirm-024-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069024,
+      "initial_pose": {
+        "x": -0.06702,
+        "y": 0.03193,
+        "yaw": 0.18012
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39541,
+          0.06265,
+          0.30689
+        ],
+        [
+          1.8,
+          0.39541,
+          0.06265,
+          0.30689
+        ]
+      ]
+    },
+    {
+      "family": "confirm-024",
+      "clip_id": "confirm-024-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069024,
+      "initial_pose": {
+        "x": -0.06702,
+        "y": 0.03193,
+        "yaw": 0.18012
+      },
+      "profile": "steady twist",
+      "fork": 1.12,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39541,
+          0.06265,
+          0.30689
+        ],
+        [
+          1.8,
+          0.39541,
+          0.06265,
+          0.30689
+        ]
+      ]
+    },
+    {
+      "family": "confirm-025",
+      "clip_id": "confirm-025-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069025,
+      "initial_pose": {
+        "x": -0.10229,
+        "y": 0.00519,
+        "yaw": -0.14341
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32425,
+          -0.0622,
+          0.39685
+        ],
+        [
+          1.8,
+          0.32425,
+          -0.0622,
+          0.39685
+        ]
+      ]
+    },
+    {
+      "family": "confirm-025",
+      "clip_id": "confirm-025-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069025,
+      "initial_pose": {
+        "x": -0.10229,
+        "y": 0.00519,
+        "yaw": -0.14341
+      },
+      "profile": "steady twist",
+      "fork": 1.26,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.32425,
+          -0.0622,
+          0.39685
+        ],
+        [
+          1.8,
+          0.32425,
+          -0.0622,
+          0.39685
+        ]
+      ]
+    },
+    {
+      "family": "confirm-026",
+      "clip_id": "confirm-026-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069026,
+      "initial_pose": {
+        "x": 0.03671,
+        "y": -0.12021,
+        "yaw": 0.0281
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2953,
+          0.10563,
+          0.02132
+        ],
+        [
+          1.8,
+          0.2953,
+          0.10563,
+          0.02132
+        ]
+      ]
+    },
+    {
+      "family": "confirm-026",
+      "clip_id": "confirm-026-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069026,
+      "initial_pose": {
+        "x": 0.03671,
+        "y": -0.12021,
+        "yaw": 0.0281
+      },
+      "profile": "steady twist",
+      "fork": 1.4,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.2953,
+          0.10563,
+          0.02132
+        ],
+        [
+          1.8,
+          0.2953,
+          0.10563,
+          0.02132
+        ]
+      ]
+    },
+    {
+      "family": "confirm-027",
+      "clip_id": "confirm-027-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069027,
+      "initial_pose": {
+        "x": -0.07859,
+        "y": -0.13978,
+        "yaw": 0.12979
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4638,
+          -0.06006,
+          -0.3887
+        ],
+        [
+          1.8,
+          0.4638,
+          -0.06006,
+          -0.3887
+        ]
+      ]
+    },
+    {
+      "family": "confirm-027",
+      "clip_id": "confirm-027-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069027,
+      "initial_pose": {
+        "x": -0.07859,
+        "y": -0.13978,
+        "yaw": 0.12979
+      },
+      "profile": "steady twist",
+      "fork": 0.94,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4638,
+          -0.06006,
+          -0.3887
+        ],
+        [
+          1.8,
+          0.4638,
+          -0.06006,
+          -0.3887
+        ]
+      ]
+    },
+    {
+      "family": "confirm-028",
+      "clip_id": "confirm-028-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069028,
+      "initial_pose": {
+        "x": -0.04691,
+        "y": -0.03047,
+        "yaw": -0.00591
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46668,
+          0.08633,
+          -0.41461
+        ],
+        [
+          1.8,
+          0.46668,
+          0.08633,
+          -0.41461
+        ]
+      ]
+    },
+    {
+      "family": "confirm-028",
+      "clip_id": "confirm-028-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069028,
+      "initial_pose": {
+        "x": -0.04691,
+        "y": -0.03047,
+        "yaw": -0.00591
+      },
+      "profile": "steady twist",
+      "fork": 1.08,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.46668,
+          0.08633,
+          -0.41461
+        ],
+        [
+          1.8,
+          0.46668,
+          0.08633,
+          -0.41461
+        ]
+      ]
+    },
+    {
+      "family": "confirm-029",
+      "clip_id": "confirm-029-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069029,
+      "initial_pose": {
+        "x": -0.08346,
+        "y": -0.00925,
+        "yaw": 0.21368
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4576,
+          0.09927,
+          0.05346
+        ],
+        [
+          1.8,
+          0.4576,
+          0.09927,
+          0.05346
+        ]
+      ]
+    },
+    {
+      "family": "confirm-029",
+      "clip_id": "confirm-029-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069029,
+      "initial_pose": {
+        "x": -0.08346,
+        "y": -0.00925,
+        "yaw": 0.21368
+      },
+      "profile": "steady twist",
+      "fork": 1.22,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4576,
+          0.09927,
+          0.05346
+        ],
+        [
+          1.8,
+          0.4576,
+          0.09927,
+          0.05346
+        ]
+      ]
+    },
+    {
+      "family": "confirm-030",
+      "clip_id": "confirm-030-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069030,
+      "initial_pose": {
+        "x": -0.12653,
+        "y": -0.12299,
+        "yaw": 0.06568
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47322,
+          0.08222,
+          0.16164
+        ],
+        [
+          1.8,
+          0.47322,
+          0.08222,
+          0.16164
+        ]
+      ]
+    },
+    {
+      "family": "confirm-030",
+      "clip_id": "confirm-030-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069030,
+      "initial_pose": {
+        "x": -0.12653,
+        "y": -0.12299,
+        "yaw": 0.06568
+      },
+      "profile": "steady twist",
+      "fork": 1.36,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.47322,
+          0.08222,
+          0.16164
+        ],
+        [
+          1.8,
+          0.47322,
+          0.08222,
+          0.16164
+        ]
+      ]
+    },
+    {
+      "family": "confirm-031",
+      "clip_id": "confirm-031-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069031,
+      "initial_pose": {
+        "x": -0.05736,
+        "y": -0.03824,
+        "yaw": 0.15451
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26517,
+          0.00491,
+          0.17278
+        ],
+        [
+          1.8,
+          0.26517,
+          0.00491,
+          0.17278
+        ]
+      ]
+    },
+    {
+      "family": "confirm-031",
+      "clip_id": "confirm-031-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069031,
+      "initial_pose": {
+        "x": -0.05736,
+        "y": -0.03824,
+        "yaw": 0.15451
+      },
+      "profile": "steady twist",
+      "fork": 0.9,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26517,
+          0.00491,
+          0.17278
+        ],
+        [
+          1.8,
+          0.26517,
+          0.00491,
+          0.17278
+        ]
+      ]
+    },
+    {
+      "family": "confirm-032",
+      "clip_id": "confirm-032-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069032,
+      "initial_pose": {
+        "x": -0.10357,
+        "y": -0.04767,
+        "yaw": -0.15521
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4057,
+          -0.10324,
+          -0.20894
+        ],
+        [
+          1.8,
+          0.4057,
+          -0.10324,
+          -0.20894
+        ]
+      ]
+    },
+    {
+      "family": "confirm-032",
+      "clip_id": "confirm-032-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069032,
+      "initial_pose": {
+        "x": -0.10357,
+        "y": -0.04767,
+        "yaw": -0.15521
+      },
+      "profile": "steady twist",
+      "fork": 1.04,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.4057,
+          -0.10324,
+          -0.20894
+        ],
+        [
+          1.8,
+          0.4057,
+          -0.10324,
+          -0.20894
+        ]
+      ]
+    },
+    {
+      "family": "confirm-033",
+      "clip_id": "confirm-033-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069033,
+      "initial_pose": {
+        "x": 0.13216,
+        "y": 0.08034,
+        "yaw": 0.17867
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28601,
+          0.09245,
+          0.37915
+        ],
+        [
+          1.8,
+          0.28601,
+          0.09245,
+          0.37915
+        ]
+      ]
+    },
+    {
+      "family": "confirm-033",
+      "clip_id": "confirm-033-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069033,
+      "initial_pose": {
+        "x": 0.13216,
+        "y": 0.08034,
+        "yaw": 0.17867
+      },
+      "profile": "steady twist",
+      "fork": 1.18,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.28601,
+          0.09245,
+          0.37915
+        ],
+        [
+          1.8,
+          0.28601,
+          0.09245,
+          0.37915
+        ]
+      ]
+    },
+    {
+      "family": "confirm-034",
+      "clip_id": "confirm-034-policy",
+      "branch": "policy",
+      "surface": "flat",
+      "seed": 110069034,
+      "initial_pose": {
+        "x": 0.03556,
+        "y": -0.04536,
+        "yaw": 0.18169
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39304,
+          -0.10431,
+          -0.30532
+        ],
+        [
+          1.8,
+          0.39304,
+          -0.10431,
+          -0.30532
+        ]
+      ]
+    },
+    {
+      "family": "confirm-034",
+      "clip_id": "confirm-034-hold",
+      "branch": "hold",
+      "surface": "flat",
+      "seed": 110069034,
+      "initial_pose": {
+        "x": 0.03556,
+        "y": -0.04536,
+        "yaw": 0.18169
+      },
+      "profile": "steady twist",
+      "fork": 1.32,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.39304,
+          -0.10431,
+          -0.30532
+        ],
+        [
+          1.8,
+          0.39304,
+          -0.10431,
+          -0.30532
+        ]
+      ]
+    },
+    {
+      "family": "confirm-035",
+      "clip_id": "confirm-035-policy",
+      "branch": "policy",
+      "surface": "wave",
+      "seed": 110069035,
+      "initial_pose": {
+        "x": 0.14378,
+        "y": -0.09409,
+        "yaw": 0.10714
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26161,
+          -0.0344,
+          0.07358
+        ],
+        [
+          1.8,
+          0.26161,
+          -0.0344,
+          0.07358
+        ]
+      ]
+    },
+    {
+      "family": "confirm-035",
+      "clip_id": "confirm-035-hold",
+      "branch": "hold",
+      "surface": "wave",
+      "seed": 110069035,
+      "initial_pose": {
+        "x": 0.14378,
+        "y": -0.09409,
+        "yaw": 0.10714
+      },
+      "profile": "steady twist",
+      "fork": 1.46,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.26161,
+          -0.0344,
+          0.07358
+        ],
+        [
+          1.8,
+          0.26161,
+          -0.0344,
+          0.07358
+        ]
+      ]
+    },
+    {
+      "family": "confirm-036",
+      "clip_id": "confirm-036-policy",
+      "branch": "policy",
+      "surface": "uneven",
+      "seed": 110069036,
+      "initial_pose": {
+        "x": -0.05635,
+        "y": 0.06237,
+        "yaw": -0.10124
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54046,
+          -0.09459,
+          -0.24401
+        ],
+        [
+          1.8,
+          0.54046,
+          -0.09459,
+          -0.24401
+        ]
+      ]
+    },
+    {
+      "family": "confirm-036",
+      "clip_id": "confirm-036-hold",
+      "branch": "hold",
+      "surface": "uneven",
+      "seed": 110069036,
+      "initial_pose": {
+        "x": -0.05635,
+        "y": 0.06237,
+        "yaw": -0.10124
+      },
+      "profile": "steady twist",
+      "fork": 1.0,
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0.0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0.54046,
+          -0.09459,
+          -0.24401
+        ],
+        [
+          1.8,
+          0.54046,
+          -0.09459,
+          -0.24401
+        ]
+      ]
+    }
+  ],
+  "order": [
+    "confirm-002-policy",
+    "confirm-035-hold",
+    "confirm-029-policy",
+    "confirm-029-hold",
+    "confirm-010-policy",
+    "confirm-034-hold",
+    "confirm-007-policy",
+    "confirm-035-policy",
+    "confirm-021-policy",
+    "confirm-011-policy",
+    "confirm-033-policy",
+    "confirm-023-hold",
+    "confirm-012-hold",
+    "confirm-024-hold",
+    "confirm-017-hold",
+    "confirm-008-policy",
+    "confirm-004-hold",
+    "confirm-022-policy",
+    "confirm-024-policy",
+    "confirm-021-hold",
+    "confirm-036-hold",
+    "confirm-034-policy",
+    "confirm-005-policy",
+    "confirm-015-policy",
+    "confirm-016-hold",
+    "confirm-002-hold",
+    "confirm-006-hold",
+    "confirm-023-policy",
+    "confirm-015-hold",
+    "confirm-004-policy",
+    "confirm-018-hold",
+    "confirm-025-hold",
+    "confirm-001-policy",
+    "confirm-018-policy",
+    "confirm-009-policy",
+    "confirm-007-hold",
+    "confirm-025-policy",
+    "confirm-014-hold",
+    "confirm-019-policy",
+    "confirm-020-hold",
+    "confirm-028-policy",
+    "confirm-031-hold",
+    "confirm-028-hold",
+    "confirm-005-hold",
+    "confirm-009-hold",
+    "confirm-033-hold",
+    "confirm-032-policy",
+    "confirm-006-policy",
+    "confirm-003-hold",
+    "confirm-030-policy",
+    "confirm-027-hold",
+    "confirm-026-policy",
+    "confirm-022-hold",
+    "confirm-008-hold",
+    "confirm-027-policy",
+    "confirm-030-hold",
+    "confirm-013-policy",
+    "confirm-014-policy",
+    "confirm-001-hold",
+    "confirm-013-hold",
+    "confirm-020-policy",
+    "confirm-012-policy",
+    "confirm-003-policy",
+    "confirm-016-policy",
+    "confirm-011-hold",
+    "confirm-031-policy",
+    "confirm-010-hold",
+    "confirm-026-hold",
+    "confirm-036-policy",
+    "confirm-017-policy",
+    "confirm-032-hold",
+    "confirm-019-hold"
+  ]
+}

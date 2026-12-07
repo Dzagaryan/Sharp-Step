@@ -1,0 +1,9 @@
+4483d6952ae31fec53cd5420531b465ba4987fe6a95c33aeb24b4d12ce1c4de0  REGISTRATION.md
+f3a6c4e2248f3b604bc5ee1760b9762d8b93eabfec6f669014c202e932869ed7  design.py
+b8574c34d4f34190f27a9c7383980942d7b819a0a6c718bc624eb30d9ca2ce1a  design.json
+cf83282853ce4e34d13791243f731cb538c40f141e237c688126d6588eb7546f  selected.json
+ab324156b292366694baf9e5b8151a0759028a1ca16b61feb8b900d9987d9f89  registered-utc.txt
+05d1d1d1248728b18dc68ee1ad130cd417e3bdc78c54937e2f11059ddb61a22c  ../north-star-acquisition-confirm-v1/completed.sha256
+d3bae6ff7c2036640163758f2461453052f1fdbae67f5ac7bdc16ee80c8edc62  ../north-star-acquisition-confirm-audit-v1/CLOCK_FLOOR.md
+36b1679e2f802e1abd995f49ba2b4c350aa74099384ce96ab079ec6cb700b0c8  ../north-star-acquisition-confirm-audit-v1/clock-floor.json
+e957bb68cce1d533a4bc34154e22fafbd083dd5e87364fcafd7ed43e29a592fc  ../north-star-acquisition-live-dev-v1/integration.sha256

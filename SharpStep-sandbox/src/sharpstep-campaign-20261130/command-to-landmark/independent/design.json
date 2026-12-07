@@ -1,0 +1,8487 @@
+{
+ "width": 384,
+ "height": 216,
+ "fps": 30,
+ "sample_hz": 200,
+ "control_hz": 50,
+ "warmup_s": 2,
+ "duration_s": 5,
+ "camera_offset_m": [
+  0.15,
+  0,
+  0.15
+ ],
+ "observer_transport_ms": 0,
+ "train_q75_px192": 1.9910740651307515,
+ "subframes": 48,
+ "light_electrons_per_white_8ms": 1000,
+ "frames": 150,
+ "master_seed": 385762,
+ "clips": [
+  {
+   "clip_id": "visual-fork-01-keep",
+   "family": "visual-fork-01",
+   "seed": 96782001,
+   "scene_seed": 97782001,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.1867,
+    "y": 0.140454,
+    "yaw": 0.006205
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.276,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.24,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.59,
+     0.345,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.745
+   },
+   "prefix_yaw_rad_s": 0.745
+  },
+  {
+   "clip_id": "visual-fork-01-zero",
+   "family": "visual-fork-01",
+   "seed": 96782001,
+   "scene_seed": 97782001,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.1867,
+    "y": 0.140454,
+    "yaw": 0.006205
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.276,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.24,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.59,
+     0.345,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.745
+  },
+  {
+   "clip_id": "visual-fork-01-reverse",
+   "family": "visual-fork-01",
+   "seed": 96782001,
+   "scene_seed": 97782001,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.1867,
+    "y": 0.140454,
+    "yaw": 0.006205
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.276,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.24,
+     0.345,
+     0,
+     0.745
+    ],
+    [
+     2.59,
+     0.345,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.745
+   },
+   "prefix_yaw_rad_s": 0.745
+  },
+  {
+   "clip_id": "visual-fork-02-keep",
+   "family": "visual-fork-02",
+   "seed": 96782002,
+   "scene_seed": 97782002,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.026827,
+    "y": 0.017574,
+    "yaw": 0.125124
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.3,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.65,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.771
+   },
+   "prefix_yaw_rad_s": -0.771
+  },
+  {
+   "clip_id": "visual-fork-02-zero",
+   "family": "visual-fork-02",
+   "seed": 96782002,
+   "scene_seed": 97782002,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.026827,
+    "y": 0.017574,
+    "yaw": 0.125124
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.3,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.65,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.771
+  },
+  {
+   "clip_id": "visual-fork-02-reverse",
+   "family": "visual-fork-02",
+   "seed": 96782002,
+   "scene_seed": 97782002,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.026827,
+    "y": 0.017574,
+    "yaw": 0.125124
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.3,
+     0.375,
+     0,
+     -0.771
+    ],
+    [
+     2.65,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.771
+   },
+   "prefix_yaw_rad_s": -0.771
+  },
+  {
+   "clip_id": "visual-fork-03-keep",
+   "family": "visual-fork-03",
+   "seed": 96782003,
+   "scene_seed": 97782003,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.19717,
+    "y": -0.060311,
+    "yaw": -0.087071
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2824,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.46,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.81,
+     0.353,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.716
+   },
+   "prefix_yaw_rad_s": 0.716
+  },
+  {
+   "clip_id": "visual-fork-03-zero",
+   "family": "visual-fork-03",
+   "seed": 96782003,
+   "scene_seed": 97782003,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.19717,
+    "y": -0.060311,
+    "yaw": -0.087071
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2824,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.46,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.81,
+     0.353,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.716
+  },
+  {
+   "clip_id": "visual-fork-03-reverse",
+   "family": "visual-fork-03",
+   "seed": 96782003,
+   "scene_seed": 97782003,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.19717,
+    "y": -0.060311,
+    "yaw": -0.087071
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2824,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.46,
+     0.353,
+     0,
+     0.716
+    ],
+    [
+     2.81,
+     0.353,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.716
+   },
+   "prefix_yaw_rad_s": 0.716
+  },
+  {
+   "clip_id": "visual-fork-04-keep",
+   "family": "visual-fork-04",
+   "seed": 96782004,
+   "scene_seed": 97782004,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.129274,
+    "y": -0.123676,
+    "yaw": -0.132877
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.2,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.55,
+     0.44,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.715
+   },
+   "prefix_yaw_rad_s": -0.715
+  },
+  {
+   "clip_id": "visual-fork-04-zero",
+   "family": "visual-fork-04",
+   "seed": 96782004,
+   "scene_seed": 97782004,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.129274,
+    "y": -0.123676,
+    "yaw": -0.132877
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.2,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.55,
+     0.44,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.715
+  },
+  {
+   "clip_id": "visual-fork-04-reverse",
+   "family": "visual-fork-04",
+   "seed": 96782004,
+   "scene_seed": 97782004,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.129274,
+    "y": -0.123676,
+    "yaw": -0.132877
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.2,
+     0.44,
+     0,
+     -0.715
+    ],
+    [
+     2.55,
+     0.44,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.715
+   },
+   "prefix_yaw_rad_s": -0.715
+  },
+  {
+   "clip_id": "visual-fork-05-keep",
+   "family": "visual-fork-05",
+   "seed": 96782005,
+   "scene_seed": 97782005,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.112089,
+    "y": 0.033703,
+    "yaw": 0.018044
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.36,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.71,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.704
+   },
+   "prefix_yaw_rad_s": 0.704
+  },
+  {
+   "clip_id": "visual-fork-05-zero",
+   "family": "visual-fork-05",
+   "seed": 96782005,
+   "scene_seed": 97782005,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.112089,
+    "y": 0.033703,
+    "yaw": 0.018044
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.36,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.71,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.704
+  },
+  {
+   "clip_id": "visual-fork-05-reverse",
+   "family": "visual-fork-05",
+   "seed": 96782005,
+   "scene_seed": 97782005,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.112089,
+    "y": 0.033703,
+    "yaw": 0.018044
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.36,
+     0.375,
+     0,
+     0.704
+    ],
+    [
+     2.71,
+     0.375,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.704
+   },
+   "prefix_yaw_rad_s": 0.704
+  },
+  {
+   "clip_id": "visual-fork-06-keep",
+   "family": "visual-fork-06",
+   "seed": 96782006,
+   "scene_seed": 97782006,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.088542,
+    "y": -0.102336,
+    "yaw": -0.009991
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3592,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.44,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.79,
+     0.449,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.728
+   },
+   "prefix_yaw_rad_s": -0.728
+  },
+  {
+   "clip_id": "visual-fork-06-zero",
+   "family": "visual-fork-06",
+   "seed": 96782006,
+   "scene_seed": 97782006,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.088542,
+    "y": -0.102336,
+    "yaw": -0.009991
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3592,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.44,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.79,
+     0.449,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.728
+  },
+  {
+   "clip_id": "visual-fork-06-reverse",
+   "family": "visual-fork-06",
+   "seed": 96782006,
+   "scene_seed": 97782006,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.088542,
+    "y": -0.102336,
+    "yaw": -0.009991
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3592,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.44,
+     0.449,
+     0,
+     -0.728
+    ],
+    [
+     2.79,
+     0.449,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.728
+   },
+   "prefix_yaw_rad_s": -0.728
+  },
+  {
+   "clip_id": "visual-fork-07-keep",
+   "family": "visual-fork-07",
+   "seed": 96782007,
+   "scene_seed": 97782007,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.144704,
+    "y": -0.137178,
+    "yaw": 0.161418
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3568,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.26,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.61,
+     0.446,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.791
+   },
+   "prefix_yaw_rad_s": 0.791
+  },
+  {
+   "clip_id": "visual-fork-07-zero",
+   "family": "visual-fork-07",
+   "seed": 96782007,
+   "scene_seed": 97782007,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.144704,
+    "y": -0.137178,
+    "yaw": 0.161418
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3568,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.26,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.61,
+     0.446,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.791
+  },
+  {
+   "clip_id": "visual-fork-07-reverse",
+   "family": "visual-fork-07",
+   "seed": 96782007,
+   "scene_seed": 97782007,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.144704,
+    "y": -0.137178,
+    "yaw": 0.161418
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3568,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.26,
+     0.446,
+     0,
+     0.791
+    ],
+    [
+     2.61,
+     0.446,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.791
+   },
+   "prefix_yaw_rad_s": 0.791
+  },
+  {
+   "clip_id": "visual-fork-08-keep",
+   "family": "visual-fork-08",
+   "seed": 96782008,
+   "scene_seed": 97782008,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.174324,
+    "y": 0.043551,
+    "yaw": 0.06799
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.34,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.69,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.8
+   },
+   "prefix_yaw_rad_s": -0.8
+  },
+  {
+   "clip_id": "visual-fork-08-zero",
+   "family": "visual-fork-08",
+   "seed": 96782008,
+   "scene_seed": 97782008,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.174324,
+    "y": 0.043551,
+    "yaw": 0.06799
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.34,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.69,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.8
+  },
+  {
+   "clip_id": "visual-fork-08-reverse",
+   "family": "visual-fork-08",
+   "seed": 96782008,
+   "scene_seed": 97782008,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.174324,
+    "y": 0.043551,
+    "yaw": 0.06799
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.34,
+     0.342,
+     0,
+     -0.8
+    ],
+    [
+     2.69,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.8
+   },
+   "prefix_yaw_rad_s": -0.8
+  },
+  {
+   "clip_id": "visual-fork-09-keep",
+   "family": "visual-fork-09",
+   "seed": 96782009,
+   "scene_seed": 97782009,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.012874,
+    "y": 0.034246,
+    "yaw": 0.128971
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2928,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.4,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.75,
+     0.366,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.73
+   },
+   "prefix_yaw_rad_s": 0.73
+  },
+  {
+   "clip_id": "visual-fork-09-zero",
+   "family": "visual-fork-09",
+   "seed": 96782009,
+   "scene_seed": 97782009,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.012874,
+    "y": 0.034246,
+    "yaw": 0.128971
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2928,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.4,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.75,
+     0.366,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.73
+  },
+  {
+   "clip_id": "visual-fork-09-reverse",
+   "family": "visual-fork-09",
+   "seed": 96782009,
+   "scene_seed": 97782009,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.012874,
+    "y": 0.034246,
+    "yaw": 0.128971
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2928,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.4,
+     0.366,
+     0,
+     0.73
+    ],
+    [
+     2.75,
+     0.366,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.73
+   },
+   "prefix_yaw_rad_s": 0.73
+  },
+  {
+   "clip_id": "visual-fork-10-keep",
+   "family": "visual-fork-10",
+   "seed": 96782010,
+   "scene_seed": 97782010,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.047856,
+    "y": 0.150394,
+    "yaw": -0.170421
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.284,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.34,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.69,
+     0.355,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.832
+   },
+   "prefix_yaw_rad_s": -0.832
+  },
+  {
+   "clip_id": "visual-fork-10-zero",
+   "family": "visual-fork-10",
+   "seed": 96782010,
+   "scene_seed": 97782010,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.047856,
+    "y": 0.150394,
+    "yaw": -0.170421
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.284,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.34,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.69,
+     0.355,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.832
+  },
+  {
+   "clip_id": "visual-fork-10-reverse",
+   "family": "visual-fork-10",
+   "seed": 96782010,
+   "scene_seed": 97782010,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.047856,
+    "y": 0.150394,
+    "yaw": -0.170421
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.284,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.34,
+     0.355,
+     0,
+     -0.832
+    ],
+    [
+     2.69,
+     0.355,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.832
+   },
+   "prefix_yaw_rad_s": -0.832
+  },
+  {
+   "clip_id": "visual-fork-11-keep",
+   "family": "visual-fork-11",
+   "seed": 96782011,
+   "scene_seed": 97782011,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.045263,
+    "y": -0.017258,
+    "yaw": -0.09881
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2856,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.4,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.75,
+     0.357,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.827
+   },
+   "prefix_yaw_rad_s": 0.827
+  },
+  {
+   "clip_id": "visual-fork-11-zero",
+   "family": "visual-fork-11",
+   "seed": 96782011,
+   "scene_seed": 97782011,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.045263,
+    "y": -0.017258,
+    "yaw": -0.09881
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2856,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.4,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.75,
+     0.357,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.827
+  },
+  {
+   "clip_id": "visual-fork-11-reverse",
+   "family": "visual-fork-11",
+   "seed": 96782011,
+   "scene_seed": 97782011,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.045263,
+    "y": -0.017258,
+    "yaw": -0.09881
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2856,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.4,
+     0.357,
+     0,
+     0.827
+    ],
+    [
+     2.75,
+     0.357,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.827
+   },
+   "prefix_yaw_rad_s": 0.827
+  },
+  {
+   "clip_id": "visual-fork-12-keep",
+   "family": "visual-fork-12",
+   "seed": 96782012,
+   "scene_seed": 97782012,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.212032,
+    "y": -0.073724,
+    "yaw": 0.197939
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.26,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.61,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.802
+   },
+   "prefix_yaw_rad_s": -0.802
+  },
+  {
+   "clip_id": "visual-fork-12-zero",
+   "family": "visual-fork-12",
+   "seed": 96782012,
+   "scene_seed": 97782012,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.212032,
+    "y": -0.073724,
+    "yaw": 0.197939
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.26,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.61,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.802
+  },
+  {
+   "clip_id": "visual-fork-12-reverse",
+   "family": "visual-fork-12",
+   "seed": 96782012,
+   "scene_seed": 97782012,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.212032,
+    "y": -0.073724,
+    "yaw": 0.197939
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.26,
+     0.43,
+     0,
+     -0.802
+    ],
+    [
+     2.61,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.802
+   },
+   "prefix_yaw_rad_s": -0.802
+  },
+  {
+   "clip_id": "visual-fork-13-keep",
+   "family": "visual-fork-13",
+   "seed": 96782013,
+   "scene_seed": 97782013,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.019322,
+    "y": 0.080721,
+    "yaw": -0.194551
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3256,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.3,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.65,
+     0.407,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.817
+   },
+   "prefix_yaw_rad_s": 0.817
+  },
+  {
+   "clip_id": "visual-fork-13-zero",
+   "family": "visual-fork-13",
+   "seed": 96782013,
+   "scene_seed": 97782013,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.019322,
+    "y": 0.080721,
+    "yaw": -0.194551
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3256,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.3,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.65,
+     0.407,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.817
+  },
+  {
+   "clip_id": "visual-fork-13-reverse",
+   "family": "visual-fork-13",
+   "seed": 96782013,
+   "scene_seed": 97782013,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.019322,
+    "y": 0.080721,
+    "yaw": -0.194551
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3256,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.3,
+     0.407,
+     0,
+     0.817
+    ],
+    [
+     2.65,
+     0.407,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.817
+   },
+   "prefix_yaw_rad_s": 0.817
+  },
+  {
+   "clip_id": "visual-fork-14-keep",
+   "family": "visual-fork-14",
+   "seed": 96782014,
+   "scene_seed": 97782014,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.055037,
+    "y": 0.165222,
+    "yaw": 0.024049
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.46,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.81,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.762
+   },
+   "prefix_yaw_rad_s": -0.762
+  },
+  {
+   "clip_id": "visual-fork-14-zero",
+   "family": "visual-fork-14",
+   "seed": 96782014,
+   "scene_seed": 97782014,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.055037,
+    "y": 0.165222,
+    "yaw": 0.024049
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.46,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.81,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.762
+  },
+  {
+   "clip_id": "visual-fork-14-reverse",
+   "family": "visual-fork-14",
+   "seed": 96782014,
+   "scene_seed": 97782014,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.055037,
+    "y": 0.165222,
+    "yaw": 0.024049
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.46,
+     0.403,
+     0,
+     -0.762
+    ],
+    [
+     2.81,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.762
+   },
+   "prefix_yaw_rad_s": -0.762
+  },
+  {
+   "clip_id": "visual-fork-15-keep",
+   "family": "visual-fork-15",
+   "seed": 96782015,
+   "scene_seed": 97782015,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.219124,
+    "y": -0.187989,
+    "yaw": -0.174905
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.24,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.59,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.72
+   },
+   "prefix_yaw_rad_s": 0.72
+  },
+  {
+   "clip_id": "visual-fork-15-zero",
+   "family": "visual-fork-15",
+   "seed": 96782015,
+   "scene_seed": 97782015,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.219124,
+    "y": -0.187989,
+    "yaw": -0.174905
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.24,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.59,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.72
+  },
+  {
+   "clip_id": "visual-fork-15-reverse",
+   "family": "visual-fork-15",
+   "seed": 96782015,
+   "scene_seed": 97782015,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.219124,
+    "y": -0.187989,
+    "yaw": -0.174905
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.24,
+     0.383,
+     0,
+     0.72
+    ],
+    [
+     2.59,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.72
+   },
+   "prefix_yaw_rad_s": 0.72
+  },
+  {
+   "clip_id": "visual-fork-16-keep",
+   "family": "visual-fork-16",
+   "seed": 96782016,
+   "scene_seed": 97782016,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.075085,
+    "y": 0.063421,
+    "yaw": -0.15695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3552,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.36,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.71,
+     0.444,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.794
+   },
+   "prefix_yaw_rad_s": -0.794
+  },
+  {
+   "clip_id": "visual-fork-16-zero",
+   "family": "visual-fork-16",
+   "seed": 96782016,
+   "scene_seed": 97782016,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.075085,
+    "y": 0.063421,
+    "yaw": -0.15695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3552,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.36,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.71,
+     0.444,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.794
+  },
+  {
+   "clip_id": "visual-fork-16-reverse",
+   "family": "visual-fork-16",
+   "seed": 96782016,
+   "scene_seed": 97782016,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.075085,
+    "y": 0.063421,
+    "yaw": -0.15695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3552,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.36,
+     0.444,
+     0,
+     -0.794
+    ],
+    [
+     2.71,
+     0.444,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.794
+   },
+   "prefix_yaw_rad_s": -0.794
+  },
+  {
+   "clip_id": "visual-fork-17-keep",
+   "family": "visual-fork-17",
+   "seed": 96782017,
+   "scene_seed": 97782017,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.238274,
+    "y": 0.149616,
+    "yaw": -0.01156
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.44,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.79,
+     0.409,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.812
+   },
+   "prefix_yaw_rad_s": 0.812
+  },
+  {
+   "clip_id": "visual-fork-17-zero",
+   "family": "visual-fork-17",
+   "seed": 96782017,
+   "scene_seed": 97782017,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.238274,
+    "y": 0.149616,
+    "yaw": -0.01156
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.44,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.79,
+     0.409,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.812
+  },
+  {
+   "clip_id": "visual-fork-17-reverse",
+   "family": "visual-fork-17",
+   "seed": 96782017,
+   "scene_seed": 97782017,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.238274,
+    "y": 0.149616,
+    "yaw": -0.01156
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.44,
+     0.409,
+     0,
+     0.812
+    ],
+    [
+     2.79,
+     0.409,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.812
+   },
+   "prefix_yaw_rad_s": 0.812
+  },
+  {
+   "clip_id": "visual-fork-18-keep",
+   "family": "visual-fork-18",
+   "seed": 96782018,
+   "scene_seed": 97782018,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.030516,
+    "y": -0.133067,
+    "yaw": -0.148478
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.2,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.55,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.796
+   },
+   "prefix_yaw_rad_s": -0.796
+  },
+  {
+   "clip_id": "visual-fork-18-zero",
+   "family": "visual-fork-18",
+   "seed": 96782018,
+   "scene_seed": 97782018,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.030516,
+    "y": -0.133067,
+    "yaw": -0.148478
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.2,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.55,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.796
+  },
+  {
+   "clip_id": "visual-fork-18-reverse",
+   "family": "visual-fork-18",
+   "seed": 96782018,
+   "scene_seed": 97782018,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.030516,
+    "y": -0.133067,
+    "yaw": -0.148478
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.348,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.2,
+     0.435,
+     0,
+     -0.796
+    ],
+    [
+     2.55,
+     0.435,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.796
+   },
+   "prefix_yaw_rad_s": -0.796
+  },
+  {
+   "clip_id": "visual-fork-19-keep",
+   "family": "visual-fork-19",
+   "seed": 96782019,
+   "scene_seed": 97782019,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.042006,
+    "y": 0.009626,
+    "yaw": 0.027576
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.24,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.59,
+     0.411,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.564
+   },
+   "prefix_yaw_rad_s": 0.564
+  },
+  {
+   "clip_id": "visual-fork-19-zero",
+   "family": "visual-fork-19",
+   "seed": 96782019,
+   "scene_seed": 97782019,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.042006,
+    "y": 0.009626,
+    "yaw": 0.027576
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.24,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.59,
+     0.411,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.564
+  },
+  {
+   "clip_id": "visual-fork-19-reverse",
+   "family": "visual-fork-19",
+   "seed": 96782019,
+   "scene_seed": 97782019,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.042006,
+    "y": 0.009626,
+    "yaw": 0.027576
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3288,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.24,
+     0.411,
+     0,
+     0.564
+    ],
+    [
+     2.59,
+     0.411,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.564
+   },
+   "prefix_yaw_rad_s": 0.564
+  },
+  {
+   "clip_id": "visual-fork-20-keep",
+   "family": "visual-fork-20",
+   "seed": 96782020,
+   "scene_seed": 97782020,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.237145,
+    "y": -0.177086,
+    "yaw": 0.054216
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3504,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.3,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.65,
+     0.438,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.922
+   },
+   "prefix_yaw_rad_s": -0.922
+  },
+  {
+   "clip_id": "visual-fork-20-zero",
+   "family": "visual-fork-20",
+   "seed": 96782020,
+   "scene_seed": 97782020,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.237145,
+    "y": -0.177086,
+    "yaw": 0.054216
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3504,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.3,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.65,
+     0.438,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.922
+  },
+  {
+   "clip_id": "visual-fork-20-reverse",
+   "family": "visual-fork-20",
+   "seed": 96782020,
+   "scene_seed": 97782020,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.237145,
+    "y": -0.177086,
+    "yaw": 0.054216
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3504,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.3,
+     0.438,
+     0,
+     -0.922
+    ],
+    [
+     2.65,
+     0.438,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.922
+   },
+   "prefix_yaw_rad_s": -0.922
+  },
+  {
+   "clip_id": "visual-fork-21-keep",
+   "family": "visual-fork-21",
+   "seed": 96782021,
+   "scene_seed": 97782021,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.014281,
+    "y": -0.025401,
+    "yaw": 0.104036
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.46,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.81,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.873
+   },
+   "prefix_yaw_rad_s": 0.873
+  },
+  {
+   "clip_id": "visual-fork-21-zero",
+   "family": "visual-fork-21",
+   "seed": 96782021,
+   "scene_seed": 97782021,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.014281,
+    "y": -0.025401,
+    "yaw": 0.104036
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.46,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.81,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.873
+  },
+  {
+   "clip_id": "visual-fork-21-reverse",
+   "family": "visual-fork-21",
+   "seed": 96782021,
+   "scene_seed": 97782021,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.014281,
+    "y": -0.025401,
+    "yaw": 0.104036
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2968,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.46,
+     0.371,
+     0,
+     0.873
+    ],
+    [
+     2.81,
+     0.371,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.873
+   },
+   "prefix_yaw_rad_s": 0.873
+  },
+  {
+   "clip_id": "visual-fork-22-keep",
+   "family": "visual-fork-22",
+   "seed": 96782022,
+   "scene_seed": 97782022,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.19863,
+    "y": 0.127805,
+    "yaw": 0.109428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.2,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.55,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.506
+   },
+   "prefix_yaw_rad_s": -0.506
+  },
+  {
+   "clip_id": "visual-fork-22-zero",
+   "family": "visual-fork-22",
+   "seed": 96782022,
+   "scene_seed": 97782022,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.19863,
+    "y": 0.127805,
+    "yaw": 0.109428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.2,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.55,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.506
+  },
+  {
+   "clip_id": "visual-fork-22-reverse",
+   "family": "visual-fork-22",
+   "seed": 96782022,
+   "scene_seed": 97782022,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.19863,
+    "y": 0.127805,
+    "yaw": 0.109428
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.344,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.2,
+     0.43,
+     0,
+     -0.506
+    ],
+    [
+     2.55,
+     0.43,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.506
+   },
+   "prefix_yaw_rad_s": -0.506
+  },
+  {
+   "clip_id": "visual-fork-23-keep",
+   "family": "visual-fork-23",
+   "seed": 96782023,
+   "scene_seed": 97782023,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.053625,
+    "y": 0.126113,
+    "yaw": -0.180973
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.36,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.71,
+     0.413,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.548
+   },
+   "prefix_yaw_rad_s": 0.548
+  },
+  {
+   "clip_id": "visual-fork-23-zero",
+   "family": "visual-fork-23",
+   "seed": 96782023,
+   "scene_seed": 97782023,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.053625,
+    "y": 0.126113,
+    "yaw": -0.180973
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.36,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.71,
+     0.413,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.548
+  },
+  {
+   "clip_id": "visual-fork-23-reverse",
+   "family": "visual-fork-23",
+   "seed": 96782023,
+   "scene_seed": 97782023,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.053625,
+    "y": 0.126113,
+    "yaw": -0.180973
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3304,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.36,
+     0.413,
+     0,
+     0.548
+    ],
+    [
+     2.71,
+     0.413,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.548
+   },
+   "prefix_yaw_rad_s": 0.548
+  },
+  {
+   "clip_id": "visual-fork-24-keep",
+   "family": "visual-fork-24",
+   "seed": 96782024,
+   "scene_seed": 97782024,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.158523,
+    "y": 0.159258,
+    "yaw": 0.134672
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3336,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.44,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.79,
+     0.417,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.953
+   },
+   "prefix_yaw_rad_s": -0.953
+  },
+  {
+   "clip_id": "visual-fork-24-zero",
+   "family": "visual-fork-24",
+   "seed": 96782024,
+   "scene_seed": 97782024,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.158523,
+    "y": 0.159258,
+    "yaw": 0.134672
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3336,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.44,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.79,
+     0.417,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.953
+  },
+  {
+   "clip_id": "visual-fork-24-reverse",
+   "family": "visual-fork-24",
+   "seed": 96782024,
+   "scene_seed": 97782024,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.158523,
+    "y": 0.159258,
+    "yaw": 0.134672
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3336,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.44,
+     0.417,
+     0,
+     -0.953
+    ],
+    [
+     2.79,
+     0.417,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.953
+   },
+   "prefix_yaw_rad_s": -0.953
+  },
+  {
+   "clip_id": "visual-fork-25-keep",
+   "family": "visual-fork-25",
+   "seed": 96782025,
+   "scene_seed": 97782025,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.186624,
+    "y": 0.15425,
+    "yaw": 0.028744
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.26,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.61,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.939
+   },
+   "prefix_yaw_rad_s": 0.939
+  },
+  {
+   "clip_id": "visual-fork-25-zero",
+   "family": "visual-fork-25",
+   "seed": 96782025,
+   "scene_seed": 97782025,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.186624,
+    "y": 0.15425,
+    "yaw": 0.028744
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.26,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.61,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.939
+  },
+  {
+   "clip_id": "visual-fork-25-reverse",
+   "family": "visual-fork-25",
+   "seed": 96782025,
+   "scene_seed": 97782025,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.186624,
+    "y": 0.15425,
+    "yaw": 0.028744
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.272,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.26,
+     0.34,
+     0,
+     0.939
+    ],
+    [
+     2.61,
+     0.34,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.939
+   },
+   "prefix_yaw_rad_s": 0.939
+  },
+  {
+   "clip_id": "visual-fork-26-keep",
+   "family": "visual-fork-26",
+   "seed": 96782026,
+   "scene_seed": 97782026,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.220021,
+    "y": -0.22038,
+    "yaw": -0.140593
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.34,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.69,
+     0.412,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.487
+   },
+   "prefix_yaw_rad_s": -0.487
+  },
+  {
+   "clip_id": "visual-fork-26-zero",
+   "family": "visual-fork-26",
+   "seed": 96782026,
+   "scene_seed": 97782026,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.220021,
+    "y": -0.22038,
+    "yaw": -0.140593
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.34,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.69,
+     0.412,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.487
+  },
+  {
+   "clip_id": "visual-fork-26-reverse",
+   "family": "visual-fork-26",
+   "seed": 96782026,
+   "scene_seed": 97782026,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.220021,
+    "y": -0.22038,
+    "yaw": -0.140593
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3296,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.34,
+     0.412,
+     0,
+     -0.487
+    ],
+    [
+     2.69,
+     0.412,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.487
+   },
+   "prefix_yaw_rad_s": -0.487
+  },
+  {
+   "clip_id": "visual-fork-27-keep",
+   "family": "visual-fork-27",
+   "seed": 96782027,
+   "scene_seed": 97782027,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.04102,
+    "y": -0.229676,
+    "yaw": 0.143536
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3392,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.4,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.75,
+     0.424,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.516
+   },
+   "prefix_yaw_rad_s": 0.516
+  },
+  {
+   "clip_id": "visual-fork-27-zero",
+   "family": "visual-fork-27",
+   "seed": 96782027,
+   "scene_seed": 97782027,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.04102,
+    "y": -0.229676,
+    "yaw": 0.143536
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3392,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.4,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.75,
+     0.424,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.516
+  },
+  {
+   "clip_id": "visual-fork-27-reverse",
+   "family": "visual-fork-27",
+   "seed": 96782027,
+   "scene_seed": 97782027,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.04102,
+    "y": -0.229676,
+    "yaw": 0.143536
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3392,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.4,
+     0.424,
+     0,
+     0.516
+    ],
+    [
+     2.75,
+     0.424,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.516
+   },
+   "prefix_yaw_rad_s": 0.516
+  },
+  {
+   "clip_id": "visual-fork-28-keep",
+   "family": "visual-fork-28",
+   "seed": 96782028,
+   "scene_seed": 97782028,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.225153,
+    "y": -0.077398,
+    "yaw": 0.003563
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.34,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.69,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.88
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "visual-fork-28-zero",
+   "family": "visual-fork-28",
+   "seed": 96782028,
+   "scene_seed": 97782028,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.225153,
+    "y": -0.077398,
+    "yaw": 0.003563
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.34,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.69,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "visual-fork-28-reverse",
+   "family": "visual-fork-28",
+   "seed": 96782028,
+   "scene_seed": 97782028,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 52,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.225153,
+    "y": -0.077398,
+    "yaw": 0.003563
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3064,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.34,
+     0.383,
+     0,
+     -0.88
+    ],
+    [
+     2.69,
+     0.383,
+     0,
+     0.0
+    ],
+    [
+     3.19,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.7,
+    "apply_sim_s": 1.76,
+    "end_sim_s": 2.24,
+    "yaw_rad_s": 0.88
+   },
+   "prefix_yaw_rad_s": -0.88
+  },
+  {
+   "clip_id": "visual-fork-29-keep",
+   "family": "visual-fork-29",
+   "seed": 96782029,
+   "scene_seed": 97782029,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032034,
+    "y": 0.15982,
+    "yaw": -0.112248
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.4,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.75,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.926
+   },
+   "prefix_yaw_rad_s": 0.926
+  },
+  {
+   "clip_id": "visual-fork-29-zero",
+   "family": "visual-fork-29",
+   "seed": 96782029,
+   "scene_seed": 97782029,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032034,
+    "y": 0.15982,
+    "yaw": -0.112248
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.4,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.75,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.926
+  },
+  {
+   "clip_id": "visual-fork-29-reverse",
+   "family": "visual-fork-29",
+   "seed": 96782029,
+   "scene_seed": 97782029,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 54,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.032034,
+    "y": 0.15982,
+    "yaw": -0.112248
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2816,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.4,
+     0.352,
+     0,
+     0.926
+    ],
+    [
+     2.75,
+     0.352,
+     0,
+     0.0
+    ],
+    [
+     3.25,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.76,
+    "apply_sim_s": 1.82,
+    "end_sim_s": 2.3,
+    "yaw_rad_s": -0.926
+   },
+   "prefix_yaw_rad_s": 0.926
+  },
+  {
+   "clip_id": "visual-fork-30-keep",
+   "family": "visual-fork-30",
+   "seed": 96782030,
+   "scene_seed": 97782030,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.038785,
+    "y": -0.228898,
+    "yaw": -0.158429
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3008,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.26,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.61,
+     0.376,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.631
+   },
+   "prefix_yaw_rad_s": -0.631
+  },
+  {
+   "clip_id": "visual-fork-30-zero",
+   "family": "visual-fork-30",
+   "seed": 96782030,
+   "scene_seed": 97782030,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.038785,
+    "y": -0.228898,
+    "yaw": -0.158429
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3008,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.26,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.61,
+     0.376,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.631
+  },
+  {
+   "clip_id": "visual-fork-30-reverse",
+   "family": "visual-fork-30",
+   "seed": 96782030,
+   "scene_seed": 97782030,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 50,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.038785,
+    "y": -0.228898,
+    "yaw": -0.158429
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3008,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.26,
+     0.376,
+     0,
+     -0.631
+    ],
+    [
+     2.61,
+     0.376,
+     0,
+     0.0
+    ],
+    [
+     3.11,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.62,
+    "apply_sim_s": 1.68,
+    "end_sim_s": 2.16,
+    "yaw_rad_s": 0.631
+   },
+   "prefix_yaw_rad_s": -0.631
+  },
+  {
+   "clip_id": "visual-fork-31-keep",
+   "family": "visual-fork-31",
+   "seed": 96782031,
+   "scene_seed": 97782031,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.071879,
+    "y": -0.049851,
+    "yaw": 0.149359
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.3,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.65,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.553
+   },
+   "prefix_yaw_rad_s": 0.553
+  },
+  {
+   "clip_id": "visual-fork-31-zero",
+   "family": "visual-fork-31",
+   "seed": 96782031,
+   "scene_seed": 97782031,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.071879,
+    "y": -0.049851,
+    "yaw": 0.149359
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.3,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.65,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.553
+  },
+  {
+   "clip_id": "visual-fork-31-reverse",
+   "family": "visual-fork-31",
+   "seed": 96782031,
+   "scene_seed": 97782031,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 51,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.071879,
+    "y": -0.049851,
+    "yaw": 0.149359
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3224,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.3,
+     0.403,
+     0,
+     0.553
+    ],
+    [
+     2.65,
+     0.403,
+     0,
+     0.0
+    ],
+    [
+     3.15,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.66,
+    "apply_sim_s": 1.72,
+    "end_sim_s": 2.2,
+    "yaw_rad_s": -0.553
+   },
+   "prefix_yaw_rad_s": 0.553
+  },
+  {
+   "clip_id": "visual-fork-32-keep",
+   "family": "visual-fork-32",
+   "seed": 96782032,
+   "scene_seed": 97782032,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.213048,
+    "y": 0.107248,
+    "yaw": 0.08684
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2888,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.46,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.81,
+     0.361,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.948
+   },
+   "prefix_yaw_rad_s": -0.948
+  },
+  {
+   "clip_id": "visual-fork-32-zero",
+   "family": "visual-fork-32",
+   "seed": 96782032,
+   "scene_seed": 97782032,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.213048,
+    "y": 0.107248,
+    "yaw": 0.08684
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2888,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.46,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.81,
+     0.361,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.948
+  },
+  {
+   "clip_id": "visual-fork-32-reverse",
+   "family": "visual-fork-32",
+   "seed": 96782032,
+   "scene_seed": 97782032,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 56,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.213048,
+    "y": 0.107248,
+    "yaw": 0.08684
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2888,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.46,
+     0.361,
+     0,
+     -0.948
+    ],
+    [
+     2.81,
+     0.361,
+     0,
+     0.0
+    ],
+    [
+     3.31,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.82,
+    "apply_sim_s": 1.88,
+    "end_sim_s": 2.36,
+    "yaw_rad_s": 0.948
+   },
+   "prefix_yaw_rad_s": -0.948
+  },
+  {
+   "clip_id": "visual-fork-33-keep",
+   "family": "visual-fork-33",
+   "seed": 96782033,
+   "scene_seed": 97782033,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127221,
+    "y": 0.050362,
+    "yaw": 0.141211
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2832,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.24,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.59,
+     0.354,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.925
+   },
+   "prefix_yaw_rad_s": 0.925
+  },
+  {
+   "clip_id": "visual-fork-33-zero",
+   "family": "visual-fork-33",
+   "seed": 96782033,
+   "scene_seed": 97782033,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127221,
+    "y": 0.050362,
+    "yaw": 0.141211
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2832,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.24,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.59,
+     0.354,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.925
+  },
+  {
+   "clip_id": "visual-fork-33-reverse",
+   "family": "visual-fork-33",
+   "seed": 96782033,
+   "scene_seed": 97782033,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 49,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.127221,
+    "y": 0.050362,
+    "yaw": 0.141211
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2832,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.24,
+     0.354,
+     0,
+     0.925
+    ],
+    [
+     2.59,
+     0.354,
+     0,
+     0.0
+    ],
+    [
+     3.09,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.6,
+    "apply_sim_s": 1.66,
+    "end_sim_s": 2.14,
+    "yaw_rad_s": -0.925
+   },
+   "prefix_yaw_rad_s": 0.925
+  },
+  {
+   "clip_id": "visual-fork-34-keep",
+   "family": "visual-fork-34",
+   "seed": 96782034,
+   "scene_seed": 97782034,
+   "surface": "flat",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.179455,
+    "y": 0.063123,
+    "yaw": -0.109055
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3016,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.36,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.71,
+     0.377,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.532
+   },
+   "prefix_yaw_rad_s": -0.532
+  },
+  {
+   "clip_id": "visual-fork-34-zero",
+   "family": "visual-fork-34",
+   "seed": 96782034,
+   "scene_seed": 97782034,
+   "surface": "flat",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.179455,
+    "y": 0.063123,
+    "yaw": -0.109055
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3016,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.36,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.71,
+     0.377,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.532
+  },
+  {
+   "clip_id": "visual-fork-34-reverse",
+   "family": "visual-fork-34",
+   "seed": 96782034,
+   "scene_seed": 97782034,
+   "surface": "flat",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 53,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.179455,
+    "y": 0.063123,
+    "yaw": -0.109055
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3016,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.36,
+     0.377,
+     0,
+     -0.532
+    ],
+    [
+     2.71,
+     0.377,
+     0,
+     0.0
+    ],
+    [
+     3.21,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.72,
+    "apply_sim_s": 1.78,
+    "end_sim_s": 2.26,
+    "yaw_rad_s": 0.532
+   },
+   "prefix_yaw_rad_s": -0.532
+  },
+  {
+   "clip_id": "visual-fork-35-keep",
+   "family": "visual-fork-35",
+   "seed": 96782035,
+   "scene_seed": 97782035,
+   "surface": "wave",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.233279,
+    "y": 0.01927,
+    "yaw": -0.198592
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.44,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.79,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.525
+   },
+   "prefix_yaw_rad_s": 0.525
+  },
+  {
+   "clip_id": "visual-fork-35-zero",
+   "family": "visual-fork-35",
+   "seed": 96782035,
+   "scene_seed": 97782035,
+   "surface": "wave",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.233279,
+    "y": 0.01927,
+    "yaw": -0.198592
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.44,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.79,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": 0.0
+   },
+   "prefix_yaw_rad_s": 0.525
+  },
+  {
+   "clip_id": "visual-fork-35-reverse",
+   "family": "visual-fork-35",
+   "seed": 96782035,
+   "scene_seed": 97782035,
+   "surface": "wave",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 55,
+   "heading_target": null,
+   "initial_pose": {
+    "x": 0.233279,
+    "y": 0.01927,
+    "yaw": -0.198592
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.2736,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.44,
+     0.342,
+     0,
+     0.525
+    ],
+    [
+     2.79,
+     0.342,
+     0,
+     0.0
+    ],
+    [
+     3.29,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.8,
+    "apply_sim_s": 1.86,
+    "end_sim_s": 2.34,
+    "yaw_rad_s": -0.525
+   },
+   "prefix_yaw_rad_s": 0.525
+  },
+  {
+   "clip_id": "visual-fork-36-keep",
+   "family": "visual-fork-36",
+   "seed": 96782036,
+   "scene_seed": 97782036,
+   "surface": "uneven",
+   "branch": "keep",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.187655,
+    "y": 0.020141,
+    "yaw": -0.187695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3032,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.2,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.55,
+     0.379,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.863
+   },
+   "prefix_yaw_rad_s": -0.863
+  },
+  {
+   "clip_id": "visual-fork-36-zero",
+   "family": "visual-fork-36",
+   "seed": 96782036,
+   "scene_seed": 97782036,
+   "surface": "uneven",
+   "branch": "zero",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.187655,
+    "y": 0.020141,
+    "yaw": -0.187695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3032,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.2,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.55,
+     0.379,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": -0.0
+   },
+   "prefix_yaw_rad_s": -0.863
+  },
+  {
+   "clip_id": "visual-fork-36-reverse",
+   "family": "visual-fork-36",
+   "seed": 96782036,
+   "scene_seed": 97782036,
+   "surface": "uneven",
+   "branch": "reverse",
+   "profile": "fast-turn-confirm",
+   "split": "prospective-landmark",
+   "first_frame": 48,
+   "heading_target": null,
+   "initial_pose": {
+    "x": -0.187655,
+    "y": 0.020141,
+    "yaw": -0.187695
+   },
+   "command_waypoints": [
+    [
+     -2,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.32,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     0.72,
+     0.3032,
+     0,
+     0.0
+    ],
+    [
+     0.82,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.2,
+     0.379,
+     0,
+     -0.863
+    ],
+    [
+     2.55,
+     0.379,
+     0,
+     0.0
+    ],
+    [
+     3.05,
+     0.0,
+     0,
+     0.0
+    ],
+    [
+     5,
+     0.0,
+     0,
+     0.0
+    ]
+   ],
+   "packet": {
+    "plan_id": 0,
+    "issued_sim_s": 1.56,
+    "apply_sim_s": 1.62,
+    "end_sim_s": 2.1,
+    "yaw_rad_s": 0.863
+   },
+   "prefix_yaw_rad_s": -0.863
+  }
+ ],
+ "families": [
+  {
+   "family": "visual-fork-01",
+   "seed": 96782001,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.66
+  },
+  {
+   "family": "visual-fork-02",
+   "seed": 96782002,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.72
+  },
+  {
+   "family": "visual-fork-03",
+   "seed": 96782003,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.88
+  },
+  {
+   "family": "visual-fork-04",
+   "seed": 96782004,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.62
+  },
+  {
+   "family": "visual-fork-05",
+   "seed": 96782005,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.78
+  },
+  {
+   "family": "visual-fork-06",
+   "seed": 96782006,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.86
+  },
+  {
+   "family": "visual-fork-07",
+   "seed": 96782007,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.68
+  },
+  {
+   "family": "visual-fork-08",
+   "seed": 96782008,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.76
+  },
+  {
+   "family": "visual-fork-09",
+   "seed": 96782009,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.82
+  },
+  {
+   "family": "visual-fork-10",
+   "seed": 96782010,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.76
+  },
+  {
+   "family": "visual-fork-11",
+   "seed": 96782011,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.82
+  },
+  {
+   "family": "visual-fork-12",
+   "seed": 96782012,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.68
+  },
+  {
+   "family": "visual-fork-13",
+   "seed": 96782013,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.72
+  },
+  {
+   "family": "visual-fork-14",
+   "seed": 96782014,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.88
+  },
+  {
+   "family": "visual-fork-15",
+   "seed": 96782015,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.66
+  },
+  {
+   "family": "visual-fork-16",
+   "seed": 96782016,
+   "surface": "flat",
+   "range": "nominal",
+   "apply_s": 1.78
+  },
+  {
+   "family": "visual-fork-17",
+   "seed": 96782017,
+   "surface": "wave",
+   "range": "nominal",
+   "apply_s": 1.86
+  },
+  {
+   "family": "visual-fork-18",
+   "seed": 96782018,
+   "surface": "uneven",
+   "range": "nominal",
+   "apply_s": 1.62
+  },
+  {
+   "family": "visual-fork-19",
+   "seed": 96782019,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.66
+  },
+  {
+   "family": "visual-fork-20",
+   "seed": 96782020,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.72
+  },
+  {
+   "family": "visual-fork-21",
+   "seed": 96782021,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.88
+  },
+  {
+   "family": "visual-fork-22",
+   "seed": 96782022,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.62
+  },
+  {
+   "family": "visual-fork-23",
+   "seed": 96782023,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.78
+  },
+  {
+   "family": "visual-fork-24",
+   "seed": 96782024,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.86
+  },
+  {
+   "family": "visual-fork-25",
+   "seed": 96782025,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.68
+  },
+  {
+   "family": "visual-fork-26",
+   "seed": 96782026,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.76
+  },
+  {
+   "family": "visual-fork-27",
+   "seed": 96782027,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.82
+  },
+  {
+   "family": "visual-fork-28",
+   "seed": 96782028,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.76
+  },
+  {
+   "family": "visual-fork-29",
+   "seed": 96782029,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.82
+  },
+  {
+   "family": "visual-fork-30",
+   "seed": 96782030,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.68
+  },
+  {
+   "family": "visual-fork-31",
+   "seed": 96782031,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.72
+  },
+  {
+   "family": "visual-fork-32",
+   "seed": 96782032,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.88
+  },
+  {
+   "family": "visual-fork-33",
+   "seed": 96782033,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.66
+  },
+  {
+   "family": "visual-fork-34",
+   "seed": 96782034,
+   "surface": "flat",
+   "range": "changed",
+   "apply_s": 1.78
+  },
+  {
+   "family": "visual-fork-35",
+   "seed": 96782035,
+   "surface": "wave",
+   "range": "changed",
+   "apply_s": 1.86
+  },
+  {
+   "family": "visual-fork-36",
+   "seed": 96782036,
+   "surface": "uneven",
+   "range": "changed",
+   "apply_s": 1.62
+  }
+ ],
+ "order": [
+  "visual-fork-09-zero",
+  "visual-fork-20-reverse",
+  "visual-fork-16-reverse",
+  "visual-fork-11-reverse",
+  "visual-fork-33-zero",
+  "visual-fork-03-zero",
+  "visual-fork-15-reverse",
+  "visual-fork-11-keep",
+  "visual-fork-30-keep",
+  "visual-fork-34-keep",
+  "visual-fork-17-zero",
+  "visual-fork-25-zero",
+  "visual-fork-34-reverse",
+  "visual-fork-26-zero",
+  "visual-fork-05-reverse",
+  "visual-fork-23-reverse",
+  "visual-fork-15-zero",
+  "visual-fork-13-keep",
+  "visual-fork-14-zero",
+  "visual-fork-07-zero",
+  "visual-fork-36-zero",
+  "visual-fork-12-reverse",
+  "visual-fork-27-reverse",
+  "visual-fork-06-keep",
+  "visual-fork-30-zero",
+  "visual-fork-31-reverse",
+  "visual-fork-01-reverse",
+  "visual-fork-26-keep",
+  "visual-fork-28-keep",
+  "visual-fork-32-zero",
+  "visual-fork-12-zero",
+  "visual-fork-08-zero",
+  "visual-fork-04-zero",
+  "visual-fork-21-keep",
+  "visual-fork-05-zero",
+  "visual-fork-04-reverse",
+  "visual-fork-23-zero",
+  "visual-fork-30-reverse",
+  "visual-fork-28-zero",
+  "visual-fork-27-keep",
+  "visual-fork-35-keep",
+  "visual-fork-13-zero",
+  "visual-fork-02-reverse",
+  "visual-fork-18-zero",
+  "visual-fork-29-zero",
+  "visual-fork-24-keep",
+  "visual-fork-33-keep",
+  "visual-fork-20-keep",
+  "visual-fork-36-reverse",
+  "visual-fork-18-reverse",
+  "visual-fork-01-keep",
+  "visual-fork-14-keep",
+  "visual-fork-03-reverse",
+  "visual-fork-27-zero",
+  "visual-fork-32-keep",
+  "visual-fork-31-zero",
+  "visual-fork-09-reverse",
+  "visual-fork-16-zero",
+  "visual-fork-35-zero",
+  "visual-fork-02-zero",
+  "visual-fork-19-reverse",
+  "visual-fork-26-reverse",
+  "visual-fork-16-keep",
+  "visual-fork-06-zero",
+  "visual-fork-09-keep",
+  "visual-fork-28-reverse",
+  "visual-fork-11-zero",
+  "visual-fork-22-zero",
+  "visual-fork-25-keep",
+  "visual-fork-10-reverse",
+  "visual-fork-10-zero",
+  "visual-fork-06-reverse",
+  "visual-fork-04-keep",
+  "visual-fork-17-reverse",
+  "visual-fork-25-reverse",
+  "visual-fork-15-keep",
+  "visual-fork-29-keep",
+  "visual-fork-10-keep",
+  "visual-fork-08-keep",
+  "visual-fork-24-zero",
+  "visual-fork-24-reverse",
+  "visual-fork-17-keep",
+  "visual-fork-35-reverse",
+  "visual-fork-14-reverse",
+  "visual-fork-12-keep",
+  "visual-fork-20-zero",
+  "visual-fork-21-reverse",
+  "visual-fork-19-zero",
+  "visual-fork-22-reverse",
+  "visual-fork-22-keep",
+  "visual-fork-32-reverse",
+  "visual-fork-13-reverse",
+  "visual-fork-18-keep",
+  "visual-fork-07-keep",
+  "visual-fork-34-zero",
+  "visual-fork-08-reverse",
+  "visual-fork-01-zero",
+  "visual-fork-33-reverse",
+  "visual-fork-07-reverse",
+  "visual-fork-23-keep",
+  "visual-fork-03-keep",
+  "visual-fork-29-reverse",
+  "visual-fork-05-keep",
+  "visual-fork-02-keep",
+  "visual-fork-31-keep",
+  "visual-fork-19-keep",
+  "visual-fork-36-keep",
+  "visual-fork-21-zero"
+ ],
+ "repeat": "visual-fork-01-keep"
+}

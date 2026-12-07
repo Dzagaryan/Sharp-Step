@@ -1,0 +1,716 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "F8",
+    "F20",
+    "L"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "light-switch-01",
+      "seed": 1012506088,
+      "scene_seed": 604894461,
+      "surface": "flat",
+      "split": "prospective-light-switch",
+      "trajectory_group_id": "light-switch-01",
+      "speed": 0.34,
+      "signal_s": 1.7375,
+      "nominal_cue_frame": 52,
+      "cue_offset_from_zero_phase_ms": -12.5,
+      "phase_bin": 0,
+      "initial_pose": {
+        "x": -1.6817172568730208,
+        "y": -0.03137818553894915,
+        "yaw": -0.022170905104785046
+      },
+      "profile": "Commanded turn and external STOP or GO; one separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.34,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.34,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 2.075333333333334,
+      "light_switch_frame": 62,
+      "offset_from_optical_center_s": -0.002
+    },
+    {
+      "clip_id": "light-switch-02",
+      "seed": 828605029,
+      "scene_seed": 419538382,
+      "surface": "flat",
+      "split": "prospective-light-switch",
+      "trajectory_group_id": "light-switch-02",
+      "speed": 0.58,
+      "signal_s": 1.8125,
+      "nominal_cue_frame": 54,
+      "cue_offset_from_zero_phase_ms": -4.166666666666667,
+      "phase_bin": 1,
+      "initial_pose": {
+        "x": -1.6664586468462936,
+        "y": 0.03625011348910769,
+        "yaw": -0.010483061699180306
+      },
+      "profile": "Commanded turn and external STOP or GO; one separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 2.4126666666666665,
+      "light_switch_frame": 72,
+      "offset_from_optical_center_s": 0.002
+    },
+    {
+      "clip_id": "light-switch-03",
+      "seed": 997739579,
+      "scene_seed": 912802184,
+      "surface": "flat",
+      "split": "prospective-light-switch",
+      "trajectory_group_id": "light-switch-03",
+      "speed": 0.5,
+      "signal_s": 1.9208333333333334,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": 4.166666666666667,
+      "phase_bin": 2,
+      "initial_pose": {
+        "x": -1.6423001902352077,
+        "y": -0.028375837297732923,
+        "yaw": 0.034536751345808206
+      },
+      "profile": "Commanded turn and external STOP or GO; one separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.5,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.5,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 50,
+      "light_after": 5000,
+      "light_switch_s": 1.4449999999999998,
+      "light_switch_frame": 43,
+      "offset_from_optical_center_s": 0.001
+    },
+    {
+      "clip_id": "light-switch-04",
+      "seed": 115088190,
+      "scene_seed": 23311488,
+      "surface": "flat",
+      "split": "prospective-light-switch",
+      "trajectory_group_id": "light-switch-04",
+      "speed": 0.42,
+      "signal_s": 1.8625,
+      "nominal_cue_frame": 55,
+      "cue_offset_from_zero_phase_ms": 12.5,
+      "phase_bin": 3,
+      "initial_pose": {
+        "x": -1.6470014807805342,
+        "y": 0.008949199055415503,
+        "yaw": 0.0004134773174570422
+      },
+      "profile": "Commanded turn and external STOP or GO; one separate illumination transition.",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ],
+      "light_before": 5000,
+      "light_after": 50,
+      "light_switch_s": 1.0430000000000001,
+      "light_switch_frame": 31,
+      "offset_from_optical_center_s": -0.001
+    }
+  ],
+  "order": [
+    [
+      "light-switch-01",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "F20",
+      "stop"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "F20",
+      "stop"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "F20",
+      "stop"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "F8",
+      "stop"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "L",
+      "stop"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "F20",
+      "go"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "F20",
+      "go"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "F8",
+      "go"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "L",
+      "go"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "F20",
+      "go"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "F8",
+      "stop"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "L",
+      "stop"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "F20",
+      "stop"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "L",
+      "go"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "F8",
+      "go"
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "F20",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "light-switch-01",
+      "right",
+      0
+    ],
+    [
+      "light-switch-04",
+      "right",
+      180
+    ],
+    [
+      "light-switch-04",
+      "right",
+      "omit"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      120
+    ],
+    [
+      "light-switch-02",
+      "left",
+      20
+    ],
+    [
+      "light-switch-01",
+      "right",
+      100
+    ],
+    [
+      "light-switch-03",
+      "left",
+      0
+    ],
+    [
+      "light-switch-02",
+      "left",
+      0
+    ],
+    [
+      "light-switch-04",
+      "right",
+      100
+    ],
+    [
+      "light-switch-04",
+      "right",
+      120
+    ],
+    [
+      "light-switch-04",
+      "right",
+      40
+    ],
+    [
+      "light-switch-02",
+      "left",
+      60
+    ],
+    [
+      "light-switch-02",
+      "left",
+      40
+    ],
+    [
+      "light-switch-02",
+      "left",
+      100
+    ],
+    [
+      "light-switch-01",
+      "right",
+      40
+    ],
+    [
+      "light-switch-01",
+      "right",
+      180
+    ],
+    [
+      "light-switch-02",
+      "left",
+      120
+    ],
+    [
+      "light-switch-01",
+      "right",
+      80
+    ],
+    [
+      "light-switch-02",
+      "left",
+      "omit"
+    ],
+    [
+      "light-switch-03",
+      "left",
+      100
+    ],
+    [
+      "light-switch-03",
+      "left",
+      60
+    ],
+    [
+      "light-switch-01",
+      "right",
+      60
+    ],
+    [
+      "light-switch-01",
+      "right",
+      200
+    ],
+    [
+      "light-switch-03",
+      "left",
+      180
+    ],
+    [
+      "light-switch-01",
+      "right",
+      140
+    ],
+    [
+      "light-switch-03",
+      "left",
+      20
+    ],
+    [
+      "light-switch-01",
+      "right",
+      20
+    ],
+    [
+      "light-switch-03",
+      "left",
+      80
+    ],
+    [
+      "light-switch-03",
+      "left",
+      160
+    ],
+    [
+      "light-switch-04",
+      "right",
+      0
+    ],
+    [
+      "light-switch-02",
+      "left",
+      140
+    ],
+    [
+      "light-switch-04",
+      "right",
+      200
+    ],
+    [
+      "light-switch-02",
+      "left",
+      80
+    ],
+    [
+      "light-switch-04",
+      "right",
+      20
+    ],
+    [
+      "light-switch-04",
+      "right",
+      80
+    ],
+    [
+      "light-switch-02",
+      "left",
+      180
+    ],
+    [
+      "light-switch-03",
+      "left",
+      "omit"
+    ],
+    [
+      "light-switch-04",
+      "right",
+      60
+    ],
+    [
+      "light-switch-02",
+      "left",
+      160
+    ],
+    [
+      "light-switch-02",
+      "left",
+      200
+    ],
+    [
+      "light-switch-01",
+      "right",
+      "omit"
+    ],
+    [
+      "light-switch-01",
+      "right",
+      120
+    ],
+    [
+      "light-switch-03",
+      "left",
+      200
+    ],
+    [
+      "light-switch-04",
+      "right",
+      160
+    ],
+    [
+      "light-switch-03",
+      "left",
+      40
+    ],
+    [
+      "light-switch-03",
+      "left",
+      140
+    ],
+    [
+      "light-switch-01",
+      "right",
+      160
+    ],
+    [
+      "light-switch-04",
+      "right",
+      140
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "light-switch-01",
+      "right"
+    ],
+    [
+      "light-switch-02",
+      "left"
+    ],
+    [
+      "light-switch-03",
+      "left"
+    ],
+    [
+      "light-switch-04",
+      "right"
+    ]
+  ],
+  "camera_phase_s": {
+    "F8": -0.006,
+    "F20": -0.006,
+    "L": -0.006
+  },
+  "development_anchor": null,
+  "calibration_source": "north-star-light-switch-live-v1",
+  "quality_windows": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    84,
+    90
+  ],
+  "gate": {
+    "min_rtf": 0.98,
+    "min_fps": 29.4,
+    "max_terminal_debt_ms": 20,
+    "max_p95_native_debt_ms": 10,
+    "max_p95_period_ms": 45,
+    "min_acks": 102
+  },
+  "max_age_ms": 33.333333333333336,
+  "conditions": {
+    "F8": {
+      "exposure": 8,
+      "policy": "F8"
+    },
+    "F20": {
+      "exposure": 20,
+      "policy": "F20"
+    },
+    "L": {
+      "exposure": null,
+      "policy": "L"
+    }
+  },
+  "model_source": "north-star-observed-light-pre-v1",
+  "noise_stream": 40175391,
+  "controls_without_observer": [
+    "F8",
+    "F20"
+  ],
+  "switch_primary": "actual on-policy acquisition",
+  "external_reference_actor": "F8"
+}

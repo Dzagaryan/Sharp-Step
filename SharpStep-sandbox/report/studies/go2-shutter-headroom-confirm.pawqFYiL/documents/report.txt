@@ -1,0 +1,58 @@
+Longer-shutter Go2 evaluation
+
+We locked this comparison before scoring the Go2 test images. It reuses the same 48 independent trajectory seeds as the nominal experiment and renders them at 25 ms exposure and 18 ms readout. The causal arms both emit immediately and use the same video model, IMU, and stance data. The supplemental data contain 144 clips and 23760 frames. The onset comparison has 8523 eligible nearby tracks.
+
+The intervals exclude practical tracking gain under the joint criterion. Exact pose and depth established at least 0.020 px of useful tracking headroom.
+
+All paired clips have identical sharp reference images, depths and reference timestamps. The median clip's p95 rolling-shutter displacement rose from 0.97 to 1.74 px at width 384. Before restoration, the combined input lost 1.17 dB of PSNR on average across runs.
+
+Across the 18 runs with an exact-pose-and-depth result at both shutter settings, the longer shutter increased the oracle's tracking gain by +0.0246 [+0.0159, +0.0335] px. Across 48 common runs, the change in joint-target gain was +0.0025 [-0.0008, +0.0060] px. These are descriptive, whole-run paired intervals at normalized width 192.
+
+From decoded-frame readiness to output, pooled p95 was 3.543 ms with sensors and 3.516 ms with joint targets. The longer shutter shifts simulated frame readiness 6.5 ms later. The timing origin follows that shift.
+
+Measure | Estimate and simultaneous 95% interval
+Joint-target improvement, px at width 192 | +0.0045 [-0.0021, +0.0112]
+Exact-pose-and-depth improvement, px at width 192 | +0.0496 [+0.0381, +0.0611]
+Tracking retention loss, fraction | -0.0048 [-0.0129, +0.0032]
+PSNR loss, dB | -0.0064 [-0.1046, +0.0918]
+Output p95 increase, ms | -0.0430 [-0.0729, -0.0131]
+
+A positive tracking difference favors the named arm. A positive loss means that the joint-target arm gave worse quality or took longer. The minimum tracking gain was 0.020 px. The maximum allowed losses were 3 percentage points of retention, 0.10 dB of PSNR and 1 ms of p95 latency. Intervals resample paired seeds within terrain. Dashes indicate an outcome whose inference was withheld for insufficient tracking coverage.
+
+To reproduce the intervals with Python 3 and NumPy, run the following from the package root.
+
+    python optical/replay_optical_headroom.py --experiment optical --output optical-replay.json
+
+To recompute the seed outcomes from the scored data, extract all nominal and optical data volumes. Use the following command from the common package root.
+
+    python optical/analysis-freeze/score_optical_headroom.py --experiment optical --nominal dataset --output optical-full-replay.json
+
+
+Проверка Go2 с более длинной выдержкой
+
+Мы зафиксировали это сравнение до оценки тестовых кадров Go2. Использовали те же 48 независимо записанных прогонов, что и в основном эксперименте, и отрендерили их с выдержкой 25 мс и считыванием 18 мс. Оба каузальных варианта выдают кадр сразу и используют одну модель восстановления, IMU и кинематику опорных лап. В дополнительном наборе 144 клипов и 23760 кадров. На начале манёвров было 8523 пригодных близких треков.
+
+Интервалы исключают практический выигрыш по совокупности критериев. Точные поза и глубина подтвердили запас улучшения трекинга не менее 0.020 пикселя.
+
+Во всех парах клипов совпали резкие эталоны, глубина и эталонные метки времени. Медиана p95 смещения от построчного считывания по клипам выросла с 0.97 до 1.74 пикселя при ширине 384. До восстановления входные кадры с обоими искажениями потеряли в среднем по прогонам 1.17 дБ PSNR.
+
+В 18 прогонах, где точная поза и глубина оценивались при обеих выдержках, более длинная выдержка увеличила выигрыш эталонного метода на +0.0246 [+0.0159, +0.0335] пикселя. В 48 общих прогонах изменение выигрыша от заданий суставов составило +0.0025 [-0.0008, +0.0060] пикселя. Это описательные парные интервалы по целым прогонам при приведённой ширине 192.
+
+От готовности декодированного кадра до выдачи общий p95 составил 3.543 мс с датчиками и 3.516 мс с заданиями суставов. При более длинной выдержке моделируемая готовность кадра наступает на 6.5 мс позже. Отсчёт задержки начинается в этот более поздний момент.
+
+Показатель | Оценка и одновременный 95%-й интервал
+Выигрыш от заданий суставов, пиксели при ширине 192 | +0.0045 [-0.0021, +0.0112]
+Выигрыш от точных позы и глубины, пиксели при ширине 192 | +0.0496 [+0.0381, +0.0611]
+Снижение доли сохранённых треков | -0.0048 [-0.0129, +0.0032]
+Потеря PSNR, дБ | -0.0064 [-0.1046, +0.0918]
+Прирост задержки p95 на выходе, мс | -0.0430 [-0.0729, -0.0131]
+
+Положительная разница в трекинге означает выигрыш указанного варианта. Положительная потеря означает худшее качество или большую задержку у варианта с заданиями суставов. Минимальный выигрыш трекинга составлял 0.020 пикселя. Допустимые потери составляли 3 процентных пункта сохранённых треков, 0.10 дБ PSNR и 1 мс задержки p95. Интервалы рассчитаны по парному ресемплированию прогонов внутри каждого типа поверхности. Прочерк означает, что вывод по метрике не сделан из-за неполного покрытия треками.
+
+Для воспроизведения интервалов достаточно Python 3 и NumPy. Запустите из корня пакета.
+
+    python optical/replay_optical_headroom.py --experiment optical --output optical-replay.json
+
+Для пересчёта показателей отдельных прогонов по оценённым данным распакуйте все тома основного и оптического наборов. Запустите из общего корня пакета.
+
+    python optical/analysis-freeze/score_optical_headroom.py --experiment optical --nominal dataset --output optical-full-replay.json

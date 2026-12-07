@@ -1,0 +1,27 @@
+{
+  "status": "development only",
+  "width": 192,
+  "height": 108,
+  "fps": 30,
+  "clip_reference_start_s": 0.8,
+  "clip_reference_stop_s": 6.3,
+  "exposure_ms": 20,
+  "readout_ms": 10,
+  "quadrature_samples": 7,
+  "profiles": [
+    "steady",
+    "speed_change",
+    "turn",
+    "combined"
+  ],
+  "scenes": [
+    "obstacles"
+  ],
+  "seed_split": {
+    "7462": "validation",
+    "7471": "validation",
+    "7481": "validation"
+  },
+  "notes": "Preselected maneuver-timing development rollouts. Final confirmation uses separate unseen seeds.",
+  "all_rollouts": true
+}

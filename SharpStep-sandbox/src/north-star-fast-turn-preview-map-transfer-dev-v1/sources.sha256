@@ -1,0 +1,12 @@
+e83363582688be1cb936aff6d3acce4140639be2b19473a912640d82a83044ee  ../north-star-fast-turn-preview-optics-dev-v1/completed.sha256
+fc756da4c2cc19f076bc8535d61b7f3cc0ce5308b6da8595c3d63296f48633fe  ../north-star-fast-turn-preview-physics-dev-v1/completed.sha256
+7f3df0bb5ea7382c5f6a6fd6f10a67d7adc59a9aa518bf74139a4a7a1b98c6b9  ../north-star-fast-turn-preview-optics-dev-v1/images.sha256
+873cca1e89b3dad5a8728e971aeaad240c4ea4370f33f92eb9ba2aa5eed673dc  ../north-star-fast-turn-preview-optics-dev-v1/sibling-points/completed.sha256
+27ed569984ad51b4ca47da86035a23509aeba0a64b0fe3654ca9134b94a37b86  ../../restoration/evaluate_feature_tracks.py
+f04c89be5b0ca390e5fbd30746c909a24fca791a41b57786f6102b75b4e86041  ../../restoration/motion_pilot.py
+33fc07dffa3da2f927a9b14c59fcea4b3d83979a40c056f509a90718ad35f9b6  ../../control_gs/servo_motion.py
+a78d4ac329b2e70dd772e5e8363e70213934c3f46615d45656622b441716c1d5  ../../control_gs/photon_restore.py
+4819f8da782dff0414d43867a0b0bc1746e01862631879f677a381975b41266c  ../north-star-motion-dev-v1/model-preopen-S_joint.npz
+a0c907b24560fcd91fba505f7bdade973c9e58d33d9783f93cad5b4fa29ed33c  ../north-star-readout-bench-v1/optimized.py
+f34f4f6252b9c138e93b6ab0da327292706fa4cf41ca7c4f0e24acc683a1ecda  ../north-star-readout-bench-v1/filter.so
+1f4bfe975b2a0c46d75c6abf0ac76934ed623a3f766a5bc408933d9f1397bdd5  ../north-star-window-command-live-v1/input_features.py

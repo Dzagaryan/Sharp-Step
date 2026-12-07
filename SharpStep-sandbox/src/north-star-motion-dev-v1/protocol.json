@@ -1,0 +1,17 @@
+{
+  "status": "Prospective implementation of an exploratory diagnostic on previously used Isaac routes, prior to evaluation of the new GS corpus.",
+  "question": "How much GS20 projection error and vertical displacement/rotation error does causal telemetry and the command-to-joint residual recover?",
+  "training_seeds": [218301,218302,218303,218304,218305,218306],
+  "validation": "First four completed originally assigned seeds per each of flat/wave/uneven, sorted by seed. Both physically forked branches are included in a single group. These are previously analysed, exploratory validation routes.",
+  "case": "30 FPS GS20, frames on offset-half frame grid after 0.5 s to the end of recording; t_ready=center+10 ms with zero additional decode. Five exposure pose points: [-10,-5,0,5,10] ms.",
+  "conditions": {
+    "absent": "IMU 10 Hz+20 ms; no contacts for vision; optional sparse 50Hz joint encoder packets +20ms available equally to S_joint and C_joint.",
+    "nominal": "Same IMU and encoders, plus stance force 100Hz+5ms.",
+    "fast": "IMU 200Hz+5ms, encoders 50Hz+20ms, stance 100Hz+5ms."
+  },
+  "models": ["gyro", "S_base", "C_base", "S_joint", "C_joint"],
+  "inputs": "S_base=IMU history and optional contacts; C_base adds issued body velocities and 12 issued actuator targets; S_joint additionally uses delivered q/dq histories and finite differences; C_joint combines these and includes measured-to-previous-issued target residual. All restored pose guesses use exactly the same last-sample angular velocity prior.",
+  "weights": "Constant preregistered ridge alpha=0.03 on per-feature standardized values. No new GS corpus records used. One equal weight per training seed, both branches and full clips. Frozen selection is lowest validation mean of within-seed 1 m projection RMSE in each timing condition.",
+  "metrics": "RMSE of projected 9x7 point grid in px at width 192, depths 0.6/1/1.75/5 m. Component RMSE of relative z displacement (mm), roll & pitch rotvec (degrees), all relative to the center orientation. No image or closed-loop claim.",
+  "units": "One seed is one statistical unit. Mean over the metric per seed. Descriptive paired bootstrap across 12 seeds only for the geometry effect C_joint minus S_joint. Parameter and input stability checked by truncating all future packets at a representative decision per branch."
+}

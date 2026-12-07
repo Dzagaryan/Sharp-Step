@@ -1,0 +1,8 @@
+b60bb0b4c67de0e9ea597be689e581e20c74a20b55894b1f0862e0c74f87dc1f  REGISTRATION.md
+5c15609c161765e4181caa787d6f23844f960f4dc9f43304a17e16ead02cc075  registered-utc.txt
+16d6f09f1bd1937576a975b9ce2d9de1c4804753cd3f01b1d3a19835619db7e4  ../go2-gs-corpus-v1/manifest.json
+1f37730738a3755d95d889d2879ea714d3732c0b653bb4cc603c1eadc71eff7f  ../go2-gs-corpus-v1/calibration.json
+8bf3efb569cf0e08072b5b664c0d81aaca7d1deedec42794f8adbb6773f55f62  ../go2-gs-corpus-v1/render-sha256.txt
+ae5e40a61dc24688f2d7dfb7fca3bfb94e0d1f6df32bd43c6c0ad6603433636a  ../go2-gs-controls-v1/manifest.json
+1f37730738a3755d95d889d2879ea714d3732c0b653bb4cc603c1eadc71eff7f  ../go2-gs-controls-v1/calibration.json
+4b09eab7c580909e7fea7890e01e68668582bf0d9925f156e2444919643d0ab6  ../go2-gs-controls-v1/render-sha256.txt

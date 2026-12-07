@@ -1,0 +1,4 @@
+Before the resource repeat, the original chronological new-window trace showed that the later mission/fold stratum had markedly higher latencies in all three methods. Source and weights are inseparable from wall-time order in that original trace. For the repeat we interleave old-window and two opposite fresh-fold sources as recorded in run.py. Resource and arm rotation keep their prescribed counts. No model or primary result changes.
+2026-11-30T22:19:00+00:00
+
+After the IPC experiment, cross the original two sets of trained weights with the two source missions at start 135, doses 50/20 and 1000/8, all on E22; four prespecified randomly ordered complete blocks. Report warm process CPU and elapsed wall differences when changing only source side or only weight side. Exclude optical labels and use this to bound explanations of the earlier chronological difference.

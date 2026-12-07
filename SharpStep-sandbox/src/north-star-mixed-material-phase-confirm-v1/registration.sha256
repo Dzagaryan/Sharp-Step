@@ -1,0 +1,9 @@
+02ebc575e7172b0def172b0254d34981c3142eaa05dddff3f3608fabef41493f  design.json
+3420d09714299770d73fa9fff68632bb93e8a56f5fdd80893d4412b99cb24760  REGISTRATION.md
+f037861d2ce9b57a22eb49c8a92de317e0a269d7c1a12360b5d0d4e1bd8d44d0  register.py
+52786fc9d4e29df624aa25d777f06989954eff40ffc218e74a85fc6cf3800a29  registered-utc.txt
+6c5676e65c73f61d23988019d9887d53696414c1d0f4c0c3a8368215c47ab5e7  ../north-star-mixed-material-native-dev-v1/completed.sha256
+9be7538b3dc983c3c90fb245077c34eb057ffc2d5b870df78ccaa9059ff108e7  ../north-star-mixed-material-rgb-dev-v1/mixed.py
+35e57300847c6af14b12bacf9a460d8ae2eb9ee74ba59302396052b87386c9ab  ../north-star-mixed-material-rgb-dev-v1/calibration.json
+e447fe7587f9dfd060125d78080a0f6e28ae9491275b87de245781ac0fff1bac  ../north-star-mixed-material-rgb-dev-v1/frozen.sha256
+f22bb68a5f8e52d75633a7beb82153628bf38de5cd56812bfe63a2cbdced0f3c  ../north-star-wide-material-freshness-dev-v1/event_override.py

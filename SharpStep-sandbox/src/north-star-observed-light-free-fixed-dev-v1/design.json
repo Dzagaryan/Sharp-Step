@@ -1,0 +1,372 @@
+{
+  "duration_s": 3.48,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0.0,
+    0.15
+  ],
+  "camera_frames": 102,
+  "frames": 102,
+  "fps": 30,
+  "subframes": 24,
+  "light_electrons_at_8ms": 1000,
+  "grace_ms": 3.0,
+  "speed_m_s": 0.68,
+  "tolerance_m": 0.05,
+  "horizon_s": 1.4,
+  "arms": [
+    "F20_50",
+    "F8_5000"
+  ],
+  "branches": {
+    "left": 0.85,
+    "right": -0.85,
+    "straight": 0.0
+  },
+  "clips": [
+    {
+      "clip_id": "chroma-confirm-01",
+      "seed": 718301271,
+      "scene_seed": 715113109,
+      "surface": "flat",
+      "split": "prospective-independent-chroma",
+      "trajectory_group_id": "chroma-confirm-01",
+      "speed": 0.42,
+      "signal_s": 1.901388888888889,
+      "nominal_cue_frame": 57,
+      "cue_offset_from_zero_phase_ms": -15.277777777777779,
+      "phase_bin": 0,
+      "initial_pose": {
+        "x": -1.6632243429749218,
+        "y": 0.026896034729018505,
+        "yaw": -0.007726772720947593
+      },
+      "profile": "Common commanded turn; independent world STOP phase or green control",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.42,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.42,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip_id": "chroma-confirm-08",
+      "seed": 718303210,
+      "scene_seed": 715115678,
+      "surface": "flat",
+      "split": "prospective-independent-chroma",
+      "trajectory_group_id": "chroma-confirm-08",
+      "speed": 0.58,
+      "signal_s": 1.8708333333333333,
+      "nominal_cue_frame": 56,
+      "cue_offset_from_zero_phase_ms": -12.5,
+      "phase_bin": 1,
+      "initial_pose": {
+        "x": -1.6659872313031254,
+        "y": -0.03516018465833736,
+        "yaw": -0.009304985243567487
+      },
+      "profile": "Common commanded turn; independent world STOP phase or green control",
+      "command_waypoints": [
+        [
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.85,
+          0.58,
+          0.0,
+          0.0
+        ],
+        [
+          3.48,
+          0.58,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "order": [
+    [
+      "chroma-confirm-08",
+      "right",
+      "F8_5000",
+      "go"
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      "F8_5000",
+      "stop"
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      "F8_5000",
+      "go"
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      "F20_50",
+      "stop"
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      "F8_5000",
+      "stop"
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      "F20_50",
+      "stop"
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      "F20_50",
+      "go"
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      "F20_50",
+      "go"
+    ]
+  ],
+  "calibration": [
+    [
+      "chroma-confirm-08",
+      "right",
+      120
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      120
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      140
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      60
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      0
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      160
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      100
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      80
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      180
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      20
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      200
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      160
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      "omit"
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      100
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      200
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      0
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      "omit"
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      80
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      180
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      140
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      20
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      60
+    ],
+    [
+      "chroma-confirm-01",
+      "left",
+      40
+    ],
+    [
+      "chroma-confirm-08",
+      "right",
+      40
+    ]
+  ],
+  "scored_frames": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "calibration_doses_ms": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    "omit"
+  ],
+  "assignments": [
+    [
+      "chroma-confirm-01",
+      "left"
+    ],
+    [
+      "chroma-confirm-08",
+      "right"
+    ]
+  ],
+  "camera_phase_s": {
+    "F20_50": -0.006,
+    "F8_5000": -0.006
+  },
+  "development_anchor": null,
+  "calibration_source": "north-star-chroma-exact-confirm-v1",
+  "quality_windows": [
+    0,
+    12,
+    24,
+    36,
+    48,
+    60,
+    72,
+    84,
+    90
+  ],
+  "gate": {
+    "min_rtf": 0.98,
+    "min_fps": 29.4,
+    "max_terminal_debt_ms": 20,
+    "max_p95_native_debt_ms": 10,
+    "max_p95_period_ms": 45,
+    "min_acks": 102
+  },
+  "max_age_ms": 33.333333333333336,
+  "conditions": {
+    "F20_50": {
+      "exposure": 20,
+      "policy": "F20",
+      "electrons": 50
+    },
+    "F8_5000": {
+      "exposure": 8,
+      "policy": "F8",
+      "electrons": 5000
+    }
+  },
+  "model_source": "north-star-observed-light-pre-v1",
+  "no_observer": true
+}

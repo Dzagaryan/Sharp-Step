@@ -1,0 +1,5 @@
+b5096ba61d9dbb98ed2613075db72dafde80690a445b88a780cfa95df284a69d  ../north-star-wide-adc-servo-integration-dev-v1/native.py
+fb9926c66760bc6dba73717ac614a788b9e7763ea69c39e2d3186bf492678231  ../north-star-wide-adc-servo-integration-dev-v1/camera.py
+441a8556ec91c748a18cc9dac94715ab3e46fdb875f3e4358f5020fd44d3bd6c  ../north-star-wide-adc-servo-integration-dev-v1/moving.so
+57744e5c6f04db1b02050d2b818d30223e98331c12a08124e1a64b70ab47874a  ../north-star-moving-target-anticipation-dev-v1/policy.py
+0b77d0746f3919b25af055d65cb9d0071dac226a6ece90edb0b5a2ea4524b94e  ../north-star-moving-target-deadline-dev-v1/world.py

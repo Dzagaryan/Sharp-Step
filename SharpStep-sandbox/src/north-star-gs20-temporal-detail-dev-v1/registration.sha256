@@ -1,0 +1,9 @@
+13ec445621eca14e3d41ba640a1ad2342b38c8370d4994486c0d8d3624509937  REGISTRATION.md
+39ae5c58c1a61c1fa1c43b34bb0358d4f3b6527204f80b63d791ce70a6090490  registered-utc.txt
+f9672fcef7ac09679e9f61aff7cee0fc9d9176f03cd4a3027d10377ba8cf0811  ../north-star-original-gs20-restorers-v1/completed.sha256
+72a07e8401c1045d0a2130117c922ab965641e5648bdc39ef5478a9d9b1c3e03  ../north-star-window-temporal-v1/completed.sha256
+4739950355c54ca5107260654fb494bd46535bccc02e3b459ae88981a1684b85  ../../control_gs/temporal_causal_gs.py
+cb4e76657d453719e4b901817fcec212a8f0728ee86a243351a86e97a55aab0f  ../../control_gs/temporal_photon_gs.py
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../../control_gs/render.py
+16d6f09f1bd1937576a975b9ce2d9de1c4804753cd3f01b1d3a19835619db7e4  ../go2-gs-corpus-v1/manifest.json
+411bba8e8a53bde710cc9ebf7f116ca6a0eec4497a147c84db6f358c6d73e485  ../go2-gs-corpus-v1/renderer/render.py

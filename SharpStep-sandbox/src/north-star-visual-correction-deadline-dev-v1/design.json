@@ -1,0 +1,358 @@
+{
+  "duration_s": 1.6,
+  "warmup_s": 2.0,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "frames": 48,
+  "fps": 30,
+  "subframes": 24,
+  "per_8ms_electrons": 1000,
+  "objects": [
+    {
+      "id": 3,
+      "name": "cue_left",
+      "min_m": [
+        3.0,
+        0.21000000000000002,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        0.47000000000000003,
+        0.96
+      ]
+    },
+    {
+      "id": 4,
+      "name": "cue_center",
+      "min_m": [
+        3.0,
+        -0.55,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        -0.29,
+        0.96
+      ]
+    },
+    {
+      "id": 5,
+      "name": "cue_right",
+      "min_m": [
+        3.0,
+        -1.31,
+        0.28
+      ],
+      "max_m": [
+        3.1,
+        -1.0499999999999998,
+        0.96
+      ]
+    }
+  ],
+  "neutral_rgb": [
+    32,
+    184,
+    196
+  ],
+  "active_rgb": [
+    230,
+    140,
+    30
+  ],
+  "clips": [
+    {
+      "clip_id": "servo-cue-01",
+      "probe": 25,
+      "seed": 685691182,
+      "scene_seed": 725191292,
+      "split": "visual-deadline-dev",
+      "surface": "flat",
+      "profile": "Visual target instruction from physical material",
+      "initial_pose": {
+        "x": -0.09498331207251937,
+        "y": -0.026651624884536228,
+        "yaw": 0.006114352913674952
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          1.6,
+          0.12,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "servo-cue-02",
+      "probe": 31,
+      "seed": 760348241,
+      "scene_seed": 127210402,
+      "split": "visual-deadline-dev",
+      "surface": "flat",
+      "profile": "Visual target instruction from physical material",
+      "initial_pose": {
+        "x": -0.08393810680538331,
+        "y": -0.011267205426705632,
+        "yaw": -0.004694250187936615
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          -1.6,
+          0,
+          0,
+          0
+        ],
+        [
+          -0.4,
+          0.12,
+          0,
+          0
+        ],
+        [
+          1.6,
+          0.12,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "assignments": [
+    [
+      "servo-cue-02",
+      "L",
+      1,
+      "omit"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      4,
+      "base"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      1,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      4,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      1,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      4,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      1,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      1,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      1,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      1,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      1,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      1,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      4,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      1,
+      "lag2"
+    ],
+    [
+      "servo-cue-01",
+      "Z",
+      0,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      4,
+      "lag1"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      4,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      1,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      4,
+      "lag2"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      4,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      4,
+      "lag2"
+    ],
+    [
+      "servo-cue-02",
+      "L",
+      1,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      1,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      4,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      4,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      4,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      4,
+      "lag1"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      4,
+      "omit"
+    ],
+    [
+      "servo-cue-02",
+      "Z",
+      0,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      1,
+      "base"
+    ],
+    [
+      "servo-cue-02",
+      "R",
+      4,
+      "base"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      4,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "R",
+      1,
+      "omit"
+    ],
+    [
+      "servo-cue-01",
+      "L",
+      1,
+      "lag1"
+    ]
+  ]
+}

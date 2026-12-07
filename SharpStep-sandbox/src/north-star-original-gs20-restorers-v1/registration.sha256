@@ -1,0 +1,14 @@
+81290ba83d3dec1bf781ed4f757af5d6fa5557e2e93cfed051b7faf4f04e07ea  REGISTRATION.md
+55b006cd1150cfc7741e0d49de2f923defff6c27340a5902cb188dc847da8e6e  registered-utc.txt
+e1c206625177bde660d8266e981d3dabe008133ae35ba3b9f5a4d4b955194023  ../north-star-original-motion-range-v1/registration.sha256
+da23b112da7fbad3d60737e374160b8af2b9bc36ced12dfdcf6f4f9f59e8d3a0  ../north-star-original-motion-range-v1/results.json
+6f24aedb4f34e705462a8595611a0e32889924f662c39a053c99ae9b7f67c6cc  ../go2-gs-corpus-v1/design.sha256
+06895db2ba1f288d328bfd22031f74caac5ddcb06a351fa929d945c62ab4efca  ../go2-gs-confirmation-v1/preopen-sha256.txt
+63cd581ef86189c4da967d6e61534d48dc2f55b9cc525ccc16b9d6cc8b607838  ../go2-gs-restoration-v1/shared.pt
+c28dab8e17ab1aaf5c0718348d9e59dd7f59f7167d13af401d6b8e5ac844f8cc  ../go2-gs-restoration-v1/rgb.pt
+8fb4161d9669bcb977aa0fb4b7248ba6ab0b5b329a939e0eaf6621e316693ebb  ../go2-gs-stream-benchmark-v1/fast-weights.npy
+52b59d024004433e0146380acd8139e9fe608a21d438cad6a0ed4a57819866eb  ../../control_gs/restoration_gs.py
+e4c3464759a7aeae7ebbc8449067b6ef86c2de2a0c7270a9577633d69c120665  ../../control_gs/stream_restore_gs.py
+10096160c091917c93a32f9362e3001108b671eaf1030bac87ec60b8e01b7e1d  ../north-star-motion-dev-v1/model-nominal-S_joint.npz
+03b4fead7c3f41d8cb2cbba5f75d43520b25a9e26c6985c1bd3fd500647eb88c  ../north-star-motion-dev-v1/model-nominal-C_joint.npz
+eb798fb73203016a6724d7d00e7085e052733b89f4c4e6da3f98236abf01f9ab  ../north-star-motion-dev-v1/sealed_inputs.py

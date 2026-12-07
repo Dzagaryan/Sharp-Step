@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": "https://huggingface.co/datasets/ASIG-Lab/JEPLO-Dataset",
+  "revision": "3bc26fd218df48e830af916983a108792bcea45c",
+  "robot": "Unitree Go2",
+  "input_topic": "/lowstate_stamped",
+  "reference": "TUM 6-DoF mocap trajectory of LiDAR, transformed to robot base and a virtual rigid camera mount",
+  "training_runs": ["EIL_Box", "EIL_Mask1"],
+  "held_out_runs": ["EIL_Mask2", "EIL_Stairs"],
+  "decision_rate_hz": 50,
+  "history_ms": 100,
+  "history_spacing_ms": 10,
+  "max_telemetry_age_ms": 8,
+  "max_reference_interpolation_span_ms": 25,
+  "horizons_ms": [20, 40, 60, 100],
+  "ridge_strength": 0.015,
+  "camera_in_base_m": [0.15, 0.0, 0.15],
+  "lidar_from_base_wxyz": [0.0, 1.0, 0.0, 0.0],
+  "lidar_from_base_m": [-0.275263, 0.000458, 0.148998],
+  "comparison": ["IMU", "IMU + joints", "IMU + raw foot-force readings", "IMU + joints + raw foot-force readings"],
+  "primary_descriptive_endpoint": "100 ms angular RMSE on each held-out run, IMU vs IMU+joints. Also report translation, all horizons and raw-force ablations.",
+  "limitations": "No recorded commanded velocity or onboard RGB in these sequences. Models are trained on separate real runs. This is an offline test of measured motion, without a camera trigger or image outcome. With two held-out runs, report descriptive estimates by run and omit a population-level interval. Foot-force readings use raw SDK units."
+}

@@ -1,0 +1,113 @@
+{
+  "format": "sharpstep-preview-exposure-development-bound-v1",
+  "source": "north-star-preview-forks-v1",
+  "seeds": [
+    "fork-01",
+    "fork-02",
+    "fork-03"
+  ],
+  "forks": [
+    "positive",
+    "negative",
+    "hold"
+  ],
+  "orders_ms": [
+    2,
+    8,
+    16
+  ],
+  "rate_hz": 30,
+  "optics": "Global shutter, 384x216, static physical v2, identical true trajectory for all camera interventions within one scene/fork, 24 equal midpoint linear-radiance RGB subframes. 1000 electrons/8 ms, read noise 3 electrons, six identically seeded noise tiles, original filter_rgb for all sources. Common camera texture/noise seed across sign forks at a given route; common frame/exposure noise across all methods. Verify the branch acquisition against any matching archived exposure. Sharp target is sample at actual optical center, no GT informs a causal method.",
+  "lock": "frame36 center=1.2166667s; floor((center-.020)/.005)*.005=1.195. Preview issued/received 1.140 s, physically executed 1.200 until 1.800 s. Require actual publish/receipt and route-signed command. S and C have identical sensor histories at the same lock, use most recent gyro 10Hz/+20ms, preserve measured joint 50Hz/+20ms and contact 100Hz/+5ms in sensor-prefix QA. Oracle is fully disclosed and separate. All sibling fork sensor histories must be byte-identical through lock for the common-decision bound.",
+  "primary": {
+    "name": "one_actual_decision",
+    "frames": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "modifiable": [
+      36
+    ],
+    "default_ms": 8,
+    "description": "Replace only blurred frame at first exposure centered after execution. Same physical task and 11 fixed GS8 images in the 12-frame near track. The unknown fork is identifiable to the C forecaster before shutter lock, never to S from future measurements. This measures only the influence of one real decision."
+  },
+  "secondary": {
+    "name": "one_early_commitment",
+    "frames": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "modifiable": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "description": "A single choice at 1.195 s commits exposure over all 12 frames. This capacity bound applies to a locked burst. A streaming sensor-only policy could use later packets. Also compare dynamically re-evaluated causal S and C on these 12 frames as context, with timestamps, and report no universal bound for adaptive future policies."
+  },
+  "response_samples": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "convergence": {
+    "frames": [
+      35,
+      36,
+      41
+    ],
+    "reference_nodes": 48,
+    "tolerance": "Compare clean integrated 24-vs-48 means and p99 in uint8 units; prereg <=1 mean and <=6 p99. Quality gate interpreted as physically stable only if passed, no fitting."
+  },
+  "causal_decoder": "Shared inexpensive trace-based shutter selector. For a causal estimate of angular motion speed use hypot(last measured gyro FLU pitch,yaw). C additionally uses the magnitude of a newly issued+delivered active yaw plan that covers the center, via max(gyro norm, |signed plan|); hold=0 never overrides observed motion. Select longest GS16,GS8,GS2 whose FX*speed*exposure_s <=1.5 native pixels; GS2 when none. S runs immediately on the same lock. No learnt weights or parameter search; estimator is deliberately transparent. Restore all methods with the same original fixed photon filter. Retain unfiltered RGB as a diagnostic.",
+  "solver": "Per scenario, enumerate three permitted output sequences for each route/fork. Fixed baselines 2,8,16; prospective immediate S, prospective C, constrained hindsight common S action per route required identical across all three forks (27 total combinations). Select common S minimizing equal-route EPE under guards relative to constant GS8. Against each frozen comparator (immediate S, GS8, best guard-qualified common S), enumerate every 3^9 fork-and-route oracle allocation; also enumerate 3^6 route policies using same output for both signed motion forks (hold vs turn) and 3^3 allocations applying same choice for all fork outcomes at a route. Oracle has branch truth, future pixels, labels and route identity and yields only an optimistic bound for that finite family, never independent evidence. Tie break first lexicographic [2,8,16]. Report per-route source support, allocations, unguarded and guarded EPE optima, PSNR/retention and repeated-seed limitations.",
+  "metrics": "Eligible true 12-frame near <=1m landmarks on common sharp/depth, LK sharp-survival, normalized 192-pixel width, capped endpoint error 2px including lost, retained fractions. Standard crop8 and full mean PSNR per frame vs true sharp. Means by route/fork equally weighted. Require >=1 eligible track each fork to quantify bounds; exposure-only effects remain valid outside track support. Extra sensitivity reports PSNR at actual modified frame 36 alone, full support; <=-.10 dB guard only on entire primary/secondary 12 RGB frames. For probe frames 31..51, report yaw angular velocity difference to HOLD from native gyro, first 3 successive native ticks with >=0.05rad/s departure after execution, first differing recorded camera pose/actuator tick and exposure-integrated translation/rotation span, RGB PSNR for each choice. In first differentiating frame, report measured difference in clean and noisy RGB across +/\u2212/hold at matched noise.",
+  "acceptance": "For a positive quality comparison require EPE gain >=.020px192, retention delta>=-.03, and both full and 8px-crop PSNR deltas>=-.10dB. Operational claim further requires receiver event proof, exact S sibling prefixes and identical RGB when pre-exposure physical motion is exactly shared. No statistical confirmation from three development routes or success on controller age. If S best common or even oracle cannot reach thresholds, report measured bound and close the finite shutter family.",
+  "limits": "Fixed route policy trajectories shared counterfactually; changing shutter here does not change physical commands. No per-frame scene-oracle exposure in the burst bound, no independent PhysX process, no test-data search or timing claims on control-loop use."
+}

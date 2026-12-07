@@ -1,0 +1,298 @@
+{
+  "format": "sharpstep-perturbed-action-clock-v1",
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "global_exposure_ms": 20,
+  "subframes": 48,
+  "duration_s": 1.4,
+  "frames": 36,
+  "research_question": "For how many milliseconds can a steering command derived from an individual RGB frame be deferred while the moving simulated Go2 still tracks the same landmark to within the specified tolerance?",
+  "task": "A walking Go2 tracks an orange visual marker at image column 250. A single delayed steering correction holds the preceding command until its actual actuator tick. Later images cannot supersede that correction. Normal latest-frame control resumes on the following tick.",
+  "outcome": "Compare the independent mask centroid against the unperturbed physical run on the identical scene and seed. Maximum absolute difference <=4 native pixels on common frame centers over 300 ms after the nominated frame (half of the 8-pixel position tolerance allocated to delay). Verify identical history through that frame. A missing reference, divergence before the intervention or a missed event is invalid. Physical time uses 50 Hz actuation.",
+  "classes": {
+    "initial acquisition": {
+      "range": [
+        0,
+        5
+      ],
+      "probe": 0
+    },
+    "turning": {
+      "range": [
+        6,
+        17
+      ],
+      "probe": 10
+    },
+    "tracking": {
+      "range": [
+        18,
+        35
+      ],
+      "probe": 22
+    }
+  },
+  "ages_ms": [
+    40,
+    80,
+    140,
+    200
+  ],
+  "validation_extra_probe": {
+    "initial acquisition": 3,
+    "turning": 13,
+    "tracking": 25
+  },
+  "clock_rule": "Use the largest common achieved age for which all calibration routes pass the entire tested prefix, including no added delay. Use the minimum across seeds; a passing highest dose gives only a lower bound on safe age. No extrapolation. On independent challenge seeds repeat at the frozen applied-age limit with other probe frames and at the original probes; round requests down to each 20ms actuator grid. A class without valid verification remains uncalibrated. Report results by phase. Delays before sensor readiness are handled by the actual callback.",
+  "eligibility": "All 36 planned frames are assigned to their action phase before the experiment. For each new frame deadline = scheduled center + conservative validated safe age for its phase. Missing calibration yields unassessed frames. Unused and superseded remain failures. Overall clock is specific to this simulated visual tracking task.",
+  "clips": [
+    {
+      "clip_id": "01",
+      "seed": 264310,
+      "scene_seed": 1264310,
+      "split": "calibration",
+      "trajectory_group_id": "point-clock-264310",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "02",
+      "seed": 264311,
+      "scene_seed": 1264311,
+      "split": "calibration",
+      "trajectory_group_id": "point-clock-264311",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "03",
+      "seed": 264312,
+      "scene_seed": 1264312,
+      "split": "calibration",
+      "trajectory_group_id": "point-clock-264312",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "04",
+      "seed": 264313,
+      "scene_seed": 1264313,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264313",
+      "surface": "flat",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "05",
+      "seed": 264314,
+      "scene_seed": 1264314,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264314",
+      "surface": "wave",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "clip_id": "06",
+      "seed": 264315,
+      "scene_seed": 1264315,
+      "split": "challenge",
+      "trajectory_group_id": "point-clock-264315",
+      "surface": "uneven",
+      "profile": "steer to box from moving camera",
+      "initial_pose": {
+        "x": 0,
+        "y": 0,
+        "yaw": 0
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.4,
+          0.1,
+          0,
+          0
+        ],
+        [
+          1.4,
+          0.1,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

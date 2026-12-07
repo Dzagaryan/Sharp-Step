@@ -1,0 +1,16 @@
+{
+  "status": "Development coverage test, selected before rendering",
+  "width": 384,
+  "height": 216,
+  "fps": 30,
+  "clip_reference_start_s": 0.8,
+  "clip_reference_stop_s": 6.3,
+  "exposure_ms": 20,
+  "readout_ms": 10,
+  "quadrature_samples": 7,
+  "profiles": ["steady", "speed_change", "turn"],
+  "scenes": ["covered"],
+  "seed_split": {"7462": "validation", "7471": "validation", "7481": "validation"},
+  "all_rollouts": false,
+  "notes": "The original trajectories, camera and frame times are unchanged. Render a static low-clearance passage with a textured overhead surface covering the full route. The roof is at least 24 cm above the highest recorded camera position. These are procedural camera scenes. Collision dynamics come from the underlying Go2 recordings. The test develops the vision task and does not establish a new independent result."
+}

@@ -1,0 +1,196 @@
+{
+  "duration_s": 5,
+  "warmup_s": 2,
+  "sample_hz": 200,
+  "control_hz": 50,
+  "observer_transport_ms": 0,
+  "camera_offset_m": [
+    0.15,
+    0,
+    0.15
+  ],
+  "fps": 30,
+  "width": 384,
+  "height": 216,
+  "clips": [
+    {
+      "clip_id": "bridge-01",
+      "seed": 892804,
+      "scene_seed": 1892804,
+      "profile": "straight-control",
+      "surface": "flat",
+      "initial_pose": {
+        "x": 0.08978,
+        "y": 0.11161,
+        "yaw": -0.11667
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0.4,
+          0,
+          0
+        ],
+        [
+          5,
+          0.4,
+          0,
+          0
+        ]
+      ],
+      "heading_target": null,
+      "split": "fresh-development"
+    },
+    {
+      "clip_id": "bridge-02",
+      "seed": 845299,
+      "scene_seed": 1845299,
+      "profile": "straight-wave",
+      "surface": "wave",
+      "initial_pose": {
+        "x": 0.08024,
+        "y": 0.11801,
+        "yaw": 0.04476
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0.4,
+          0,
+          0
+        ],
+        [
+          5,
+          0.4,
+          0,
+          0
+        ]
+      ],
+      "heading_target": null,
+      "split": "fresh-development"
+    },
+    {
+      "clip_id": "bridge-03",
+      "seed": 862190,
+      "scene_seed": 1862190,
+      "profile": "accelerate-turn-stop",
+      "surface": "flat",
+      "initial_pose": {
+        "x": -0.11179,
+        "y": -0.28406,
+        "yaw": 0.01472
+      },
+      "command_waypoints": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.32,
+          0,
+          0,
+          0
+        ],
+        [
+          0.82,
+          0.45,
+          0,
+          0
+        ],
+        [
+          2.55,
+          0.45,
+          0,
+          0
+        ],
+        [
+          3.05,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          5.0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "heading_target": {
+        "start_s": 0.72,
+        "end_s": 3.12,
+        "angle_deg": 45,
+        "kp": 3.8,
+        "rate_limit_rad_s": 0.78
+      },
+      "split": "fresh-development"
+    },
+    {
+      "clip_id": "bridge-04",
+      "seed": 897784,
+      "scene_seed": 1897784,
+      "profile": "turn",
+      "surface": "uneven",
+      "initial_pose": {
+        "x": 0.00986,
+        "y": 0.14193,
+        "yaw": 0.15993
+      },
+      "command_waypoints": [
+        [
+          -2,
+          0.4165,
+          0,
+          0
+        ],
+        [
+          1.47,
+          0.4165,
+          0,
+          0
+        ],
+        [
+          1.77,
+          0.4165,
+          0,
+          0.4423
+        ],
+        [
+          3.8,
+          0.4165,
+          0,
+          0.4423
+        ],
+        [
+          4.15,
+          0.4165,
+          0,
+          0
+        ],
+        [
+          5,
+          0.4165,
+          0,
+          0
+        ]
+      ],
+      "heading_target": null,
+      "split": "fresh-development"
+    }
+  ],
+  "exposures_ms": [
+    8,
+    20
+  ],
+  "subframes": 48,
+  "light_electrons_per_white_8ms": 1000,
+  "train_q75_px192": 1.9910740651307515
+}
